@@ -1,0 +1,466 @@
+{
+  "summary": {
+    "baseline": {
+      "correct": 20,
+      "n": 20,
+      "acc": 1.0,
+      "mean_gold_logit": 29.02890625
+    },
+    "circuit_only": {
+      "correct": 0,
+      "n": 20,
+      "acc": 0.0,
+      "mean_gold_logit": 0.766015625
+    },
+    "no_attention": {
+      "correct": 0,
+      "n": 20,
+      "acc": 0.0,
+      "mean_gold_logit": 0.7651123046875
+    },
+    "hook": "pattern",
+    "circuit": [
+      [
+        53,
+        19
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        41,
+        11
+      ],
+      [
+        41,
+        10
+      ],
+      [
+        28,
+        17
+      ],
+      [
+        52,
+        26
+      ],
+      [
+        38,
+        38
+      ],
+      [
+        36,
+        42
+      ],
+      [
+        45,
+        33
+      ],
+      [
+        41,
+        14
+      ],
+      [
+        42,
+        51
+      ],
+      [
+        41,
+        9
+      ],
+      [
+        42,
+        36
+      ],
+      [
+        43,
+        11
+      ]
+    ],
+    "time": "2026-10-08 15:30:41",
+    "task_ids": [
+      "move_to_match_0000",
+      "move_to_match_0001",
+      "move_to_match_0002",
+      "move_to_match_0003",
+      "move_to_match_0004",
+      "move_to_match_0005",
+      "move_to_match_0006",
+      "move_to_match_0007",
+      "move_to_match_0008",
+      "move_to_match_0009",
+      "move_to_match_0010",
+      "move_to_match_0011",
+      "move_to_match_0012",
+      "move_to_match_0013",
+      "move_to_match_0014",
+      "move_to_match_0015",
+      "move_to_match_0016",
+      "move_to_match_0017",
+      "move_to_match_0018",
+      "move_to_match_0019"
+    ]
+  },
+  "samples": [
+    {
+      "task_id": "move_to_match_0000",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 26.859375,
+        "pred": "7"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.76953125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.76904296875,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0001",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 27.375,
+        "pred": "6"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.92919921875,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.92724609375,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0002",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 28.0625,
+        "pred": "5"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.876953125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.875,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0003",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 30.46875,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0004",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 30.171875,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0005",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 30.25,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0006",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 29.859375,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0007",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 31.1875,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.68115234375,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0008",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 31.0,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.68115234375,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0009",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 26.65625,
+        "pred": "2"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.94580078125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.94482421875,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0010",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 29.140625,
+        "pred": "9"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 1.037109375,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 1.03515625,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0011",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 27.015625,
+        "pred": "5"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.876953125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.875,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0012",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 29.671875,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0013",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 30.578125,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0014",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 30.390625,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.68115234375,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0015",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 28.78125,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0016",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 24.671875,
+        "pred": "7"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.77001953125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.76904296875,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0017",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 31.84375,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0018",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 28.09375,
+        "pred": "2"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.94580078125,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.94482421875,
+        "pred": "!"
+      }
+    },
+    {
+      "task_id": "move_to_match_0019",
+      "baseline": {
+        "correct": true,
+        "gold_logit": 28.5,
+        "pred": "0"
+      },
+      "circuit_only": {
+        "correct": false,
+        "gold_logit": 0.6806640625,
+        "pred": "!"
+      },
+      "no_attention": {
+        "correct": false,
+        "gold_logit": 0.68017578125,
+        "pred": "!"
+      }
+    }
+  ]
+}

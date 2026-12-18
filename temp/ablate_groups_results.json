@@ -1,0 +1,376 @@
+{
+  "time": "2026-10-08 15:58:33",
+  "n": 20,
+  "groups": [
+    {
+      "name": "Final→Copy",
+      "n_heads": 2,
+      "heads": [
+        [
+          53,
+          19
+        ],
+        [
+          58,
+          59
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": 0.00703125,
+      "mean_final_delta": 0.00703125,
+      "final_still_correct": 20
+    },
+    {
+      "name": "Final→DemoOut1",
+      "n_heads": 1,
+      "heads": [
+        [
+          41,
+          11
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": 0.05625,
+      "mean_final_delta": 0.05625,
+      "final_still_correct": 20
+    },
+    {
+      "name": "Final→Demo1Out1",
+      "n_heads": 8,
+      "heads": [
+        [
+          41,
+          10
+        ],
+        [
+          28,
+          17
+        ],
+        [
+          42,
+          48
+        ],
+        [
+          47,
+          23
+        ],
+        [
+          42,
+          35
+        ],
+        [
+          35,
+          63
+        ],
+        [
+          41,
+          13
+        ],
+        [
+          52,
+          17
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": -0.321875,
+      "mean_final_delta": -0.321875,
+      "final_still_correct": 20
+    },
+    {
+      "name": "Final→Demo2Out1",
+      "n_heads": 6,
+      "heads": [
+        [
+          52,
+          26
+        ],
+        [
+          48,
+          19
+        ],
+        [
+          42,
+          36
+        ],
+        [
+          52,
+          30
+        ],
+        [
+          48,
+          7
+        ],
+        [
+          49,
+          9
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": -0.434375,
+      "mean_final_delta": -0.434375,
+      "final_still_correct": 20
+    },
+    {
+      "name": "Final→Demo1Out1-",
+      "n_heads": 1,
+      "heads": [
+        [
+          38,
+          38
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": 0.00390625,
+      "mean_final_delta": 0.00390625,
+      "final_still_correct": 20
+    },
+    {
+      "name": "Final→Demo2Out1-",
+      "n_heads": 1,
+      "heads": [
+        [
+          36,
+          42
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": 0.00078125,
+      "mean_final_delta": 0.00078125,
+      "final_still_correct": 20
+    },
+    {
+      "name": "Final→DemoOut1-",
+      "n_heads": 1,
+      "heads": [
+        [
+          36,
+          23
+        ]
+      ],
+      "site": "Final",
+      "mean_base": 29.034375,
+      "mean_delta": -0.0140625,
+      "mean_final_delta": -0.0140625,
+      "final_still_correct": 20
+    },
+    {
+      "name": "对应格归纳",
+      "n_heads": 5,
+      "heads": [
+        [
+          42,
+          51
+        ],
+        [
+          42,
+          48
+        ],
+        [
+          45,
+          33
+        ],
+        [
+          41,
+          14
+        ],
+        [
+          49,
+          9
+        ]
+      ],
+      "site": "DemoOutN",
+      "mean_base": 24.6546875,
+      "mean_delta": -0.66953125,
+      "mean_final_delta": -0.27421875,
+      "final_still_correct": 20
+    },
+    {
+      "name": "DemoOutN-→Demo2OutN",
+      "n_heads": 34,
+      "heads": [
+        [
+          42,
+          36
+        ],
+        [
+          41,
+          9
+        ],
+        [
+          52,
+          29
+        ],
+        [
+          48,
+          20
+        ],
+        [
+          43,
+          11
+        ],
+        [
+          52,
+          26
+        ],
+        [
+          42,
+          35
+        ],
+        [
+          48,
+          19
+        ],
+        [
+          52,
+          17
+        ],
+        [
+          45,
+          32
+        ],
+        [
+          42,
+          55
+        ],
+        [
+          62,
+          15
+        ],
+        [
+          52,
+          54
+        ],
+        [
+          50,
+          54
+        ],
+        [
+          63,
+          30
+        ],
+        [
+          48,
+          16
+        ],
+        [
+          49,
+          9
+        ],
+        [
+          62,
+          61
+        ],
+        [
+          47,
+          32
+        ],
+        [
+          42,
+          53
+        ],
+        [
+          47,
+          20
+        ],
+        [
+          52,
+          30
+        ],
+        [
+          42,
+          48
+        ],
+        [
+          47,
+          23
+        ],
+        [
+          41,
+          11
+        ],
+        [
+          44,
+          32
+        ],
+        [
+          47,
+          55
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          41,
+          15
+        ],
+        [
+          44,
+          61
+        ],
+        [
+          48,
+          7
+        ],
+        [
+          48,
+          13
+        ],
+        [
+          42,
+          51
+        ],
+        [
+          60,
+          29
+        ]
+      ],
+      "site": "DemoOutN-",
+      "mean_base": 29.83984375,
+      "mean_delta": -3.546875,
+      "mean_final_delta": -2.33828125,
+      "final_still_correct": 20
+    },
+    {
+      "name": "DemoOutN-→Demo1OutN",
+      "n_heads": 6,
+      "heads": [
+        [
+          47,
+          23
+        ],
+        [
+          49,
+          9
+        ],
+        [
+          48,
+          7
+        ],
+        [
+          52,
+          17
+        ],
+        [
+          60,
+          29
+        ],
+        [
+          48,
+          10
+        ]
+      ],
+      "site": "DemoOutN-",
+      "mean_base": 29.83984375,
+      "mean_delta": -0.3171875,
+      "mean_final_delta": -0.15,
+      "final_still_correct": 20
+    }
+  ]
+}

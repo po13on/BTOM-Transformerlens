@@ -1,0 +1,158 @@
+{
+  "time": "2026-10-08 15:44:15",
+  "n_samples": 20,
+  "rows": [
+    {
+      "name": "copy_(53,19)",
+      "src": "Copy",
+      "n": 20,
+      "pred_was_src_digit": 20,
+      "pred_changed": 0,
+      "pred_followed_alt": 0,
+      "mean_gold_logit_delta": -0.1515625,
+      "examples": [
+        {
+          "task_id": "move_to_match_0000",
+          "alt_key": "DemoOutN",
+          "before": "7",
+          "after": "7",
+          "src_digit": "7",
+          "alt_digit": "2",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0001",
+          "alt_key": "DemoOutN",
+          "before": "6",
+          "after": "6",
+          "src_digit": "6",
+          "alt_digit": "4",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0009",
+          "alt_key": "DemoOutN",
+          "before": "2",
+          "after": "2",
+          "src_digit": "2",
+          "alt_digit": "3",
+          "follow": false
+        }
+      ]
+    },
+    {
+      "name": "copy_(58,59)",
+      "src": "Copy",
+      "n": 20,
+      "pred_was_src_digit": 20,
+      "pred_changed": 0,
+      "pred_followed_alt": 0,
+      "mean_gold_logit_delta": 0.02734375,
+      "examples": [
+        {
+          "task_id": "move_to_match_0000",
+          "alt_key": "DemoOutN",
+          "before": "7",
+          "after": "7",
+          "src_digit": "7",
+          "alt_digit": "2",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0001",
+          "alt_key": "DemoOutN",
+          "before": "6",
+          "after": "6",
+          "src_digit": "6",
+          "alt_digit": "4",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0009",
+          "alt_key": "DemoOutN",
+          "before": "2",
+          "after": "2",
+          "src_digit": "2",
+          "alt_digit": "3",
+          "follow": false
+        }
+      ]
+    },
+    {
+      "name": "write1_(41,11)",
+      "src": "DemoOut1",
+      "n": 20,
+      "pred_was_src_digit": 3,
+      "pred_changed": 0,
+      "pred_followed_alt": 0,
+      "mean_gold_logit_delta": -0.00234375,
+      "examples": [
+        {
+          "task_id": "move_to_match_0000",
+          "alt_key": "DemoOutN",
+          "before": "7",
+          "after": "7",
+          "src_digit": "0",
+          "alt_digit": "2",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0001",
+          "alt_key": "DemoOutN",
+          "before": "6",
+          "after": "6",
+          "src_digit": "0",
+          "alt_digit": "4",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0009",
+          "alt_key": "DemoOutN",
+          "before": "2",
+          "after": "2",
+          "src_digit": "8",
+          "alt_digit": "3",
+          "follow": false
+        }
+      ]
+    },
+    {
+      "name": "control_(42,54)",
+      "src": "DemoOutN",
+      "n": 20,
+      "pred_was_src_digit": 5,
+      "pred_changed": 0,
+      "pred_followed_alt": 0,
+      "mean_gold_logit_delta": -0.00546875,
+      "examples": [
+        {
+          "task_id": "move_to_match_0000",
+          "alt_key": "DemoOut1",
+          "before": "7",
+          "after": "7",
+          "src_digit": "2",
+          "alt_digit": "0",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0001",
+          "alt_key": "DemoOut1",
+          "before": "6",
+          "after": "6",
+          "src_digit": "4",
+          "alt_digit": "0",
+          "follow": false
+        },
+        {
+          "task_id": "move_to_match_0009",
+          "alt_key": "DemoOut1",
+          "before": "2",
+          "after": "2",
+          "src_digit": "3",
+          "alt_digit": "8",
+          "follow": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1646 @@
+{
+  "time": "2026-10-23 00:06:06",
+  "n": 15,
+  "task_ids": [
+    "move_to_match_0000",
+    "move_to_match_0001",
+    "move_to_match_0009",
+    "move_to_match_0011",
+    "move_to_match_0014",
+    "move_to_match_0018",
+    "move_to_match_0022",
+    "move_to_match_0024",
+    "move_to_match_0027",
+    "move_to_match_0028",
+    "move_to_match_0050",
+    "move_to_match_0051",
+    "move_to_match_0053",
+    "move_to_match_0055",
+    "move_to_match_0058"
+  ],
+  "correct": {
+    "3": 15,
+    "2": 15,
+    "1": 14
+  },
+  "prefix_gap": 0.0002510407318671304,
+  "overlaps": {
+    "测试OutN 3∩2": 0,
+    "测试OutN 3∩1": 0,
+    "测试OutN 2∩1": 0,
+    "测试K 3∩2": 48,
+    "测试K 3∩1": 39,
+    "测试K 2∩1": 39,
+    "示例2 OutN 3∩2": 1
+  },
+  "sites": {
+    "3:示例2": {
+      "k_key": "D2K",
+      "k_n": 38,
+      "k_mean": 0.2562034535118065,
+      "k_argmax": 0.380701754385965,
+      "k_heads": [
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.49719292496641476,
+          "argmax_rate": 0.7333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.16534278906571367
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.48827559854835273,
+          "argmax_rate": 0.6,
+          "rival": "D2Other",
+          "rival_score": 0.1366956562629639
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.4835683234055371,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Other",
+          "rival_score": 0.2403319792128362
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.43977745765199266,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.14010278273781296
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.40952020722130933,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Other",
+          "rival_score": 0.18231709907122423
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.4006666073498006,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.170640061791831
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.32263426679807405,
+          "argmax_rate": 0.6,
+          "rival": "D2Other",
+          "rival_score": 0.13325552811948
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.2987251130553583,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.14804950228426605
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.28590080597593137,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.19349976581094477
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "score": 0.26755796928579606,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D2Other",
+          "rival_score": 0.18680601753294468
+        },
+        {
+          "layer": 49,
+          "head": 59,
+          "score": 0.2624578442114095,
+          "argmax_rate": 0.6,
+          "rival": "D2Other",
+          "rival_score": 0.10182556022579471
+        },
+        {
+          "layer": 46,
+          "head": 53,
+          "score": 0.26153448185747646,
+          "argmax_rate": 0.4,
+          "rival": "D2Other",
+          "rival_score": 0.1363621698129767
+        },
+        {
+          "layer": 46,
+          "head": 44,
+          "score": 0.2572384306229651,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.10004987522649268
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "score": 0.25532412237177293,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.1724302813410759
+        },
+        {
+          "layer": 45,
+          "head": 4,
+          "score": 0.25391840337154764,
+          "argmax_rate": 0.4,
+          "rival": "D2Other",
+          "rival_score": 0.12000727877796938
+        },
+        {
+          "layer": 1,
+          "head": 60,
+          "score": 0.25091831447401397,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Other",
+          "rival_score": 0.1722182616048182
+        },
+        {
+          "layer": 55,
+          "head": 13,
+          "score": 0.2413309286038081,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "Self",
+          "rival_score": 0.15788391828536988
+        },
+        {
+          "layer": 45,
+          "head": 56,
+          "score": 0.24049101079969357,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Loser",
+          "rival_score": 0.11028160907638569
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.23584147430956365,
+          "argmax_rate": 0.4,
+          "rival": "D2Other",
+          "rival_score": 0.15642087791735929
+        },
+        {
+          "layer": 40,
+          "head": 59,
+          "score": 0.23453762158751487,
+          "argmax_rate": 0.2,
+          "rival": "D2Other",
+          "rival_score": 0.20360239102640965
+        }
+      ],
+      "out_key": "Demo1OutN",
+      "out_n": 1,
+      "out_ge": 1,
+      "out_mean": 0.19372477867485335,
+      "out_argmax": 0.26666666666666666,
+      "out_heads": [
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.19372477867485335,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "Demo1QLast",
+          "rival_score": 0.13151596573491892
+        }
+      ],
+      "out_best": {
+        "layer": 49,
+        "head": 9,
+        "score": 0.19372477867485335,
+        "argmax_rate": 0.26666666666666666
+      },
+      "out1_best": {
+        "layer": 42,
+        "head": 52,
+        "score": 0.2291218244160215,
+        "argmax_rate": 0.2,
+        "n_ge": 2
+      }
+    },
+    "3:示例3": {
+      "k_key": "D3K",
+      "k_n": 40,
+      "k_mean": 0.253903039852424,
+      "k_argmax": 0.3466666666666666,
+      "k_heads": [
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.4836950682103634,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "D3Other",
+          "rival_score": 0.09907907057355866
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.45391044492522875,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D3Other",
+          "rival_score": 0.109449369403895
+        },
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.4085108348003511,
+          "argmax_rate": 0.4,
+          "rival": "D3Other",
+          "rival_score": 0.13457511335145683
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.37306668907403945,
+          "argmax_rate": 0.6,
+          "rival": "D3Other",
+          "rival_score": 0.12215521342306299
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.3729463343818982,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D3Other",
+          "rival_score": 0.08640819618376554
+        },
+        {
+          "layer": 42,
+          "head": 6,
+          "score": 0.3628532921584944,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D3Other",
+          "rival_score": 0.10299436630230048
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.31594225961404543,
+          "argmax_rate": 0.4,
+          "rival": "D3Loser",
+          "rival_score": 0.08174329840888579
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.3113716021180153,
+          "argmax_rate": 0.4,
+          "rival": "D3Other",
+          "rival_score": 0.09600556520939184
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.31005019893248875,
+          "argmax_rate": 0.6,
+          "rival": "D3Other",
+          "rival_score": 0.10505763944238425
+        },
+        {
+          "layer": 42,
+          "head": 31,
+          "score": 0.30018601939082146,
+          "argmax_rate": 0.4,
+          "rival": "D3Other",
+          "rival_score": 0.09705440508356938
+        },
+        {
+          "layer": 40,
+          "head": 58,
+          "score": 0.29670200993617374,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D3Other",
+          "rival_score": 0.13561460639272507
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.2623334443817536,
+          "argmax_rate": 0.4,
+          "rival": "D3Other",
+          "rival_score": 0.07481033202881614
+        },
+        {
+          "layer": 15,
+          "head": 32,
+          "score": 0.2608923648328831,
+          "argmax_rate": 0.4,
+          "rival": "D3Other",
+          "rival_score": 0.10569097938326498
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.2562950409638385,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D3Other",
+          "rival_score": 0.10883299712828981
+        },
+        {
+          "layer": 55,
+          "head": 10,
+          "score": 0.25243134001890816,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D3Other",
+          "rival_score": 0.0790209459916999
+        },
+        {
+          "layer": 39,
+          "head": 35,
+          "score": 0.24143821553637584,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D3Other",
+          "rival_score": 0.11845917915925383
+        },
+        {
+          "layer": 42,
+          "head": 7,
+          "score": 0.23664378623167673,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D3Other",
+          "rival_score": 0.22307922846860795
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "score": 0.2339328218251467,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D3Other",
+          "rival_score": 0.1673394015363859
+        },
+        {
+          "layer": 18,
+          "head": 6,
+          "score": 0.23015898682448702,
+          "argmax_rate": 0.2,
+          "rival": "D3Other",
+          "rival_score": 0.12291637254723659
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "score": 0.22631197733183703,
+          "argmax_rate": 0.2,
+          "rival": "D3Other",
+          "rival_score": 0.1700713124705847
+        }
+      ],
+      "out_key": "Demo2OutN",
+      "out_n": 0,
+      "out_ge": 0,
+      "out_mean": 0.0,
+      "out_argmax": 0.0,
+      "out_heads": [],
+      "out_best": {
+        "layer": 48,
+        "head": 13,
+        "score": 0.10702898943175872,
+        "argmax_rate": 0.26666666666666666
+      },
+      "out1_best": {
+        "layer": 42,
+        "head": 52,
+        "score": 0.10564014911651612,
+        "argmax_rate": 0.2,
+        "n_ge": 0
+      }
+    },
+    "3:测试": {
+      "k_key": "WinK",
+      "k_n": 52,
+      "k_mean": 0.26367031840548016,
+      "k_argmax": 0.41025641025641024,
+      "k_heads": [
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.6648739218401413,
+          "argmax_rate": 0.8666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.13532355321221984
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.5498153984546661,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.13624510097627837
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.5405095865329107,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.11725952217724019
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.45821665873130163,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.09930934794247151
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.4454317217071851,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.08752824878053313
+        },
+        {
+          "layer": 46,
+          "head": 53,
+          "score": 0.42261590833465257,
+          "argmax_rate": 0.8,
+          "rival": "WinOther",
+          "rival_score": 0.13095931496160726
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.41177769551674526,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.08544573301138977
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.3826382726430893,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.13090159020697076
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.34198974867661797,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.1409341842556993
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.33612269883354506,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.15548300081864
+        },
+        {
+          "layer": 42,
+          "head": 31,
+          "score": 0.2925626128911972,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.21440501250326632
+        },
+        {
+          "layer": 49,
+          "head": 59,
+          "score": 0.2920012840380271,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.18700219641129176
+        },
+        {
+          "layer": 48,
+          "head": 31,
+          "score": 0.28650380422671634,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.13375907888015112
+        },
+        {
+          "layer": 51,
+          "head": 26,
+          "score": 0.28313615508377554,
+          "argmax_rate": 0.4,
+          "rival": "Self",
+          "rival_score": 0.16441319342702626
+        },
+        {
+          "layer": 42,
+          "head": 6,
+          "score": 0.28095119446516037,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.23636125829070806
+        },
+        {
+          "layer": 46,
+          "head": 61,
+          "score": 0.27121224328875543,
+          "argmax_rate": 0.4,
+          "rival": "Self",
+          "rival_score": 0.16349869246284168
+        },
+        {
+          "layer": 50,
+          "head": 24,
+          "score": 0.27006278762904307,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.07790859402157366
+        },
+        {
+          "layer": 45,
+          "head": 62,
+          "score": 0.2674784392118454,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.1771735659490029
+        },
+        {
+          "layer": 40,
+          "head": 58,
+          "score": 0.26436220506827035,
+          "argmax_rate": 0.13333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.21375453056534752
+        },
+        {
+          "layer": 15,
+          "head": 32,
+          "score": 0.2592018981774648,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.18960167837018768
+        }
+      ],
+      "out_key": "DemoOutN",
+      "out_n": 0,
+      "out_ge": 0,
+      "out_mean": 0.0,
+      "out_argmax": 0.0,
+      "out_heads": [],
+      "out_best": {
+        "layer": 60,
+        "head": 29,
+        "score": 0.11755353614377478,
+        "argmax_rate": 0.13333333333333333
+      },
+      "out1_best": {
+        "layer": 42,
+        "head": 52,
+        "score": 0.0901718944311142,
+        "argmax_rate": 0.13333333333333333,
+        "n_ge": 0
+      }
+    },
+    "2:示例2": {
+      "k_key": "D2K",
+      "k_n": 38,
+      "k_mean": 0.2561365013724515,
+      "k_argmax": 0.380701754385965,
+      "k_heads": [
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.49659137257064384,
+          "argmax_rate": 0.7333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.16532485579761366
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.4879744604229927,
+          "argmax_rate": 0.6,
+          "rival": "D2Other",
+          "rival_score": 0.1370285270852037
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.4835454499911672,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Other",
+          "rival_score": 0.24049928772510612
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.43967459090054034,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.1403207134018885
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.4091660509972523,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Other",
+          "rival_score": 0.1826222434727242
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.4003916307973365,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.17058768196729943
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.3224149196408689,
+          "argmax_rate": 0.6,
+          "rival": "D2Other",
+          "rival_score": 0.13313736855125172
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.2988667907193303,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.14845042298547922
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.2861084695206955,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.19353020353980052
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "score": 0.26762356963008643,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D2Other",
+          "rival_score": 0.18678730279207229
+        },
+        {
+          "layer": 49,
+          "head": 59,
+          "score": 0.26225555359075464,
+          "argmax_rate": 0.6,
+          "rival": "D2Other",
+          "rival_score": 0.10197016266174615
+        },
+        {
+          "layer": 46,
+          "head": 53,
+          "score": 0.261479697629693,
+          "argmax_rate": 0.4,
+          "rival": "D2Other",
+          "rival_score": 0.13640368938892303
+        },
+        {
+          "layer": 46,
+          "head": 44,
+          "score": 0.2570914103028675,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.10017500698255996
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "score": 0.25531787928193805,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D2Other",
+          "rival_score": 0.1722818134042124
+        },
+        {
+          "layer": 45,
+          "head": 4,
+          "score": 0.25370012466640524,
+          "argmax_rate": 0.4,
+          "rival": "D2Other",
+          "rival_score": 0.12026684567487488
+        },
+        {
+          "layer": 1,
+          "head": 60,
+          "score": 0.25065162280419223,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Other",
+          "rival_score": 0.17235641880348945
+        },
+        {
+          "layer": 55,
+          "head": 13,
+          "score": 0.24121416906515758,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "Self",
+          "rival_score": 0.15786419759194056
+        },
+        {
+          "layer": 45,
+          "head": 56,
+          "score": 0.24013702563242986,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D2Loser",
+          "rival_score": 0.11033819748942429
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.2357046090066433,
+          "argmax_rate": 0.4,
+          "rival": "D2Other",
+          "rival_score": 0.15669996570795774
+        },
+        {
+          "layer": 40,
+          "head": 59,
+          "score": 0.2346080283323924,
+          "argmax_rate": 0.2,
+          "rival": "D2Other",
+          "rival_score": 0.20350427904146878
+        }
+      ],
+      "out_key": "Demo1OutN",
+      "out_n": 1,
+      "out_ge": 1,
+      "out_mean": 0.1934960551171874,
+      "out_argmax": 0.26666666666666666,
+      "out_heads": [
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.1934960551171874,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "Demo1QLast",
+          "rival_score": 0.13112738579511643
+        }
+      ],
+      "out_best": {
+        "layer": 49,
+        "head": 9,
+        "score": 0.1934960551171874,
+        "argmax_rate": 0.26666666666666666
+      },
+      "out1_best": {
+        "layer": 42,
+        "head": 52,
+        "score": 0.22950010088582834,
+        "argmax_rate": 0.2,
+        "n_ge": 2
+      }
+    },
+    "2:测试": {
+      "k_key": "WinK",
+      "k_n": 48,
+      "k_mean": 0.2584637867071428,
+      "k_argmax": 0.3833333333333333,
+      "k_heads": [
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.5804105455676715,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.1908553018545111
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.539171552658081,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.12421255738008767
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.4997975490987301,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.19347664440671603
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.44472627639770507,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.14803238573173683
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.42641236384709674,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.11814278670596347
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.4076796832183997,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.1276919270865619
+        },
+        {
+          "layer": 46,
+          "head": 53,
+          "score": 0.3793522037565708,
+          "argmax_rate": 0.7333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.14958662637509407
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.32490666806697843,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.1619917033240199
+        },
+        {
+          "layer": 42,
+          "head": 31,
+          "score": 0.3182969023784002,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.2091224110374848
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.30839043371379377,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.16343383211642504
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.30222939228018125,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.19853541751702627
+        },
+        {
+          "layer": 42,
+          "head": 6,
+          "score": 0.2992704542974631,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.22522197565995156
+        },
+        {
+          "layer": 48,
+          "head": 31,
+          "score": 0.2868708496292432,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.13220247874657312
+        },
+        {
+          "layer": 15,
+          "head": 32,
+          "score": 0.26419291403144596,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.19007851768595477
+        },
+        {
+          "layer": 40,
+          "head": 58,
+          "score": 0.25487235908706984,
+          "argmax_rate": 0.2,
+          "rival": "WinOther",
+          "rival_score": 0.19955017854614804
+        },
+        {
+          "layer": 46,
+          "head": 44,
+          "score": 0.24952203544477622,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.10935882423073054
+        },
+        {
+          "layer": 45,
+          "head": 56,
+          "score": 0.24607543926686049,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.13391908320287862
+        },
+        {
+          "layer": 51,
+          "head": 26,
+          "score": 0.24562850408256054,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "Self",
+          "rival_score": 0.12915501122673353
+        },
+        {
+          "layer": 49,
+          "head": 59,
+          "score": 0.2447801517943541,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.1943589028591911
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.24433371933797995,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.15121439757446448
+        }
+      ],
+      "out_key": "DemoOutN",
+      "out_n": 0,
+      "out_ge": 0,
+      "out_mean": 0.0,
+      "out_argmax": 0.0,
+      "out_heads": [],
+      "out_best": {
+        "layer": 49,
+        "head": 9,
+        "score": 0.09762441174437603,
+        "argmax_rate": 0.2
+      },
+      "out1_best": {
+        "layer": 42,
+        "head": 52,
+        "score": 0.09369596391916275,
+        "argmax_rate": 0.06666666666666667,
+        "n_ge": 0
+      }
+    },
+    "1:示例1": {
+      "k_key": "D1K",
+      "k_n": 33,
+      "k_mean": 0.23451734324356616,
+      "k_argmax": 0.31717171717171716,
+      "k_heads": [
+        {
+          "layer": 42,
+          "head": 6,
+          "score": 0.37775237613047163,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D1Other",
+          "rival_score": 0.1807277908975569
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.3553294580429792,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D1Other",
+          "rival_score": 0.2255792081603431
+        },
+        {
+          "layer": 40,
+          "head": 58,
+          "score": 0.34265143691251676,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "D1Other",
+          "rival_score": 0.18408063238020986
+        },
+        {
+          "layer": 40,
+          "head": 59,
+          "score": 0.2878398003677527,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.17151785816531628
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.28759416231575113,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.15483371074466656
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "score": 0.28754513542711113,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D1Other",
+          "rival_score": 0.21360496539467325
+        },
+        {
+          "layer": 1,
+          "head": 60,
+          "score": 0.2829128874000162,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.18246041987537562
+        },
+        {
+          "layer": 42,
+          "head": 31,
+          "score": 0.2745208889245987,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.18325893678702415
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.2679946103443702,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D1Other",
+          "rival_score": 0.1770689140219474
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.25615387639651693,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D1Other",
+          "rival_score": 0.18473018918496867
+        },
+        {
+          "layer": 18,
+          "head": 6,
+          "score": 0.2439272447489202,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D1Other",
+          "rival_score": 0.17567700878717005
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "score": 0.24268078308086843,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D1Other",
+          "rival_score": 0.2255038251169026
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.24057080938170353,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D1Other",
+          "rival_score": 0.128238494626324
+        },
+        {
+          "layer": 33,
+          "head": 2,
+          "score": 0.24043170164028804,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D1Other",
+          "rival_score": 0.18264156407288587
+        },
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.23885895481798797,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.2332844750334819
+        },
+        {
+          "layer": 40,
+          "head": 61,
+          "score": 0.23457704310615857,
+          "argmax_rate": 0.2,
+          "rival": "D1Other",
+          "rival_score": 0.19077466246574962
+        },
+        {
+          "layer": 42,
+          "head": 43,
+          "score": 0.2308587111532688,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D1Other",
+          "rival_score": 0.13246802031838645
+        },
+        {
+          "layer": 33,
+          "head": 4,
+          "score": 0.21940553115370373,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "D1Other",
+          "rival_score": 0.14396453659962086
+        },
+        {
+          "layer": 39,
+          "head": 35,
+          "score": 0.21877489746548234,
+          "argmax_rate": 0.2,
+          "rival": "D1Other",
+          "rival_score": 0.20486703457499972
+        },
+        {
+          "layer": 15,
+          "head": 32,
+          "score": 0.2148693919725095,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "D1Other",
+          "rival_score": 0.16781741966260597
+        }
+      ]
+    },
+    "1:测试": {
+      "k_key": "WinK",
+      "k_n": 40,
+      "k_mean": 0.2734819497104036,
+      "k_argmax": 0.425,
+      "k_heads": [
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.5368822070149084,
+          "argmax_rate": 0.6666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.1953545765951276
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.5314758659650882,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.21210737913303698
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.5077107073118289,
+          "argmax_rate": 0.7333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.20629636907639604
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.4447794492046038,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.19837927611273093
+        },
+        {
+          "layer": 46,
+          "head": 53,
+          "score": 0.38048042356967926,
+          "argmax_rate": 0.7333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.1450825572013855
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.3635366403808196,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.15536076007410884
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.36260853533943493,
+          "argmax_rate": 0.7333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.1749008777240912
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.3532915068169435,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.1828503316345935
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.34316027810176214,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.17182323957482973
+        },
+        {
+          "layer": 42,
+          "head": 31,
+          "score": 0.3199064845840136,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.19130008493860562
+        },
+        {
+          "layer": 42,
+          "head": 6,
+          "score": 0.3148949151237806,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "WinOther",
+          "rival_score": 0.21964442151753852
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.31153807739416756,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.20175932956238588
+        },
+        {
+          "layer": 45,
+          "head": 4,
+          "score": 0.30106567206482093,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.16110802330076696
+        },
+        {
+          "layer": 45,
+          "head": 6,
+          "score": 0.2948482420683528,
+          "argmax_rate": 0.5333333333333333,
+          "rival": "LoserK",
+          "rival_score": 0.08576489271751295
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.2757560429473718,
+          "argmax_rate": 0.4666666666666667,
+          "rival": "WinOther",
+          "rival_score": 0.17118339148970943
+        },
+        {
+          "layer": 15,
+          "head": 32,
+          "score": 0.26878720968961717,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.17164684916691234
+        },
+        {
+          "layer": 45,
+          "head": 62,
+          "score": 0.2662395526965459,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.2022351344426473
+        },
+        {
+          "layer": 40,
+          "head": 58,
+          "score": 0.2618609418471654,
+          "argmax_rate": 0.13333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.203439234290272
+        },
+        {
+          "layer": 48,
+          "head": 31,
+          "score": 0.25544876555601753,
+          "argmax_rate": 0.3333333333333333,
+          "rival": "WinOther",
+          "rival_score": 0.1460178203880787
+        },
+        {
+          "layer": 45,
+          "head": 56,
+          "score": 0.23695227280259132,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.15450860783457757
+        }
+      ],
+      "out_key": "DemoOutN",
+      "out_n": 1,
+      "out_ge": 1,
+      "out_mean": 0.16399469145884116,
+      "out_argmax": 0.26666666666666666,
+      "out_heads": [
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.16399469145884116,
+          "argmax_rate": 0.26666666666666666,
+          "rival": "DemoOut1",
+          "rival_score": 0.10829499100024502
+        }
+      ],
+      "out_best": {
+        "layer": 49,
+        "head": 9,
+        "score": 0.16399469145884116,
+        "argmax_rate": 0.26666666666666666
+      },
+      "out1_best": {
+        "layer": 42,
+        "head": 52,
+        "score": 0.23718062341213225,
+        "argmax_rate": 0.26666666666666666,
+        "n_ge": 2
+      }
+    }
+  },
+  "tracked": [
+    {
+      "layer": 48,
+      "head": 3,
+      "kind": "K",
+      "out3": 8.110879168447364e-07,
+      "out_arg3": 0.0,
+      "k3": 0.6648739218401413,
+      "k_arg3": 0.8666666666666667,
+      "out2": 4.3967481543264835e-06,
+      "out_arg2": 0.0,
+      "k2": 0.5804105455676715,
+      "k_arg2": 0.6666666666666666,
+      "out1": 1.564414812257331e-05,
+      "out_arg1": 0.0,
+      "k1": 0.5368822070149084,
+      "k_arg1": 0.6666666666666666
+    },
+    {
+      "layer": 45,
+      "head": 8,
+      "kind": "K",
+      "out3": 7.543060402075141e-06,
+      "out_arg3": 0.0,
+      "k3": 0.5405095865329107,
+      "k_arg3": 0.6666666666666666,
+      "out2": 2.0801108368884157e-06,
+      "out_arg2": 0.0,
+      "k2": 0.539171552658081,
+      "k_arg2": 0.6,
+      "out1": 3.4626417850884086e-06,
+      "out_arg1": 0.0,
+      "k1": 0.5314758659650882,
+      "k_arg1": 0.6
+    },
+    {
+      "layer": 45,
+      "head": 14,
+      "kind": "K",
+      "out3": 8.375108687287043e-05,
+      "out_arg3": 0.0,
+      "k3": 0.45821665873130163,
+      "k_arg3": 0.6666666666666666,
+      "out2": 1.740805344686199e-05,
+      "out_arg2": 0.0,
+      "k2": 0.44472627639770507,
+      "k_arg2": 0.6,
+      "out1": 3.444387073437601e-05,
+      "out_arg1": 0.0,
+      "k1": 0.4447794492046038,
+      "k_arg1": 0.6
+    },
+    {
+      "layer": 45,
+      "head": 13,
+      "kind": "K",
+      "out3": 6.004626054624586e-05,
+      "out_arg3": 0.0,
+      "k3": 0.4454317217071851,
+      "k_arg3": 0.6666666666666666,
+      "out2": 1.6593528463644998e-05,
+      "out_arg2": 0.0,
+      "k2": 0.42641236384709674,
+      "k_arg2": 0.6666666666666666,
+      "out1": 6.687703136220395e-05,
+      "out_arg1": 0.0,
+      "k1": 0.3532915068169435,
+      "k_arg1": 0.4666666666666667
+    },
+    {
+      "layer": 46,
+      "head": 29,
+      "kind": "K",
+      "out3": 0.00020259555368700905,
+      "out_arg3": 0.0,
+      "k3": 0.34198974867661797,
+      "k_arg3": 0.6,
+      "out2": 6.075826006342785e-05,
+      "out_arg2": 0.0,
+      "k2": 0.30839043371379377,
+      "k_arg2": 0.6,
+      "out1": 5.5177467560696415e-05,
+      "out_arg1": 0.0,
+      "k1": 0.34316027810176214,
+      "k_arg1": 0.5333333333333333
+    },
+    {
+      "layer": 45,
+      "head": 20,
+      "kind": "K",
+      "out3": 7.440419103659224e-05,
+      "out_arg3": 0.0,
+      "k3": 0.33612269883354506,
+      "k_arg3": 0.5333333333333333,
+      "out2": 0.0002110062592464601,
+      "out_arg2": 0.0,
+      "k2": 0.30222939228018125,
+      "k_arg2": 0.4,
+      "out1": 0.00011102057113324312,
+      "out_arg1": 0.0,
+      "k1": 0.31153807739416756,
+      "k_arg1": 0.6
+    },
+    {
+      "layer": 43,
+      "head": 37,
+      "kind": "K",
+      "out3": 2.0688872685189116e-05,
+      "out_arg3": 0.0,
+      "k3": 0.2503256858636936,
+      "k_arg3": 0.4666666666666667,
+      "out2": 4.471293510922199e-05,
+      "out_arg2": 0.0,
+      "k2": 0.21885275916041186,
+      "k_arg2": 0.4666666666666667,
+      "out1": 1.9765709742121846e-05,
+      "out_arg1": 0.0,
+      "k1": 0.22990945268732807,
+      "k_arg1": 0.3333333333333333
+    },
+    {
+      "layer": 1,
+      "head": 60,
+      "kind": "K",
+      "out3": 0.006819649583591551,
+      "out_arg3": 0.0,
+      "k3": 0.24354709560478416,
+      "k_arg3": 0.4,
+      "out2": 0.002327461589948143,
+      "out_arg2": 0.0,
+      "k2": 0.2423103786384066,
+      "k_arg2": 0.4,
+      "out1": 0.008975418494742371,
+      "out_arg1": 0.0,
+      "k1": 0.22956869937479496,
+      "k_arg1": 0.4666666666666667
+    },
+    {
+      "layer": 43,
+      "head": 14,
+      "kind": "K",
+      "out3": 5.420959094853591e-05,
+      "out_arg3": 0.0,
+      "k3": 0.23527059505383174,
+      "k_arg3": 0.4666666666666667,
+      "out2": 6.4550899248772e-05,
+      "out_arg2": 0.0,
+      "k2": 0.24433371933797995,
+      "k_arg2": 0.3333333333333333,
+      "out1": 9.97669617555245e-05,
+      "out_arg1": 0.0,
+      "k1": 0.2757560429473718,
+      "k_arg1": 0.4666666666666667
+    },
+    {
+      "layer": 42,
+      "head": 1,
+      "kind": "K",
+      "out3": 0.0014034989073024918,
+      "out_arg3": 0.0,
+      "k3": 0.2292818566163381,
+      "k_arg3": 0.26666666666666666,
+      "out2": 0.0011847501461772936,
+      "out_arg2": 0.0,
+      "k2": 0.2199550570299228,
+      "k_arg2": 0.26666666666666666,
+      "out1": 0.003761605798797518,
+      "out_arg1": 0.0,
+      "k1": 0.20943196540077527,
+      "k_arg1": 0.2
+    },
+    {
+      "layer": 42,
+      "head": 4,
+      "kind": "K",
+      "out3": 0.0008871993418722468,
+      "out_arg3": 0.0,
+      "k3": 0.21231918515016635,
+      "k_arg3": 0.26666666666666666,
+      "out2": 0.0006640988626751702,
+      "out_arg2": 0.0,
+      "k2": 0.22895900215953588,
+      "k_arg2": 0.26666666666666666,
+      "out1": 0.003997164735134599,
+      "out_arg1": 0.0,
+      "k1": 0.2106463291371862,
+      "k_arg1": 0.26666666666666666
+    },
+    {
+      "layer": 18,
+      "head": 6,
+      "kind": "K",
+      "out3": 0.001114349336982438,
+      "out_arg3": 0.0,
+      "k3": 0.20735310188805064,
+      "k_arg3": 0.4,
+      "out2": 0.0009589165650671324,
+      "out_arg2": 0.0,
+      "k2": 0.21550453395272295,
+      "k_arg2": 0.3333333333333333,
+      "out1": 0.000390615672184443,
+      "out_arg1": 0.0,
+      "k1": 0.20814176971713702,
+      "k_arg1": 0.3333333333333333
+    },
+    {
+      "layer": 36,
+      "head": 23,
+      "kind": "K",
+      "out3": 2.2143440865344625e-05,
+      "out_arg3": 0.0,
+      "k3": 0.18494105072071154,
+      "k_arg3": 0.3333333333333333,
+      "out2": 2.427966952893712e-05,
+      "out_arg2": 0.0,
+      "k2": 0.17147964835166932,
+      "k_arg2": 0.3333333333333333,
+      "out1": 6.666220234781879e-06,
+      "out_arg1": 0.0,
+      "k1": 0.16036533899605274,
+      "k_arg1": 0.2
+    },
+    {
+      "layer": 40,
+      "head": 59,
+      "kind": "K",
+      "out3": 0.0006064605446264674,
+      "out_arg3": 0.0,
+      "k3": 0.16482421259085336,
+      "k_arg3": 0.26666666666666666,
+      "out2": 0.00012432527806064778,
+      "out_arg2": 0.0,
+      "k2": 0.1842266509930293,
+      "k_arg2": 0.26666666666666666,
+      "out1": 0.0006158414608044893,
+      "out_arg1": 0.0,
+      "k1": 0.2017398792008559,
+      "k_arg1": 0.26666666666666666
+    },
+    {
+      "layer": 45,
+      "head": 33,
+      "kind": "归纳",
+      "out3": 6.567509983312902e-06,
+      "out_arg3": 0.0,
+      "k3": 0.007515502754460357,
+      "k_arg3": 0.0,
+      "out2": 8.940680732318166e-05,
+      "out_arg2": 0.0,
+      "k2": 0.006588496142614986,
+      "k_arg2": 0.0,
+      "out1": 7.784365369616353e-05,
+      "out_arg1": 0.0,
+      "k1": 0.013582714335196517,
+      "k_arg1": 0.0
+    },
+    {
+      "layer": 42,
+      "head": 51,
+      "kind": "归纳",
+      "out3": 7.544484284949249e-06,
+      "out_arg3": 0.0,
+      "k3": 2.6027705041675732e-06,
+      "k_arg3": 0.0,
+      "out2": 2.321758656466481e-05,
+      "out_arg2": 0.0,
+      "k2": 4.044037391211693e-06,
+      "k_arg2": 0.0,
+      "out1": 4.414543605501346e-05,
+      "out_arg1": 0.0,
+      "k1": 5.5670148433980175e-05,
+      "k_arg1": 0.0
+    },
+    {
+      "layer": 41,
+      "head": 14,
+      "kind": "归纳",
+      "out3": 5.688402855478595e-06,
+      "out_arg3": 0.0,
+      "k3": 4.498194292163639e-06,
+      "k_arg3": 0.0,
+      "out2": 1.5943465415565092e-05,
+      "out_arg2": 0.0,
+      "k2": 8.58959027938977e-06,
+      "k_arg2": 0.0,
+      "out1": 6.9853864947807175e-06,
+      "out_arg1": 0.0,
+      "k1": 4.997124612793335e-06,
+      "k_arg1": 0.0
+    }
+  ]
+}

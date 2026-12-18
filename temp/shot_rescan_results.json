@@ -1,0 +1,527 @@
+{
+  "time": "2026-10-09 16:01:06",
+  "n": 20,
+  "task_ids": [
+    "move_to_match_0000",
+    "move_to_match_0001",
+    "move_to_match_0009",
+    "move_to_match_0011",
+    "move_to_match_0014",
+    "move_to_match_0018",
+    "move_to_match_0022",
+    "move_to_match_0024",
+    "move_to_match_0026",
+    "move_to_match_0027",
+    "move_to_match_0028",
+    "move_to_match_0032",
+    "move_to_match_0039",
+    "move_to_match_0043",
+    "move_to_match_0050",
+    "move_to_match_0051",
+    "move_to_match_0053",
+    "move_to_match_0055",
+    "move_to_match_0056",
+    "move_to_match_0058"
+  ],
+  "first_token_correct": {
+    "3": 20,
+    "2": 17,
+    "1": 16
+  },
+  "rows": [
+    {
+      "title": "Final→Copy",
+      "source": "Final→Copy",
+      "n_heads": 58,
+      "stored_mean": 0.2962325078013242,
+      "shots": {
+        "3": {
+          "n_heads": 58,
+          "n_obs": 1160,
+          "score": 0.2964447409272257,
+          "argmax": 0.47672413793103446,
+          "n_ge_015": 58
+        },
+        "2": {
+          "n_heads": 58,
+          "n_obs": 1160,
+          "score": 0.27426714928953555,
+          "argmax": 0.4482758620689655,
+          "n_ge_015": 54
+        },
+        "1": {
+          "n_heads": 58,
+          "n_obs": 1160,
+          "score": 0.21931050384890494,
+          "argmax": 0.33965517241379317,
+          "n_ge_015": 40
+        }
+      }
+    },
+    {
+      "title": "Final→最后一例首位",
+      "source": "Final→DemoOut1",
+      "n_heads": 19,
+      "stored_mean": 0.3304987568070493,
+      "shots": {
+        "3": {
+          "n_heads": 19,
+          "n_obs": 380,
+          "score": 0.3304793516972017,
+          "argmax": 0.5763157894736843,
+          "n_ge_015": 19
+        },
+        "2": {
+          "n_heads": 19,
+          "n_obs": 380,
+          "score": 0.35890278109765955,
+          "argmax": 0.6210526315789474,
+          "n_ge_015": 18
+        },
+        "1": {
+          "n_heads": 19,
+          "n_obs": 380,
+          "score": 0.42128710791539087,
+          "argmax": 0.6421052631578948,
+          "n_ge_015": 19
+        }
+      }
+    },
+    {
+      "title": "Final→示例1首位",
+      "source": "Final→Demo1Out1",
+      "n_heads": 7,
+      "stored_mean": 0.3553080695016044,
+      "shots": {
+        "3": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.3554342900801982,
+          "argmax": 0.6357142857142858,
+          "n_ge_015": 7
+        },
+        "2": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.35194154269993305,
+          "argmax": 0.5214285714285715,
+          "n_ge_015": 7
+        },
+        "1": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.4077484717858689,
+          "argmax": 0.6428571428571429,
+          "n_ge_015": 6
+        }
+      }
+    },
+    {
+      "title": "Final→示例2首位",
+      "source": "Final→Demo2Out1",
+      "n_heads": 9,
+      "stored_mean": 0.24008855706908636,
+      "shots": {
+        "3": {
+          "n_heads": 9,
+          "n_obs": 180,
+          "score": 0.24011337021883167,
+          "argmax": 0.41111111111111115,
+          "n_ge_015": 9
+        },
+        "2": {
+          "n_heads": 9,
+          "n_obs": 180,
+          "score": 0.26162866550601194,
+          "argmax": 0.37222222222222223,
+          "n_ge_015": 9
+        },
+        "1": null
+      }
+    },
+    {
+      "title": "Final→最后一例写出前",
+      "source": "Final→DemoOut1-",
+      "n_heads": 12,
+      "stored_mean": 0.32453421458291515,
+      "shots": {
+        "3": {
+          "n_heads": 12,
+          "n_obs": 240,
+          "score": 0.3244973374414258,
+          "argmax": 0.6041666666666666,
+          "n_ge_015": 12
+        },
+        "2": {
+          "n_heads": 12,
+          "n_obs": 240,
+          "score": 0.36978912054328245,
+          "argmax": 0.6291666666666667,
+          "n_ge_015": 12
+        },
+        "1": {
+          "n_heads": 12,
+          "n_obs": 240,
+          "score": 0.41494339173320144,
+          "argmax": 0.5875,
+          "n_ge_015": 8
+        }
+      }
+    },
+    {
+      "title": "Final→示例1写出前",
+      "source": "Final→Demo1Out1-",
+      "n_heads": 15,
+      "stored_mean": 0.36031947938104464,
+      "shots": {
+        "3": {
+          "n_heads": 15,
+          "n_obs": 300,
+          "score": 0.3603934577852487,
+          "argmax": 0.7333333333333332,
+          "n_ge_015": 15
+        },
+        "2": {
+          "n_heads": 15,
+          "n_obs": 300,
+          "score": 0.3436822423959773,
+          "argmax": 0.6133333333333333,
+          "n_ge_015": 10
+        },
+        "1": {
+          "n_heads": 15,
+          "n_obs": 300,
+          "score": 0.2905839837839206,
+          "argmax": 0.59,
+          "n_ge_015": 10
+        }
+      }
+    },
+    {
+      "title": "Final→示例2写出前",
+      "source": "Final→Demo2Out1-",
+      "n_heads": 7,
+      "stored_mean": 0.4127332570031285,
+      "shots": {
+        "3": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.4129147314599582,
+          "argmax": 0.6785714285714286,
+          "n_ge_015": 7
+        },
+        "2": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.2911734026124967,
+          "argmax": 0.2857142857142857,
+          "n_ge_015": 6
+        },
+        "1": null
+      }
+    },
+    {
+      "title": "Final→QLast",
+      "source": "Final→QLast",
+      "n_heads": 18,
+      "stored_mean": 0.2330564298615274,
+      "shots": {
+        "3": {
+          "n_heads": 18,
+          "n_obs": 360,
+          "score": 0.2330602043515278,
+          "argmax": 0.3888888888888889,
+          "n_ge_015": 18
+        },
+        "2": {
+          "n_heads": 18,
+          "n_obs": 360,
+          "score": 0.2403727935006221,
+          "argmax": 0.40555555555555556,
+          "n_ge_015": 17
+        },
+        "1": {
+          "n_heads": 18,
+          "n_obs": 360,
+          "score": 0.23618773472909296,
+          "argmax": 0.41666666666666674,
+          "n_ge_015": 16
+        }
+      }
+    },
+    {
+      "title": "末例首位→上一例首位",
+      "source": "DemoOut1→Demo2Out1",
+      "n_heads": 21,
+      "stored_mean": 0.35095972711805234,
+      "shots": {
+        "3": {
+          "n_heads": 21,
+          "n_obs": 420,
+          "score": 0.3509329420582314,
+          "argmax": 0.5904761904761904,
+          "n_ge_015": 21
+        },
+        "2": {
+          "n_heads": 21,
+          "n_obs": 420,
+          "score": 0.41015109974908415,
+          "argmax": 0.5904761904761904,
+          "n_ge_015": 19
+        },
+        "1": null
+      },
+      "one_final": {
+        "n_heads": 21,
+        "n_obs": 420,
+        "score": 0.09762821786628481,
+        "argmax": 0.1357142857142857,
+        "n_ge_015": 5
+      },
+      "one_final_edge": "Final→DemoOut1"
+    },
+    {
+      "title": "末例首位→示例1首位",
+      "source": "DemoOut1→Demo1Out1",
+      "n_heads": 8,
+      "stored_mean": 0.3519308890048705,
+      "shots": {
+        "3": {
+          "n_heads": 8,
+          "n_obs": 160,
+          "score": 0.351911088750785,
+          "argmax": 0.59375,
+          "n_ge_015": 8
+        },
+        "2": {
+          "n_heads": 8,
+          "n_obs": 160,
+          "score": 0.35069759215111845,
+          "argmax": 0.5125000000000001,
+          "n_ge_015": 7
+        },
+        "1": null
+      }
+    },
+    {
+      "title": "末例末位→上一例末位",
+      "source": "DemoOutN→Demo2OutN",
+      "n_heads": 24,
+      "stored_mean": 0.31816564004948306,
+      "shots": {
+        "3": {
+          "n_heads": 24,
+          "n_obs": 480,
+          "score": 0.3180497602947677,
+          "argmax": 0.5770833333333333,
+          "n_ge_015": 24
+        },
+        "2": {
+          "n_heads": 24,
+          "n_obs": 480,
+          "score": 0.308227094229854,
+          "argmax": 0.5395833333333333,
+          "n_ge_015": 22
+        },
+        "1": null
+      },
+      "one_final": {
+        "n_heads": 24,
+        "n_obs": 480,
+        "score": 0.06629618089533701,
+        "argmax": 0.06666666666666668,
+        "n_ge_015": 5
+      },
+      "one_final_edge": "Final→DemoOutN"
+    },
+    {
+      "title": "末例末位→示例1末位",
+      "source": "DemoOutN→Demo1OutN",
+      "n_heads": 4,
+      "stored_mean": 0.2725626524899781,
+      "shots": {
+        "3": {
+          "n_heads": 4,
+          "n_obs": 80,
+          "score": 0.27270895734475287,
+          "argmax": 0.525,
+          "n_ge_015": 4
+        },
+        "2": {
+          "n_heads": 4,
+          "n_obs": 80,
+          "score": 0.24186681811097516,
+          "argmax": 0.4125,
+          "n_ge_015": 3
+        },
+        "1": null
+      }
+    },
+    {
+      "title": "末格前→上一例末格",
+      "source": "DemoOutN-→Demo2OutN",
+      "n_heads": 35,
+      "stored_mean": 0.3103050138694691,
+      "shots": {
+        "3": {
+          "n_heads": 35,
+          "n_obs": 700,
+          "score": 0.31028410421908914,
+          "argmax": 0.5128571428571428,
+          "n_ge_015": 35
+        },
+        "2": {
+          "n_heads": 35,
+          "n_obs": 700,
+          "score": 0.35224019767250864,
+          "argmax": 0.537142857142857,
+          "n_ge_015": 33
+        },
+        "1": null
+      },
+      "one_final": {
+        "n_heads": 35,
+        "n_obs": 700,
+        "score": 0.0797820349728262,
+        "argmax": 0.07714285714285714,
+        "n_ge_015": 8
+      },
+      "one_final_edge": "Final→DemoOutN"
+    },
+    {
+      "title": "末格前→示例1末格",
+      "source": "DemoOutN-→Demo1OutN",
+      "n_heads": 9,
+      "stored_mean": 0.32390566890179695,
+      "shots": {
+        "3": {
+          "n_heads": 9,
+          "n_obs": 180,
+          "score": 0.3241541396800635,
+          "argmax": 0.49444444444444446,
+          "n_ge_015": 9
+        },
+        "2": {
+          "n_heads": 9,
+          "n_obs": 180,
+          "score": 0.3775089665070279,
+          "argmax": 0.5666666666666668,
+          "n_ge_015": 9
+        },
+        "1": null
+      }
+    },
+    {
+      "title": "示例2末格前→示例1末格",
+      "source": "Demo2OutN-→Demo1OutN",
+      "n_heads": 47,
+      "stored_mean": 0.34617666642198924,
+      "shots": {
+        "3": {
+          "n_heads": 47,
+          "n_obs": 940,
+          "score": 0.34628319486014625,
+          "argmax": 0.524468085106383,
+          "n_ge_015": 47
+        },
+        "2": {
+          "n_heads": 47,
+          "n_obs": 940,
+          "score": 0.3462747678140852,
+          "argmax": 0.524468085106383,
+          "n_ge_015": 47
+        },
+        "1": null
+      },
+      "one_final": {
+        "n_heads": 47,
+        "n_obs": 940,
+        "score": 0.07397031537314638,
+        "argmax": 0.08085106382978723,
+        "n_ge_015": 9
+      },
+      "one_final_edge": "Final→DemoOutN"
+    },
+    {
+      "title": "QLast→最后一例Query末位",
+      "source": "QLast→DemoQLast",
+      "n_heads": 15,
+      "stored_mean": 0.29289635960633553,
+      "shots": {
+        "3": {
+          "n_heads": 15,
+          "n_obs": 300,
+          "score": 0.2930039599475761,
+          "argmax": 0.49999999999999994,
+          "n_ge_015": 15
+        },
+        "2": {
+          "n_heads": 15,
+          "n_obs": 300,
+          "score": 0.38805667298535496,
+          "argmax": 0.6233333333333333,
+          "n_ge_015": 15
+        },
+        "1": {
+          "n_heads": 15,
+          "n_obs": 300,
+          "score": 0.34864178281975916,
+          "argmax": 0.5033333333333333,
+          "n_ge_015": 12
+        }
+      }
+    },
+    {
+      "title": "QLast→示例1 Query末位",
+      "source": "QLast→Demo1QLast",
+      "n_heads": 7,
+      "stored_mean": 0.24453766882777145,
+      "shots": {
+        "3": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.24464088314936294,
+          "argmax": 0.42142857142857143,
+          "n_ge_015": 7
+        },
+        "2": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.21242742108214382,
+          "argmax": 0.3,
+          "n_ge_015": 5
+        },
+        "1": {
+          "n_heads": 7,
+          "n_obs": 140,
+          "score": 0.2859466703163759,
+          "argmax": 0.3785714285714286,
+          "n_ge_015": 6
+        }
+      }
+    },
+    {
+      "title": "QLast→示例2 Query末位",
+      "source": "QLast→Demo2QLast",
+      "n_heads": 14,
+      "stored_mean": 0.2870639382375105,
+      "shots": {
+        "3": {
+          "n_heads": 14,
+          "n_obs": 280,
+          "score": 0.28712723316192357,
+          "argmax": 0.44642857142857145,
+          "n_ge_015": 14
+        },
+        "2": {
+          "n_heads": 14,
+          "n_obs": 280,
+          "score": 0.28215698997893407,
+          "argmax": 0.40357142857142847,
+          "n_ge_015": 12
+        },
+        "1": null
+      }
+    }
+  ]
+}

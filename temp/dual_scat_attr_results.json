@@ -1,0 +1,4530 @@
+{
+  "time": "2026-10-19 02:10:09",
+  "n": 20,
+  "n_correct": 20,
+  "mean_gold_logit": 27.59765625,
+  "task_ids": [
+    "move_to_match_0000",
+    "move_to_match_0001",
+    "move_to_match_0002",
+    "move_to_match_0003",
+    "move_to_match_0004",
+    "move_to_match_0005",
+    "move_to_match_0006",
+    "move_to_match_0007",
+    "move_to_match_0008",
+    "move_to_match_0009",
+    "move_to_match_0012",
+    "move_to_match_0014",
+    "move_to_match_0015",
+    "move_to_match_0017",
+    "move_to_match_0018",
+    "move_to_match_0019",
+    "move_to_match_0020",
+    "move_to_match_0022",
+    "move_to_match_0023",
+    "move_to_match_0024"
+  ],
+  "k": [
+    7,
+    8,
+    8,
+    8,
+    6,
+    6,
+    7,
+    9,
+    9,
+    4,
+    8,
+    8,
+    6,
+    6,
+    7,
+    9,
+    7,
+    8,
+    3,
+    5
+  ],
+  "edges": {
+    "Final→Copy": {
+      "query": "Final",
+      "key": "Copy",
+      "n_ge": 75,
+      "n_strong": 73,
+      "mean_strong": 0.3161768738614166,
+      "mean_argmax": 0.5931506849315069,
+      "heads": [
+        {
+          "layer": 55,
+          "head": 39,
+          "score": 0.7520924150943756,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05400717395241372
+        },
+        {
+          "layer": 58,
+          "head": 60,
+          "score": 0.751742784678936,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.04641378489613999
+        },
+        {
+          "layer": 54,
+          "head": 22,
+          "score": 0.739425441622734,
+          "argmax_rate": 0.95,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.046534896792582006
+        },
+        {
+          "layer": 52,
+          "head": 36,
+          "score": 0.7144477665424347,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.057617095171008256
+        },
+        {
+          "layer": 51,
+          "head": 6,
+          "score": 0.6250826127827167,
+          "argmax_rate": 0.9,
+          "rival": "DemoOut1",
+          "rival_score": 0.09248467832803726
+        },
+        {
+          "layer": 52,
+          "head": 51,
+          "score": 0.6032588675618171,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06625795460422523
+        },
+        {
+          "layer": 53,
+          "head": 19,
+          "score": 0.6027739331126213,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.053779218392446634
+        },
+        {
+          "layer": 52,
+          "head": 35,
+          "score": 0.517154847830534,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.072538248822093
+        },
+        {
+          "layer": 57,
+          "head": 13,
+          "score": 0.5145955118350685,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07965096591506153
+        },
+        {
+          "layer": 52,
+          "head": 33,
+          "score": 0.5060069777071476,
+          "argmax_rate": 0.85,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0388444684445858
+        },
+        {
+          "layer": 52,
+          "head": 7,
+          "score": 0.47526250332593917,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06209821302909404
+        },
+        {
+          "layer": 58,
+          "head": 59,
+          "score": 0.4529094107449055,
+          "argmax_rate": 0.95,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06892916227225214
+        },
+        {
+          "layer": 54,
+          "head": 23,
+          "score": 0.4524717852473259,
+          "argmax_rate": 0.85,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.04176882673054934
+        },
+        {
+          "layer": 49,
+          "head": 60,
+          "score": 0.4479777220636606,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.10360924220876769
+        },
+        {
+          "layer": 58,
+          "head": 11,
+          "score": 0.43281464874744413,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06065042285481468
+        },
+        {
+          "layer": 57,
+          "head": 47,
+          "score": 0.42862846702337265,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.059488556848373265
+        },
+        {
+          "layer": 58,
+          "head": 57,
+          "score": 0.4141943782567978,
+          "argmax_rate": 0.9,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05780373241286725
+        },
+        {
+          "layer": 50,
+          "head": 27,
+          "score": 0.40809548161923886,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.11309765347541542
+        },
+        {
+          "layer": 50,
+          "head": 36,
+          "score": 0.40271502882242205,
+          "argmax_rate": 0.65,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.15725879766978323
+        },
+        {
+          "layer": 58,
+          "head": 12,
+          "score": 0.39949807077646254,
+          "argmax_rate": 0.65,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07320943709928543
+        },
+        {
+          "layer": 58,
+          "head": 56,
+          "score": 0.39728542119264604,
+          "argmax_rate": 0.9,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07420667028054595
+        },
+        {
+          "layer": 50,
+          "head": 25,
+          "score": 0.3913740314543247,
+          "argmax_rate": 0.95,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.09549015900120139
+        },
+        {
+          "layer": 53,
+          "head": 16,
+          "score": 0.352130064740777,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.10987091753631831
+        },
+        {
+          "layer": 57,
+          "head": 15,
+          "score": 0.34626439586281776,
+          "argmax_rate": 0.65,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0807970738504082
+        },
+        {
+          "layer": 52,
+          "head": 32,
+          "score": 0.3374249055981636,
+          "argmax_rate": 0.65,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0594977657077834
+        },
+        {
+          "layer": 55,
+          "head": 38,
+          "score": 0.3277815666049719,
+          "argmax_rate": 0.6,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.03207196281000506
+        },
+        {
+          "layer": 51,
+          "head": 53,
+          "score": 0.32250738311558963,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07800490719964728
+        },
+        {
+          "layer": 58,
+          "head": 13,
+          "score": 0.3217680025845766,
+          "argmax_rate": 0.4,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.11123181700240821
+        },
+        {
+          "layer": 55,
+          "head": 37,
+          "score": 0.3204859349876642,
+          "argmax_rate": 0.5,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.11061904653906822
+        },
+        {
+          "layer": 57,
+          "head": 11,
+          "score": 0.318934641033411,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0770286273676902
+        },
+        {
+          "layer": 51,
+          "head": 54,
+          "score": 0.30584404077380895,
+          "argmax_rate": 0.55,
+          "rival": "DemoOut1",
+          "rival_score": 0.048886478052008894
+        },
+        {
+          "layer": 53,
+          "head": 33,
+          "score": 0.2992395333945751,
+          "argmax_rate": 0.5,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.03740358054637909
+        },
+        {
+          "layer": 55,
+          "head": 15,
+          "score": 0.27285514660179616,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.12498516134219244
+        },
+        {
+          "layer": 48,
+          "head": 26,
+          "score": 0.2610496999695897,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06381768388673663
+        },
+        {
+          "layer": 51,
+          "head": 49,
+          "score": 0.26077769240364435,
+          "argmax_rate": 0.4,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07635945621877908
+        },
+        {
+          "layer": 58,
+          "head": 8,
+          "score": 0.2607283104211092,
+          "argmax_rate": 0.65,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.11291415810119361
+        },
+        {
+          "layer": 48,
+          "head": 57,
+          "score": 0.2604979738593102,
+          "argmax_rate": 0.75,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.08865054864436388
+        },
+        {
+          "layer": 48,
+          "head": 44,
+          "score": 0.25811405964195727,
+          "argmax_rate": 0.6,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.08073397395201028
+        },
+        {
+          "layer": 53,
+          "head": 54,
+          "score": 0.2578561808913946,
+          "argmax_rate": 0.55,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.08542098812758922
+        },
+        {
+          "layer": 58,
+          "head": 9,
+          "score": 0.25585101982578634,
+          "argmax_rate": 0.35,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.02488682956318371
+        },
+        {
+          "layer": 50,
+          "head": 61,
+          "score": 0.24823408722877502,
+          "argmax_rate": 0.65,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07681473065167665
+        },
+        {
+          "layer": 54,
+          "head": 16,
+          "score": 0.24462776966392993,
+          "argmax_rate": 0.4,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0670467682997696
+        },
+        {
+          "layer": 59,
+          "head": 31,
+          "score": 0.2398786747828126,
+          "argmax_rate": 0.45,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07973681123112328
+        },
+        {
+          "layer": 50,
+          "head": 58,
+          "score": 0.23291875347495078,
+          "argmax_rate": 0.95,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05485063572414219
+        },
+        {
+          "layer": 49,
+          "head": 57,
+          "score": 0.2298014828003943,
+          "argmax_rate": 0.5,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.15637300102971494
+        },
+        {
+          "layer": 54,
+          "head": 21,
+          "score": 0.2287350069731474,
+          "argmax_rate": 0.3,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.036911122198216614
+        },
+        {
+          "layer": 48,
+          "head": 60,
+          "score": 0.22633020654320718,
+          "argmax_rate": 0.75,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0781412567012012
+        },
+        {
+          "layer": 51,
+          "head": 52,
+          "score": 0.21292940312996506,
+          "argmax_rate": 0.2,
+          "rival": "DemoOut1",
+          "rival_score": 0.042976703378371894
+        },
+        {
+          "layer": 53,
+          "head": 35,
+          "score": 0.2064576918259263,
+          "argmax_rate": 0.45,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.1360822655260563
+        },
+        {
+          "layer": 53,
+          "head": 51,
+          "score": 0.20108331628143788,
+          "argmax_rate": 0.25,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05457685855217278
+        },
+        {
+          "layer": 52,
+          "head": 37,
+          "score": 0.20057184398174285,
+          "argmax_rate": 0.55,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07411557007580996
+        },
+        {
+          "layer": 51,
+          "head": 50,
+          "score": 0.19985609948635102,
+          "argmax_rate": 0.45,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.1021032433025539
+        },
+        {
+          "layer": 59,
+          "head": 6,
+          "score": 0.19975860761478542,
+          "argmax_rate": 0.25,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.08068828452378511
+        },
+        {
+          "layer": 48,
+          "head": 6,
+          "score": 0.1956814553588629,
+          "argmax_rate": 0.6,
+          "rival": "D3Copy",
+          "rival_score": 0.048309113434515896
+        },
+        {
+          "layer": 52,
+          "head": 48,
+          "score": 0.19549151696264744,
+          "argmax_rate": 0.45,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05060161829314893
+        },
+        {
+          "layer": 49,
+          "head": 63,
+          "score": 0.19160545393824577,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.04899143702350557
+        },
+        {
+          "layer": 53,
+          "head": 52,
+          "score": 0.18899560682475566,
+          "argmax_rate": 0.3,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.054577202443033455
+        },
+        {
+          "layer": 53,
+          "head": 6,
+          "score": 0.18736751871183516,
+          "argmax_rate": 0.2,
+          "rival": "Self",
+          "rival_score": 0.03221310151857324
+        },
+        {
+          "layer": 53,
+          "head": 36,
+          "score": 0.18581105396151543,
+          "argmax_rate": 0.5,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0516660382039845
+        },
+        {
+          "layer": 59,
+          "head": 27,
+          "score": 0.1836671420838684,
+          "argmax_rate": 0.1,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07704573561204597
+        },
+        {
+          "layer": 48,
+          "head": 31,
+          "score": 0.17195989126339556,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06851977994665504
+        },
+        {
+          "layer": 58,
+          "head": 61,
+          "score": 0.17102676425129176,
+          "argmax_rate": 0.1,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.021309110292349942
+        },
+        {
+          "layer": 51,
+          "head": 39,
+          "score": 0.17035715244710445,
+          "argmax_rate": 0.4,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05621325578540563
+        },
+        {
+          "layer": 48,
+          "head": 54,
+          "score": 0.16994371954351664,
+          "argmax_rate": 0.5,
+          "rival": "DemoOut1",
+          "rival_score": 0.06749770226888359
+        },
+        {
+          "layer": 50,
+          "head": 60,
+          "score": 0.16612925436347722,
+          "argmax_rate": 0.6,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.11341976840049028
+        },
+        {
+          "layer": 50,
+          "head": 31,
+          "score": 0.1652693759649992,
+          "argmax_rate": 0.25,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.09496093280613423
+        },
+        {
+          "layer": 58,
+          "head": 62,
+          "score": 0.1649147378280759,
+          "argmax_rate": 0.3,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.03780470518395305
+        },
+        {
+          "layer": 54,
+          "head": 19,
+          "score": 0.15857264427468182,
+          "argmax_rate": 0.2,
+          "rival": "DemoOut1",
+          "rival_score": 0.104233831865713
+        },
+        {
+          "layer": 59,
+          "head": 3,
+          "score": 0.158061712840572,
+          "argmax_rate": 0.1,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0660368429729715
+        },
+        {
+          "layer": 51,
+          "head": 55,
+          "score": 0.15705595472827555,
+          "argmax_rate": 0.5,
+          "rival": "DemoOut1",
+          "rival_score": 0.13012582780793308
+        },
+        {
+          "layer": 54,
+          "head": 20,
+          "score": 0.15491910129785538,
+          "argmax_rate": 0.25,
+          "rival": "Self",
+          "rival_score": 0.038601845316588876
+        },
+        {
+          "layer": 55,
+          "head": 34,
+          "score": 0.1525712490081787,
+          "argmax_rate": 0.05,
+          "rival": "Self",
+          "rival_score": 0.023604897293262185
+        },
+        {
+          "layer": 52,
+          "head": 15,
+          "score": 0.15040888208895922,
+          "argmax_rate": 0.35,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.09016090193763375
+        }
+      ]
+    },
+    "Final→DemoOut1": {
+      "query": "Final",
+      "key": "DemoOut1",
+      "n_ge": 45,
+      "n_strong": 23,
+      "mean_strong": 0.35216865164592215,
+      "mean_argmax": 0.6391304347826086,
+      "heads": [
+        {
+          "layer": 47,
+          "head": 20,
+          "score": 0.685192096233368,
+          "argmax_rate": 0.95,
+          "rival": "Demo2Out1",
+          "rival_score": 0.21627382859587668
+        },
+        {
+          "layer": 41,
+          "head": 11,
+          "score": 0.6207077085971833,
+          "argmax_rate": 0.95,
+          "rival": "Demo1Out1",
+          "rival_score": 0.19538743775337936
+        },
+        {
+          "layer": 51,
+          "head": 43,
+          "score": 0.5148846819996834,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.36908305920660495
+        },
+        {
+          "layer": 52,
+          "head": 54,
+          "score": 0.5084830403327942,
+          "argmax_rate": 0.85,
+          "rival": "Demo1Out1",
+          "rival_score": 0.1509007899556309
+        },
+        {
+          "layer": 41,
+          "head": 8,
+          "score": 0.4866106972098351,
+          "argmax_rate": 0.95,
+          "rival": "Demo2Out1",
+          "rival_score": 0.0144397301832214
+        },
+        {
+          "layer": 41,
+          "head": 15,
+          "score": 0.48277921304106713,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.3550246175378561
+        },
+        {
+          "layer": 50,
+          "head": 29,
+          "score": 0.47762053590267894,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.26754899257794024
+        },
+        {
+          "layer": 45,
+          "head": 35,
+          "score": 0.47477899193763734,
+          "argmax_rate": 1.0,
+          "rival": "WinOther",
+          "rival_score": 0.07400677169207484
+        },
+        {
+          "layer": 43,
+          "head": 37,
+          "score": 0.43581893518567083,
+          "argmax_rate": 0.95,
+          "rival": "Demo2Out1",
+          "rival_score": 0.05535621135495603
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "score": 0.42440378703176973,
+          "argmax_rate": 0.6,
+          "rival": "Demo2Out1",
+          "rival_score": 0.28029285268858073
+        },
+        {
+          "layer": 44,
+          "head": 56,
+          "score": 0.4066892027854919,
+          "argmax_rate": 0.6,
+          "rival": "Demo2Out1",
+          "rival_score": 0.2230555212125182
+        },
+        {
+          "layer": 47,
+          "head": 22,
+          "score": 0.3185743041336536,
+          "argmax_rate": 0.85,
+          "rival": "Demo2Out1",
+          "rival_score": 0.14840285889804364
+        },
+        {
+          "layer": 52,
+          "head": 59,
+          "score": 0.27285098396241664,
+          "argmax_rate": 0.45,
+          "rival": "WinOther",
+          "rival_score": 0.2539898993447423
+        },
+        {
+          "layer": 44,
+          "head": 12,
+          "score": 0.22870510965585708,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.14971723649650812
+        },
+        {
+          "layer": 50,
+          "head": 54,
+          "score": 0.21602585054934026,
+          "argmax_rate": 0.6,
+          "rival": "Demo2Out1",
+          "rival_score": 0.15341769997030497
+        },
+        {
+          "layer": 41,
+          "head": 37,
+          "score": 0.20845711268484593,
+          "argmax_rate": 0.1,
+          "rival": "Demo2Out1",
+          "rival_score": 0.057354722172021866
+        },
+        {
+          "layer": 42,
+          "head": 51,
+          "score": 0.20641633048653601,
+          "argmax_rate": 0.75,
+          "rival": "Demo2Out1",
+          "rival_score": 0.15845432318747044
+        },
+        {
+          "layer": 47,
+          "head": 58,
+          "score": 0.20599362989887596,
+          "argmax_rate": 0.65,
+          "rival": "Demo1Out1",
+          "rival_score": 0.12451549787074327
+        },
+        {
+          "layer": 45,
+          "head": 37,
+          "score": 0.20255402587354182,
+          "argmax_rate": 0.15,
+          "rival": "Self",
+          "rival_score": 0.06304191164672375
+        },
+        {
+          "layer": 45,
+          "head": 30,
+          "score": 0.20205183438956736,
+          "argmax_rate": 0.4,
+          "rival": "Demo1Out1",
+          "rival_score": 0.18466831017285584
+        },
+        {
+          "layer": 42,
+          "head": 54,
+          "score": 0.18377638086676598,
+          "argmax_rate": 0.6,
+          "rival": "Demo2Out1",
+          "rival_score": 0.11344369612634182
+        },
+        {
+          "layer": 57,
+          "head": 21,
+          "score": 0.17940590679645538,
+          "argmax_rate": 0.2,
+          "rival": "WinOther",
+          "rival_score": 0.15177429057657718
+        },
+        {
+          "layer": 62,
+          "head": 15,
+          "score": 0.15709862830117344,
+          "argmax_rate": 0.3,
+          "rival": "Demo2Out1",
+          "rival_score": 0.08385729743167758
+        }
+      ]
+    },
+    "Final→Demo1Out1": {
+      "query": "Final",
+      "key": "Demo1Out1",
+      "n_ge": 29,
+      "n_strong": 15,
+      "mean_strong": 0.3311397453956306,
+      "mean_argmax": 0.5766666666666667,
+      "heads": [
+        {
+          "layer": 47,
+          "head": 17,
+          "score": 0.8169735699892045,
+          "argmax_rate": 1.0,
+          "rival": "Demo2Out1",
+          "rival_score": 0.11297092591412365
+        },
+        {
+          "layer": 41,
+          "head": 10,
+          "score": 0.6294551819562912,
+          "argmax_rate": 1.0,
+          "rival": "Demo2Out1",
+          "rival_score": 0.08679085141047835
+        },
+        {
+          "layer": 41,
+          "head": 13,
+          "score": 0.46928356736898424,
+          "argmax_rate": 0.9,
+          "rival": "Demo2Out1",
+          "rival_score": 0.16622084192931652
+        },
+        {
+          "layer": 47,
+          "head": 54,
+          "score": 0.378211410343647,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.24108141288161278
+        },
+        {
+          "layer": 47,
+          "head": 23,
+          "score": 0.3778454940766096,
+          "argmax_rate": 0.55,
+          "rival": "Demo2Out1",
+          "rival_score": 0.3104662075638771
+        },
+        {
+          "layer": 27,
+          "head": 43,
+          "score": 0.3485711395740509,
+          "argmax_rate": 0.8,
+          "rival": "DemoOut1",
+          "rival_score": 0.0368806853890419
+        },
+        {
+          "layer": 43,
+          "head": 18,
+          "score": 0.3224323382601142,
+          "argmax_rate": 0.65,
+          "rival": "DemoOut1",
+          "rival_score": 0.23720097662881018
+        },
+        {
+          "layer": 52,
+          "head": 17,
+          "score": 0.3015795901417732,
+          "argmax_rate": 0.5,
+          "rival": "DemoOut1",
+          "rival_score": 0.24090600153431296
+        },
+        {
+          "layer": 28,
+          "head": 43,
+          "score": 0.24631795324385167,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.011839203094132245
+        },
+        {
+          "layer": 49,
+          "head": 53,
+          "score": 0.22018415573984385,
+          "argmax_rate": 0.4,
+          "rival": "DemoOut1",
+          "rival_score": 0.19797798413783313
+        },
+        {
+          "layer": 35,
+          "head": 58,
+          "score": 0.1983316795900464,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.062534004682675
+        },
+        {
+          "layer": 45,
+          "head": 17,
+          "score": 0.17254044571891428,
+          "argmax_rate": 0.4,
+          "rival": "DemoOut1",
+          "rival_score": 0.07588403747067787
+        },
+        {
+          "layer": 39,
+          "head": 9,
+          "score": 0.16716766282916068,
+          "argmax_rate": 0.5,
+          "rival": "Demo2Out1",
+          "rival_score": 0.016211382776964454
+        },
+        {
+          "layer": 47,
+          "head": 49,
+          "score": 0.16670881323516368,
+          "argmax_rate": 0.15,
+          "rival": "Demo2Out1",
+          "rival_score": 0.13275440679863096
+        },
+        {
+          "layer": 18,
+          "head": 55,
+          "score": 0.15149317886680363,
+          "argmax_rate": 0.0,
+          "rival": "Demo2Out1",
+          "rival_score": 0.016453444538637996
+        }
+      ]
+    },
+    "Final→Demo2Out1": {
+      "query": "Final",
+      "key": "Demo2Out1",
+      "n_ge": 35,
+      "n_strong": 22,
+      "mean_strong": 0.32824312941150063,
+      "mean_argmax": 0.5454545454545454,
+      "heads": [
+        {
+          "layer": 42,
+          "head": 36,
+          "score": 0.5171621397137642,
+          "argmax_rate": 1.0,
+          "rival": "DemoOut1",
+          "rival_score": 0.1798682503402233
+        },
+        {
+          "layer": 42,
+          "head": 48,
+          "score": 0.5019040405750275,
+          "argmax_rate": 0.8,
+          "rival": "Demo1Out1",
+          "rival_score": 0.2672237865626812
+        },
+        {
+          "layer": 47,
+          "head": 55,
+          "score": 0.4661715354770422,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.26314359698444606
+        },
+        {
+          "layer": 48,
+          "head": 7,
+          "score": 0.4588939041830599,
+          "argmax_rate": 0.65,
+          "rival": "DemoOut1",
+          "rival_score": 0.41389760402962567
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.453393729031086,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.26265777833759785
+        },
+        {
+          "layer": 52,
+          "head": 26,
+          "score": 0.4337007127702236,
+          "argmax_rate": 0.85,
+          "rival": "DemoOut1",
+          "rival_score": 0.15390369459055364
+        },
+        {
+          "layer": 42,
+          "head": 55,
+          "score": 0.4172710098326206,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.3119344934821129
+        },
+        {
+          "layer": 42,
+          "head": 35,
+          "score": 0.40759308114647863,
+          "argmax_rate": 0.5,
+          "rival": "Demo1Out1",
+          "rival_score": 0.3631217204034328
+        },
+        {
+          "layer": 48,
+          "head": 19,
+          "score": 0.38293525762856007,
+          "argmax_rate": 0.65,
+          "rival": "Demo1Out1",
+          "rival_score": 0.3132312446832657
+        },
+        {
+          "layer": 44,
+          "head": 61,
+          "score": 0.38235056176781657,
+          "argmax_rate": 0.55,
+          "rival": "DemoOut1",
+          "rival_score": 0.2179981824941933
+        },
+        {
+          "layer": 45,
+          "head": 32,
+          "score": 0.36817691251635554,
+          "argmax_rate": 0.45,
+          "rival": "DemoOut1",
+          "rival_score": 0.32835817262530326
+        },
+        {
+          "layer": 44,
+          "head": 60,
+          "score": 0.30244370773434637,
+          "argmax_rate": 0.55,
+          "rival": "DemoOut1",
+          "rival_score": 0.22413727901875974
+        },
+        {
+          "layer": 44,
+          "head": 57,
+          "score": 0.30036358051002027,
+          "argmax_rate": 0.45,
+          "rival": "DemoOut1",
+          "rival_score": 0.28401477485895155
+        },
+        {
+          "layer": 48,
+          "head": 16,
+          "score": 0.27539579980075357,
+          "argmax_rate": 0.45,
+          "rival": "DemoOut1",
+          "rival_score": 0.1745324435643852
+        },
+        {
+          "layer": 45,
+          "head": 6,
+          "score": 0.27235637260600926,
+          "argmax_rate": 0.35,
+          "rival": "Demo1Out1",
+          "rival_score": 0.23870414970442652
+        },
+        {
+          "layer": 48,
+          "head": 0,
+          "score": 0.21540243569761514,
+          "argmax_rate": 0.45,
+          "rival": "DemoOut1",
+          "rival_score": 0.14761543734930455
+        },
+        {
+          "layer": 52,
+          "head": 29,
+          "score": 0.21422412805259228,
+          "argmax_rate": 0.35,
+          "rival": "DemoOut1",
+          "rival_score": 0.20754742734134196
+        },
+        {
+          "layer": 52,
+          "head": 30,
+          "score": 0.18512969594448805,
+          "argmax_rate": 0.3,
+          "rival": "DemoOut1",
+          "rival_score": 0.15610622430685908
+        },
+        {
+          "layer": 41,
+          "head": 9,
+          "score": 0.18062821552157401,
+          "argmax_rate": 0.25,
+          "rival": "DemoOut1",
+          "rival_score": 0.11243637669831515
+        },
+        {
+          "layer": 48,
+          "head": 25,
+          "score": 0.18039240147918462,
+          "argmax_rate": 0.4,
+          "rival": "DemoOut1",
+          "rival_score": 0.1714738913346082
+        },
+        {
+          "layer": 48,
+          "head": 1,
+          "score": 0.15461820082273334,
+          "argmax_rate": 0.4,
+          "rival": "DemoOut1",
+          "rival_score": 0.10533750345930457
+        },
+        {
+          "layer": 50,
+          "head": 37,
+          "score": 0.15084142424166203,
+          "argmax_rate": 0.5,
+          "rival": "DemoOut1",
+          "rival_score": 0.11099632792174816
+        }
+      ]
+    },
+    "Final→QLast": {
+      "query": "Final",
+      "key": "QLast",
+      "n_ge": 14,
+      "n_strong": 14,
+      "mean_strong": 0.19253286590267507,
+      "mean_argmax": 0.31071428571428567,
+      "heads": [
+        {
+          "layer": 41,
+          "head": 36,
+          "score": 0.29334348291158674,
+          "argmax_rate": 0.95,
+          "rival": "Self",
+          "rival_score": 0.016054406156763436
+        },
+        {
+          "layer": 43,
+          "head": 50,
+          "score": 0.22987768650054932,
+          "argmax_rate": 0.55,
+          "rival": "Self",
+          "rival_score": 0.014107324578799308
+        },
+        {
+          "layer": 51,
+          "head": 20,
+          "score": 0.21408696919679643,
+          "argmax_rate": 0.35,
+          "rival": "Self",
+          "rival_score": 0.09615250825881957
+        },
+        {
+          "layer": 47,
+          "head": 61,
+          "score": 0.20372558515518904,
+          "argmax_rate": 0.15,
+          "rival": "WinOther",
+          "rival_score": 0.023900617368053646
+        },
+        {
+          "layer": 45,
+          "head": 38,
+          "score": 0.18742822278290988,
+          "argmax_rate": 0.35,
+          "rival": "DemoQLast",
+          "rival_score": 0.037974066892638804
+        },
+        {
+          "layer": 43,
+          "head": 51,
+          "score": 0.1843603577464819,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0181820411933586
+        },
+        {
+          "layer": 32,
+          "head": 39,
+          "score": 0.18194594606757164,
+          "argmax_rate": 0.05,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.02729446687735617
+        },
+        {
+          "layer": 51,
+          "head": 16,
+          "score": 0.1802578391507268,
+          "argmax_rate": 0.15,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.01058782342588529
+        },
+        {
+          "layer": 51,
+          "head": 3,
+          "score": 0.17914545126259326,
+          "argmax_rate": 0.3,
+          "rival": "Self",
+          "rival_score": 0.03550184210762382
+        },
+        {
+          "layer": 45,
+          "head": 29,
+          "score": 0.17656102105975152,
+          "argmax_rate": 0.25,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.017983363172970713
+        },
+        {
+          "layer": 24,
+          "head": 61,
+          "score": 0.1751877089962363,
+          "argmax_rate": 0.25,
+          "rival": "Demo1QLast",
+          "rival_score": 0.009064240951556713
+        },
+        {
+          "layer": 43,
+          "head": 23,
+          "score": 0.1689425975084305,
+          "argmax_rate": 0.0,
+          "rival": "DemoQLast",
+          "rival_score": 0.012742978206370026
+        },
+        {
+          "layer": 51,
+          "head": 45,
+          "score": 0.16869517806917428,
+          "argmax_rate": 0.2,
+          "rival": "Self",
+          "rival_score": 0.06113076377660036
+        },
+        {
+          "layer": 46,
+          "head": 20,
+          "score": 0.1519020762294531,
+          "argmax_rate": 0.0,
+          "rival": "Self",
+          "rival_score": 0.05304575320333242
+        }
+      ]
+    },
+    "QLast→DemoQLast": {
+      "query": "QLast",
+      "key": "DemoQLast",
+      "n_ge": 22,
+      "n_strong": 17,
+      "mean_strong": 0.2916506521828791,
+      "mean_argmax": 0.5205882352941176,
+      "heads": [
+        {
+          "layer": 41,
+          "head": 14,
+          "score": 0.6434055455029011,
+          "argmax_rate": 0.9,
+          "rival": "Demo2QLast",
+          "rival_score": 0.2406755938194692
+        },
+        {
+          "layer": 45,
+          "head": 33,
+          "score": 0.5006917297840119,
+          "argmax_rate": 0.7,
+          "rival": "Demo2QLast",
+          "rival_score": 0.3042447123676538
+        },
+        {
+          "layer": 41,
+          "head": 35,
+          "score": 0.3545338615775108,
+          "argmax_rate": 0.65,
+          "rival": "Demo2QLast",
+          "rival_score": 0.0979117973940447
+        },
+        {
+          "layer": 60,
+          "head": 27,
+          "score": 0.3535649821162224,
+          "argmax_rate": 0.65,
+          "rival": "Demo2QLast",
+          "rival_score": 0.2404636934399605
+        },
+        {
+          "layer": 39,
+          "head": 12,
+          "score": 0.34889290956780317,
+          "argmax_rate": 0.75,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.03022478272905573
+        },
+        {
+          "layer": 44,
+          "head": 61,
+          "score": 0.3478904850780964,
+          "argmax_rate": 0.8,
+          "rival": "Demo2QLast",
+          "rival_score": 0.10732682150555775
+        },
+        {
+          "layer": 43,
+          "head": 33,
+          "score": 0.2830665562301874,
+          "argmax_rate": 0.4,
+          "rival": "Demo2QLast",
+          "rival_score": 0.09332024168688804
+        },
+        {
+          "layer": 58,
+          "head": 42,
+          "score": 0.27976351166144015,
+          "argmax_rate": 0.55,
+          "rival": "QLast",
+          "rival_score": 0.2269430946558714
+        },
+        {
+          "layer": 41,
+          "head": 60,
+          "score": 0.2527438045479357,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06170105609344319
+        },
+        {
+          "layer": 38,
+          "head": 0,
+          "score": 0.2412813562899828,
+          "argmax_rate": 0.85,
+          "rival": "Demo2QLast",
+          "rival_score": 0.09232486560940742
+        },
+        {
+          "layer": 23,
+          "head": 54,
+          "score": 0.22898320911408518,
+          "argmax_rate": 0.25,
+          "rival": "Demo1QLast",
+          "rival_score": 0.14047002011757287
+        },
+        {
+          "layer": 41,
+          "head": 38,
+          "score": 0.20557724870741367,
+          "argmax_rate": 0.4,
+          "rival": "Demo2QLast",
+          "rival_score": 0.14134086323902012
+        },
+        {
+          "layer": 47,
+          "head": 54,
+          "score": 0.20301735694520176,
+          "argmax_rate": 0.4,
+          "rival": "Demo2QLast",
+          "rival_score": 0.17690262496471404
+        },
+        {
+          "layer": 27,
+          "head": 43,
+          "score": 0.19542490895837544,
+          "argmax_rate": 0.2,
+          "rival": "Demo1QLast",
+          "rival_score": 0.17957725152373313
+        },
+        {
+          "layer": 28,
+          "head": 37,
+          "score": 0.1890779873356223,
+          "argmax_rate": 0.4,
+          "rival": "QLast",
+          "rival_score": 0.11981946006417274
+        },
+        {
+          "layer": 45,
+          "head": 6,
+          "score": 0.1754715137183666,
+          "argmax_rate": 0.15,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.13611206482164562
+        },
+        {
+          "layer": 48,
+          "head": 19,
+          "score": 0.15467411997378805,
+          "argmax_rate": 0.1,
+          "rival": "Demo2QLast",
+          "rival_score": 0.1441627529449761
+        }
+      ]
+    },
+    "QLast→Demo1QLast": {
+      "query": "QLast",
+      "key": "Demo1QLast",
+      "n_ge": 12,
+      "n_strong": 9,
+      "mean_strong": 0.26064423264275927,
+      "mean_argmax": 0.39444444444444443,
+      "heads": [
+        {
+          "layer": 42,
+          "head": 48,
+          "score": 0.5083866067230701,
+          "argmax_rate": 0.7,
+          "rival": "Demo2QLast",
+          "rival_score": 0.38126341737806796
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "score": 0.4792105585336685,
+          "argmax_rate": 0.55,
+          "rival": "DemoQLast",
+          "rival_score": 0.26692520631477235
+        },
+        {
+          "layer": 21,
+          "head": 36,
+          "score": 0.2810179892927408,
+          "argmax_rate": 0.55,
+          "rival": "Demo2QLast",
+          "rival_score": 0.10353844045603182
+        },
+        {
+          "layer": 44,
+          "head": 63,
+          "score": 0.22482963521033525,
+          "argmax_rate": 0.3,
+          "rival": "DemoQLast",
+          "rival_score": 0.17638900820165873
+        },
+        {
+          "layer": 39,
+          "head": 9,
+          "score": 0.1833433773368597,
+          "argmax_rate": 0.7,
+          "rival": "Demo2QLast",
+          "rival_score": 0.09207569099962712
+        },
+        {
+          "layer": 41,
+          "head": 57,
+          "score": 0.17821298916824163,
+          "argmax_rate": 0.25,
+          "rival": "Demo2QLast",
+          "rival_score": 0.07799511664779857
+        },
+        {
+          "layer": 21,
+          "head": 4,
+          "score": 0.16973588839173318,
+          "argmax_rate": 0.2,
+          "rival": "Demo2QLast",
+          "rival_score": 0.023913824174087495
+        },
+        {
+          "layer": 18,
+          "head": 51,
+          "score": 0.16247401266009548,
+          "argmax_rate": 0.2,
+          "rival": "DemoQLast",
+          "rival_score": 0.07878882054228598
+        },
+        {
+          "layer": 26,
+          "head": 27,
+          "score": 0.15858703646808864,
+          "argmax_rate": 0.1,
+          "rival": "DemoQLast",
+          "rival_score": 0.08932642498984933
+        }
+      ]
+    },
+    "QLast→Demo2QLast": {
+      "query": "QLast",
+      "key": "Demo2QLast",
+      "n_ge": 17,
+      "n_strong": 10,
+      "mean_strong": 0.27884938673116266,
+      "mean_argmax": 0.44000000000000006,
+      "heads": [
+        {
+          "layer": 42,
+          "head": 51,
+          "score": 0.3913679108023643,
+          "argmax_rate": 0.5,
+          "rival": "DemoQLast",
+          "rival_score": 0.3642838507890701
+        },
+        {
+          "layer": 48,
+          "head": 7,
+          "score": 0.3888559166574851,
+          "argmax_rate": 0.6,
+          "rival": "DemoQLast",
+          "rival_score": 0.1300029745325446
+        },
+        {
+          "layer": 48,
+          "head": 0,
+          "score": 0.36336800244171175,
+          "argmax_rate": 0.45,
+          "rival": "DemoQLast",
+          "rival_score": 0.2780885631669662
+        },
+        {
+          "layer": 39,
+          "head": 41,
+          "score": 0.35607715845108034,
+          "argmax_rate": 0.6,
+          "rival": "Demo1QLast",
+          "rival_score": 0.18382482025772334
+        },
+        {
+          "layer": 24,
+          "head": 20,
+          "score": 0.31958920918405054,
+          "argmax_rate": 0.45,
+          "rival": "Demo1QLast",
+          "rival_score": 0.15568252220982687
+        },
+        {
+          "layer": 44,
+          "head": 32,
+          "score": 0.22017346434295176,
+          "argmax_rate": 0.45,
+          "rival": "Demo1QLast",
+          "rival_score": 0.09385664518922568
+        },
+        {
+          "layer": 42,
+          "head": 50,
+          "score": 0.20505522657185793,
+          "argmax_rate": 0.35,
+          "rival": "Demo1QLast",
+          "rival_score": 0.12043334008194506
+        },
+        {
+          "layer": 47,
+          "head": 23,
+          "score": 0.1960577180609107,
+          "argmax_rate": 0.35,
+          "rival": "DemoQLast",
+          "rival_score": 0.12345991372130811
+        },
+        {
+          "layer": 43,
+          "head": 10,
+          "score": 0.1874364024028182,
+          "argmax_rate": 0.45,
+          "rival": "Demo1QLast",
+          "rival_score": 0.1378942359238863
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.16051285839639604,
+          "argmax_rate": 0.2,
+          "rival": "DemoQLast",
+          "rival_score": 0.09395509511232376
+        }
+      ]
+    },
+    "QLast→WinK": {
+      "query": "QLast",
+      "key": "WinK",
+      "n_ge": 61,
+      "n_strong": 53,
+      "mean_strong": 0.2722573667660398,
+      "mean_argmax": 0.46132075471698114,
+      "heads": [
+        {
+          "layer": 48,
+          "head": 3,
+          "score": 0.6240165376104414,
+          "argmax_rate": 0.75,
+          "rival": "WinOther",
+          "rival_score": 0.13860803988100087
+        },
+        {
+          "layer": 50,
+          "head": 24,
+          "score": 0.588667048024945,
+          "argmax_rate": 0.8,
+          "rival": "WinOther",
+          "rival_score": 0.10800089904805646
+        },
+        {
+          "layer": 45,
+          "head": 11,
+          "score": 0.5775014080107213,
+          "argmax_rate": 0.75,
+          "rival": "WinOther",
+          "rival_score": 0.18705940030922646
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "score": 0.5499348673038185,
+          "argmax_rate": 0.75,
+          "rival": "WinOther",
+          "rival_score": 0.2260803214583575
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "score": 0.4875522904098034,
+          "argmax_rate": 0.7,
+          "rival": "WinOther",
+          "rival_score": 0.24308532727591228
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "score": 0.43793752510100603,
+          "argmax_rate": 0.6,
+          "rival": "WinOther",
+          "rival_score": 0.2054814198127019
+        },
+        {
+          "layer": 48,
+          "head": 31,
+          "score": 0.4298334255814552,
+          "argmax_rate": 0.7,
+          "rival": "WinOther",
+          "rival_score": 0.1221016270108521
+        },
+        {
+          "layer": 46,
+          "head": 53,
+          "score": 0.41947121419943867,
+          "argmax_rate": 0.65,
+          "rival": "WinOther",
+          "rival_score": 0.1109208389701962
+        },
+        {
+          "layer": 55,
+          "head": 13,
+          "score": 0.35432847584597765,
+          "argmax_rate": 0.85,
+          "rival": "WinOther",
+          "rival_score": 0.11516034070227761
+        },
+        {
+          "layer": 48,
+          "head": 46,
+          "score": 0.32829529359005394,
+          "argmax_rate": 0.7,
+          "rival": "WinOther",
+          "rival_score": 0.15475836633704604
+        },
+        {
+          "layer": 55,
+          "head": 10,
+          "score": 0.32714813593775033,
+          "argmax_rate": 0.45,
+          "rival": "WinOther",
+          "rival_score": 0.12016603608299192
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "score": 0.31101393629796803,
+          "argmax_rate": 0.65,
+          "rival": "WinOther",
+          "rival_score": 0.16892158098053187
+        },
+        {
+          "layer": 49,
+          "head": 59,
+          "score": 0.3075125653296709,
+          "argmax_rate": 0.7,
+          "rival": "WinOther",
+          "rival_score": 0.09302881381008773
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "score": 0.30702240373939277,
+          "argmax_rate": 0.5,
+          "rival": "WinOther",
+          "rival_score": 0.21907413010485471
+        },
+        {
+          "layer": 46,
+          "head": 44,
+          "score": 0.29385302431182936,
+          "argmax_rate": 0.55,
+          "rival": "WinOther",
+          "rival_score": 0.11792667855042964
+        },
+        {
+          "layer": 42,
+          "head": 6,
+          "score": 0.2918044064193964,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.23026535404605966
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "score": 0.2911864733323455,
+          "argmax_rate": 0.5,
+          "rival": "QLast",
+          "rival_score": 0.07055919747217558
+        },
+        {
+          "layer": 42,
+          "head": 7,
+          "score": 0.27475062049925325,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.2207002440118231
+        },
+        {
+          "layer": 45,
+          "head": 59,
+          "score": 0.2726886278949678,
+          "argmax_rate": 0.75,
+          "rival": "WinOther",
+          "rival_score": 0.1975325534120202
+        },
+        {
+          "layer": 45,
+          "head": 9,
+          "score": 0.27082147542387247,
+          "argmax_rate": 0.25,
+          "rival": "WinOther",
+          "rival_score": 0.12305069129215554
+        },
+        {
+          "layer": 46,
+          "head": 50,
+          "score": 0.25923244063742457,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.07341874685371294
+        },
+        {
+          "layer": 47,
+          "head": 7,
+          "score": 0.25849338492844254,
+          "argmax_rate": 0.3,
+          "rival": "WinOther",
+          "rival_score": 0.09818195928819477
+        },
+        {
+          "layer": 58,
+          "head": 8,
+          "score": 0.2575883503537625,
+          "argmax_rate": 0.5,
+          "rival": "WinOther",
+          "rival_score": 0.16553221526555717
+        },
+        {
+          "layer": 36,
+          "head": 23,
+          "score": 0.25262501947581767,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.2169498030329123
+        },
+        {
+          "layer": 40,
+          "head": 63,
+          "score": 0.24570560059510171,
+          "argmax_rate": 0.35,
+          "rival": "WinOther",
+          "rival_score": 0.23619946462422375
+        },
+        {
+          "layer": 39,
+          "head": 35,
+          "score": 0.2418521547690034,
+          "argmax_rate": 0.3,
+          "rival": "WinOther",
+          "rival_score": 0.21634016601892653
+        },
+        {
+          "layer": 45,
+          "head": 56,
+          "score": 0.2370074698701501,
+          "argmax_rate": 0.55,
+          "rival": "WinOther",
+          "rival_score": 0.10538277013693005
+        },
+        {
+          "layer": 48,
+          "head": 1,
+          "score": 0.23576520734932274,
+          "argmax_rate": 0.55,
+          "rival": "WinOther",
+          "rival_score": 0.07484950094367378
+        },
+        {
+          "layer": 50,
+          "head": 27,
+          "score": 0.23500076205818915,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.11906984860543161
+        },
+        {
+          "layer": 57,
+          "head": 11,
+          "score": 0.23241379010723903,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.09998906734399497
+        },
+        {
+          "layer": 15,
+          "head": 32,
+          "score": 0.23186776593793185,
+          "argmax_rate": 0.3,
+          "rival": "WinOther",
+          "rival_score": 0.1405961830259912
+        },
+        {
+          "layer": 45,
+          "head": 62,
+          "score": 0.21588319848524407,
+          "argmax_rate": 0.3,
+          "rival": "WinOther",
+          "rival_score": 0.10262388014234602
+        },
+        {
+          "layer": 48,
+          "head": 37,
+          "score": 0.21399007174186407,
+          "argmax_rate": 0.65,
+          "rival": "WinOther",
+          "rival_score": 0.10144313350319863
+        },
+        {
+          "layer": 51,
+          "head": 26,
+          "score": 0.21334951249882578,
+          "argmax_rate": 0.4,
+          "rival": "QLast",
+          "rival_score": 0.19178238790482283
+        },
+        {
+          "layer": 40,
+          "head": 61,
+          "score": 0.21082702660933136,
+          "argmax_rate": 0.35,
+          "rival": "WinOther",
+          "rival_score": 0.1909326723893173
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "score": 0.20795987984165548,
+          "argmax_rate": 0.45,
+          "rival": "WinOther",
+          "rival_score": 0.13214234819170087
+        },
+        {
+          "layer": 45,
+          "head": 4,
+          "score": 0.20316439834423364,
+          "argmax_rate": 0.55,
+          "rival": "WinOther",
+          "rival_score": 0.10950672645121813
+        },
+        {
+          "layer": 33,
+          "head": 2,
+          "score": 0.19859943985939027,
+          "argmax_rate": 0.35,
+          "rival": "WinOther",
+          "rival_score": 0.13371029343798
+        },
+        {
+          "layer": 39,
+          "head": 32,
+          "score": 0.19750629980117082,
+          "argmax_rate": 0.35,
+          "rival": "WinOther",
+          "rival_score": 0.12436353847429019
+        },
+        {
+          "layer": 49,
+          "head": 46,
+          "score": 0.1934911204560194,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.14761339826509356
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "score": 0.1865242561325431,
+          "argmax_rate": 0.25,
+          "rival": "WinOther",
+          "rival_score": 0.11075388853932963
+        },
+        {
+          "layer": 4,
+          "head": 16,
+          "score": 0.1854183052055305,
+          "argmax_rate": 0.35,
+          "rival": "WinOther",
+          "rival_score": 0.12493848857557169
+        },
+        {
+          "layer": 33,
+          "head": 4,
+          "score": 0.18535804701386951,
+          "argmax_rate": 0.25,
+          "rival": "WinOther",
+          "rival_score": 0.16701461632806058
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "score": 0.1687326743733138,
+          "argmax_rate": 0.4,
+          "rival": "WinOther",
+          "rival_score": 0.13822934022173286
+        },
+        {
+          "layer": 47,
+          "head": 1,
+          "score": 0.16681239873287268,
+          "argmax_rate": 0.4,
+          "rival": "DemoQLast",
+          "rival_score": 0.1318838439503452
+        },
+        {
+          "layer": 43,
+          "head": 37,
+          "score": 0.1620293123763986,
+          "argmax_rate": 0.15,
+          "rival": "WinOther",
+          "rival_score": 0.07873376281931996
+        },
+        {
+          "layer": 48,
+          "head": 60,
+          "score": 0.1590495022945106,
+          "argmax_rate": 0.35,
+          "rival": "QLast",
+          "rival_score": 0.1311695878393948
+        },
+        {
+          "layer": 36,
+          "head": 22,
+          "score": 0.15789088704186724,
+          "argmax_rate": 0.25,
+          "rival": "WinOther",
+          "rival_score": 0.0847890080032812
+        },
+        {
+          "layer": 1,
+          "head": 57,
+          "score": 0.1557002703386388,
+          "argmax_rate": 0.2,
+          "rival": "WinOther",
+          "rival_score": 0.10673367623730882
+        },
+        {
+          "layer": 16,
+          "head": 58,
+          "score": 0.15517797661595978,
+          "argmax_rate": 0.35,
+          "rival": "WinOther",
+          "rival_score": 0.0865477062703576
+        },
+        {
+          "layer": 40,
+          "head": 59,
+          "score": 0.1549650626257062,
+          "argmax_rate": 0.15,
+          "rival": "WinOther",
+          "rival_score": 0.15309667536021151
+        },
+        {
+          "layer": 46,
+          "head": 32,
+          "score": 0.15360929099842907,
+          "argmax_rate": 0.45,
+          "rival": "WinOther",
+          "rival_score": 0.07455494171008467
+        },
+        {
+          "layer": 41,
+          "head": 41,
+          "score": 0.15070980626624078,
+          "argmax_rate": 0.25,
+          "rival": "WinOther",
+          "rival_score": 0.14681957763968967
+        }
+      ]
+    }
+  },
+  "sites": [
+    {
+      "title": "示例1",
+      "n_ge": 39,
+      "n_local": 26,
+      "n_strict": 26,
+      "mean": 0.2447605116803713,
+      "argmax": 0.3294871794871795,
+      "top": [
+        "(45,8) 0.417/0.45",
+        "(42,7) 0.367/0.45",
+        "(45,14) 0.355/0.50",
+        "(45,11) 0.346/0.30",
+        "(40,58) 0.324/0.35",
+        "(42,31) 0.318/0.45",
+        "(42,4) 0.315/0.35",
+        "(42,1) 0.305/0.35"
+      ]
+    },
+    {
+      "title": "示例2",
+      "n_ge": 62,
+      "n_local": 55,
+      "n_strict": 54,
+      "mean": 0.26089110187840103,
+      "argmax": 0.36612903225806454,
+      "top": [
+        "(45,8) 0.558/0.55",
+        "(48,3) 0.534/0.65",
+        "(45,11) 0.523/0.70",
+        "(45,14) 0.509/0.65",
+        "(50,24) 0.476/0.75",
+        "(45,13) 0.469/0.65",
+        "(46,53) 0.406/0.50",
+        "(42,6) 0.386/0.45"
+      ]
+    },
+    {
+      "title": "示例3",
+      "n_ge": 66,
+      "n_local": 56,
+      "n_strict": 55,
+      "mean": 0.2822503061761436,
+      "argmax": 0.44696969696969696,
+      "top": [
+        "(48,3) 0.690/0.85",
+        "(45,8) 0.638/0.85",
+        "(45,11) 0.584/0.85",
+        "(45,14) 0.575/0.95",
+        "(50,24) 0.571/0.85",
+        "(46,53) 0.476/0.65",
+        "(48,31) 0.471/0.85",
+        "(45,13) 0.469/0.70"
+      ]
+    },
+    {
+      "title": "测试",
+      "n_ge": 61,
+      "n_local": 53,
+      "n_strict": 53,
+      "mean": 0.26199802046421167,
+      "argmax": 0.4368852459016393,
+      "top": [
+        "(48,3) 0.624/0.75",
+        "(50,24) 0.589/0.80",
+        "(45,11) 0.578/0.75",
+        "(45,8) 0.550/0.75",
+        "(45,14) 0.488/0.70",
+        "(45,13) 0.438/0.60",
+        "(48,31) 0.430/0.70",
+        "(46,53) 0.419/0.65"
+      ]
+    }
+  ],
+  "all_four": [
+    {
+      "layer": 45,
+      "head": 11,
+      "scores": {
+        "示例1": 0.34578014658764006,
+        "示例2": 0.5232546838000417,
+        "示例3": 0.5836186096072197,
+        "测试": 0.5775014080107213
+      },
+      "argmax": {
+        "示例1": 0.3,
+        "示例2": 0.7,
+        "示例3": 0.85,
+        "测试": 0.75
+      }
+    },
+    {
+      "layer": 45,
+      "head": 8,
+      "scores": {
+        "示例1": 0.4169814918190241,
+        "示例2": 0.5581759180873632,
+        "示例3": 0.6384189744014293,
+        "测试": 0.5499348673038185
+      },
+      "argmax": {
+        "示例1": 0.45,
+        "示例2": 0.55,
+        "示例3": 0.85,
+        "测试": 0.75
+      }
+    },
+    {
+      "layer": 45,
+      "head": 14,
+      "scores": {
+        "示例1": 0.35475805401802063,
+        "示例2": 0.50936993137002,
+        "示例3": 0.575270465016365,
+        "测试": 0.4875522904098034
+      },
+      "argmax": {
+        "示例1": 0.5,
+        "示例2": 0.65,
+        "示例3": 0.95,
+        "测试": 0.7
+      }
+    },
+    {
+      "layer": 45,
+      "head": 13,
+      "scores": {
+        "示例1": 0.29871652238070967,
+        "示例2": 0.4689717054367065,
+        "示例3": 0.46929393112659457,
+        "测试": 0.43793752510100603
+      },
+      "argmax": {
+        "示例1": 0.45,
+        "示例2": 0.65,
+        "示例3": 0.7,
+        "测试": 0.6
+      }
+    },
+    {
+      "layer": 48,
+      "head": 31,
+      "scores": {
+        "示例1": 0.18285819590091706,
+        "示例2": 0.3296792832203209,
+        "示例3": 0.4712002933258191,
+        "测试": 0.4298334255814552
+      },
+      "argmax": {
+        "示例1": 0.4,
+        "示例2": 0.5,
+        "示例3": 0.85,
+        "测试": 0.7
+      }
+    },
+    {
+      "layer": 46,
+      "head": 29,
+      "scores": {
+        "示例1": 0.23659859374165534,
+        "示例2": 0.339710025023669,
+        "示例3": 0.38116247495636346,
+        "测试": 0.30702240373939277
+      },
+      "argmax": {
+        "示例1": 0.5,
+        "示例2": 0.45,
+        "示例3": 0.7,
+        "测试": 0.5
+      }
+    },
+    {
+      "layer": 42,
+      "head": 6,
+      "scores": {
+        "示例1": 0.281908584444318,
+        "示例2": 0.3855063084512949,
+        "示例3": 0.3728726956993341,
+        "测试": 0.2918044064193964
+      },
+      "argmax": {
+        "示例1": 0.4,
+        "示例2": 0.45,
+        "示例3": 0.55,
+        "测试": 0.4
+      }
+    },
+    {
+      "layer": 46,
+      "head": 63,
+      "scores": {
+        "示例1": 0.18579946140525863,
+        "示例2": 0.2443869103677571,
+        "示例3": 0.32649707710370424,
+        "测试": 0.2911864733323455
+      },
+      "argmax": {
+        "示例1": 0.25,
+        "示例2": 0.35,
+        "示例3": 0.65,
+        "测试": 0.5
+      }
+    },
+    {
+      "layer": 42,
+      "head": 7,
+      "scores": {
+        "示例1": 0.3668660005147103,
+        "示例2": 0.27839337177574636,
+        "示例3": 0.2921748640015721,
+        "测试": 0.27475062049925325
+      },
+      "argmax": {
+        "示例1": 0.45,
+        "示例2": 0.3,
+        "示例3": 0.3,
+        "测试": 0.4
+      }
+    },
+    {
+      "layer": 39,
+      "head": 35,
+      "scores": {
+        "示例1": 0.24686140497215092,
+        "示例2": 0.29555011279881,
+        "示例3": 0.2586026189848781,
+        "测试": 0.2418521547690034
+      },
+      "argmax": {
+        "示例1": 0.3,
+        "示例2": 0.25,
+        "示例3": 0.45,
+        "测试": 0.3
+      }
+    },
+    {
+      "layer": 42,
+      "head": 4,
+      "scores": {
+        "示例1": 0.31473249782720814,
+        "示例2": 0.22245361097157001,
+        "示例3": 0.21264368765987457,
+        "测试": 0.20795987984165548
+      },
+      "argmax": {
+        "示例1": 0.35,
+        "示例2": 0.3,
+        "示例3": 0.35,
+        "测试": 0.45
+      }
+    },
+    {
+      "layer": 33,
+      "head": 2,
+      "scores": {
+        "示例1": 0.27809367012232544,
+        "示例2": 0.237911288253963,
+        "示例3": 0.17379104923456906,
+        "测试": 0.19859943985939027
+      },
+      "argmax": {
+        "示例1": 0.5,
+        "示例2": 0.35,
+        "示例3": 0.2,
+        "测试": 0.35
+      }
+    },
+    {
+      "layer": 42,
+      "head": 1,
+      "scores": {
+        "示例1": 0.305488467309624,
+        "示例2": 0.19183337604627013,
+        "示例3": 0.19223604928702115,
+        "测试": 0.1865242561325431
+      },
+      "argmax": {
+        "示例1": 0.35,
+        "示例2": 0.25,
+        "示例3": 0.25,
+        "测试": 0.25
+      }
+    },
+    {
+      "layer": 33,
+      "head": 4,
+      "scores": {
+        "示例1": 0.1986257927492261,
+        "示例2": 0.2464467892772518,
+        "示例3": 0.22747448552399874,
+        "测试": 0.18535804701386951
+      },
+      "argmax": {
+        "示例1": 0.2,
+        "示例2": 0.25,
+        "示例3": 0.25,
+        "测试": 0.25
+      }
+    },
+    {
+      "layer": 43,
+      "head": 37,
+      "scores": {
+        "示例1": 0.17560985777527094,
+        "示例2": 0.17193483491428196,
+        "示例3": 0.21106005162000657,
+        "测试": 0.1620293123763986
+      },
+      "argmax": {
+        "示例1": 0.3,
+        "示例2": 0.2,
+        "示例3": 0.2,
+        "测试": 0.15
+      }
+    },
+    {
+      "layer": 40,
+      "head": 59,
+      "scores": {
+        "示例1": 0.288973630068358,
+        "示例2": 0.2173038896173239,
+        "示例3": 0.2202347039245069,
+        "测试": 0.1549650626257062
+      },
+      "argmax": {
+        "示例1": 0.4,
+        "示例2": 0.25,
+        "示例3": 0.25,
+        "测试": 0.15
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "name": "Final→Copy",
+      "scat": 58,
+      "dual": 73,
+      "both": 41,
+      "only_scat": 17,
+      "only_dual": 32,
+      "overlap_heads": [
+        {
+          "layer": 55,
+          "head": 39,
+          "dual_score": 0.7520924150943756
+        },
+        {
+          "layer": 58,
+          "head": 60,
+          "dual_score": 0.751742784678936
+        },
+        {
+          "layer": 54,
+          "head": 22,
+          "dual_score": 0.739425441622734
+        },
+        {
+          "layer": 52,
+          "head": 36,
+          "dual_score": 0.7144477665424347
+        },
+        {
+          "layer": 51,
+          "head": 6,
+          "dual_score": 0.6250826127827167
+        },
+        {
+          "layer": 52,
+          "head": 51,
+          "dual_score": 0.6032588675618171
+        },
+        {
+          "layer": 53,
+          "head": 19,
+          "dual_score": 0.6027739331126213
+        },
+        {
+          "layer": 52,
+          "head": 35,
+          "dual_score": 0.517154847830534
+        },
+        {
+          "layer": 57,
+          "head": 13,
+          "dual_score": 0.5145955118350685
+        },
+        {
+          "layer": 52,
+          "head": 7,
+          "dual_score": 0.47526250332593917
+        },
+        {
+          "layer": 58,
+          "head": 59,
+          "dual_score": 0.4529094107449055
+        },
+        {
+          "layer": 54,
+          "head": 23,
+          "dual_score": 0.4524717852473259
+        },
+        {
+          "layer": 49,
+          "head": 60,
+          "dual_score": 0.4479777220636606
+        },
+        {
+          "layer": 58,
+          "head": 11,
+          "dual_score": 0.43281464874744413
+        },
+        {
+          "layer": 57,
+          "head": 47,
+          "dual_score": 0.42862846702337265
+        },
+        {
+          "layer": 58,
+          "head": 57,
+          "dual_score": 0.4141943782567978
+        },
+        {
+          "layer": 50,
+          "head": 27,
+          "dual_score": 0.40809548161923886
+        },
+        {
+          "layer": 58,
+          "head": 12,
+          "dual_score": 0.39949807077646254
+        },
+        {
+          "layer": 58,
+          "head": 56,
+          "dual_score": 0.39728542119264604
+        },
+        {
+          "layer": 53,
+          "head": 16,
+          "dual_score": 0.352130064740777
+        },
+        {
+          "layer": 57,
+          "head": 15,
+          "dual_score": 0.34626439586281776
+        },
+        {
+          "layer": 55,
+          "head": 38,
+          "dual_score": 0.3277815666049719
+        },
+        {
+          "layer": 58,
+          "head": 13,
+          "dual_score": 0.3217680025845766
+        },
+        {
+          "layer": 57,
+          "head": 11,
+          "dual_score": 0.318934641033411
+        },
+        {
+          "layer": 51,
+          "head": 54,
+          "dual_score": 0.30584404077380895
+        },
+        {
+          "layer": 53,
+          "head": 33,
+          "dual_score": 0.2992395333945751
+        },
+        {
+          "layer": 55,
+          "head": 15,
+          "dual_score": 0.27285514660179616
+        },
+        {
+          "layer": 58,
+          "head": 8,
+          "dual_score": 0.2607283104211092
+        },
+        {
+          "layer": 53,
+          "head": 54,
+          "dual_score": 0.2578561808913946
+        },
+        {
+          "layer": 58,
+          "head": 9,
+          "dual_score": 0.25585101982578634
+        },
+        {
+          "layer": 54,
+          "head": 16,
+          "dual_score": 0.24462776966392993
+        },
+        {
+          "layer": 59,
+          "head": 31,
+          "dual_score": 0.2398786747828126
+        },
+        {
+          "layer": 51,
+          "head": 52,
+          "dual_score": 0.21292940312996506
+        },
+        {
+          "layer": 53,
+          "head": 51,
+          "dual_score": 0.20108331628143788
+        },
+        {
+          "layer": 52,
+          "head": 37,
+          "dual_score": 0.20057184398174285
+        },
+        {
+          "layer": 52,
+          "head": 48,
+          "dual_score": 0.19549151696264744
+        },
+        {
+          "layer": 53,
+          "head": 6,
+          "dual_score": 0.18736751871183516
+        },
+        {
+          "layer": 59,
+          "head": 27,
+          "dual_score": 0.1836671420838684
+        },
+        {
+          "layer": 58,
+          "head": 61,
+          "dual_score": 0.17102676425129176
+        },
+        {
+          "layer": 54,
+          "head": 19,
+          "dual_score": 0.15857264427468182
+        },
+        {
+          "layer": 54,
+          "head": 20,
+          "dual_score": 0.15491910129785538
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 55,
+          "head": 39,
+          "dual_score": 0.7520924150943756,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 58,
+          "head": 60,
+          "dual_score": 0.751742784678936,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 54,
+          "head": 22,
+          "dual_score": 0.739425441622734,
+          "dual_argmax": 0.95,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 36,
+          "dual_score": 0.7144477665424347,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 51,
+          "head": 6,
+          "dual_score": 0.6250826127827167,
+          "dual_argmax": 0.9,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 51,
+          "dual_score": 0.6032588675618171,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 53,
+          "head": 19,
+          "dual_score": 0.6027739331126213,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 35,
+          "dual_score": 0.517154847830534,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 57,
+          "head": 13,
+          "dual_score": 0.5145955118350685,
+          "dual_argmax": 0.8,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 7,
+          "dual_score": 0.47526250332593917,
+          "dual_argmax": 0.8,
+          "still": true
+        },
+        {
+          "layer": 58,
+          "head": 59,
+          "dual_score": 0.4529094107449055,
+          "dual_argmax": 0.95,
+          "still": true
+        },
+        {
+          "layer": 54,
+          "head": 23,
+          "dual_score": 0.4524717852473259,
+          "dual_argmax": 0.85,
+          "still": true
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 55,
+          "head": 39,
+          "score": 0.7520924150943756,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.05400717395241372
+        },
+        {
+          "layer": 58,
+          "head": 60,
+          "score": 0.751742784678936,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.04641378489613999
+        },
+        {
+          "layer": 54,
+          "head": 22,
+          "score": 0.739425441622734,
+          "argmax_rate": 0.95,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.046534896792582006
+        },
+        {
+          "layer": 52,
+          "head": 36,
+          "score": 0.7144477665424347,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.057617095171008256
+        },
+        {
+          "layer": 51,
+          "head": 6,
+          "score": 0.6250826127827167,
+          "argmax_rate": 0.9,
+          "rival": "DemoOut1",
+          "rival_score": 0.09248467832803726
+        },
+        {
+          "layer": 52,
+          "head": 51,
+          "score": 0.6032588675618171,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06625795460422523
+        },
+        {
+          "layer": 53,
+          "head": 19,
+          "score": 0.6027739331126213,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.053779218392446634
+        },
+        {
+          "layer": 52,
+          "head": 35,
+          "score": 0.517154847830534,
+          "argmax_rate": 1.0,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.072538248822093
+        },
+        {
+          "layer": 57,
+          "head": 13,
+          "score": 0.5145955118350685,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.07965096591506153
+        },
+        {
+          "layer": 52,
+          "head": 33,
+          "score": 0.5060069777071476,
+          "argmax_rate": 0.85,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0388444684445858
+        },
+        {
+          "layer": 52,
+          "head": 7,
+          "score": 0.47526250332593917,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06209821302909404
+        },
+        {
+          "layer": 58,
+          "head": 59,
+          "score": 0.4529094107449055,
+          "argmax_rate": 0.95,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06892916227225214
+        }
+      ]
+    },
+    {
+      "name": "Final→DemoOut1",
+      "scat": 19,
+      "dual": 23,
+      "both": 11,
+      "only_scat": 8,
+      "only_dual": 12,
+      "overlap_heads": [
+        {
+          "layer": 47,
+          "head": 20,
+          "dual_score": 0.685192096233368
+        },
+        {
+          "layer": 41,
+          "head": 11,
+          "dual_score": 0.6207077085971833
+        },
+        {
+          "layer": 51,
+          "head": 43,
+          "dual_score": 0.5148846819996834
+        },
+        {
+          "layer": 52,
+          "head": 54,
+          "dual_score": 0.5084830403327942
+        },
+        {
+          "layer": 41,
+          "head": 8,
+          "dual_score": 0.4866106972098351
+        },
+        {
+          "layer": 41,
+          "head": 15,
+          "dual_score": 0.48277921304106713
+        },
+        {
+          "layer": 45,
+          "head": 35,
+          "dual_score": 0.47477899193763734
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "dual_score": 0.42440378703176973
+        },
+        {
+          "layer": 44,
+          "head": 56,
+          "dual_score": 0.4066892027854919
+        },
+        {
+          "layer": 44,
+          "head": 12,
+          "dual_score": 0.22870510965585708
+        },
+        {
+          "layer": 42,
+          "head": 51,
+          "dual_score": 0.20641633048653601
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 47,
+          "head": 20,
+          "dual_score": 0.685192096233368,
+          "dual_argmax": 0.95,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 11,
+          "dual_score": 0.6207077085971833,
+          "dual_argmax": 0.95,
+          "still": true
+        },
+        {
+          "layer": 51,
+          "head": 43,
+          "dual_score": 0.5148846819996834,
+          "dual_argmax": 0.7,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 54,
+          "dual_score": 0.5084830403327942,
+          "dual_argmax": 0.85,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 8,
+          "dual_score": 0.4866106972098351,
+          "dual_argmax": 0.95,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 15,
+          "dual_score": 0.48277921304106713,
+          "dual_argmax": 0.7,
+          "still": true
+        },
+        {
+          "layer": 45,
+          "head": 35,
+          "dual_score": 0.47477899193763734,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "dual_score": 0.42440378703176973,
+          "dual_argmax": 0.6,
+          "still": true
+        },
+        {
+          "layer": 44,
+          "head": 56,
+          "dual_score": 0.4066892027854919,
+          "dual_argmax": 0.6,
+          "still": true
+        },
+        {
+          "layer": 45,
+          "head": 32,
+          "dual_score": 0.32835817262530326,
+          "dual_argmax": 0.45,
+          "still": false
+        },
+        {
+          "layer": 44,
+          "head": 57,
+          "dual_score": 0.28401477485895155,
+          "dual_argmax": 0.4,
+          "still": false
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "dual_score": 0.26265777833759785,
+          "dual_argmax": 0.2,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 47,
+          "head": 20,
+          "score": 0.685192096233368,
+          "argmax_rate": 0.95,
+          "rival": "Demo2Out1",
+          "rival_score": 0.21627382859587668
+        },
+        {
+          "layer": 41,
+          "head": 11,
+          "score": 0.6207077085971833,
+          "argmax_rate": 0.95,
+          "rival": "Demo1Out1",
+          "rival_score": 0.19538743775337936
+        },
+        {
+          "layer": 51,
+          "head": 43,
+          "score": 0.5148846819996834,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.36908305920660495
+        },
+        {
+          "layer": 52,
+          "head": 54,
+          "score": 0.5084830403327942,
+          "argmax_rate": 0.85,
+          "rival": "Demo1Out1",
+          "rival_score": 0.1509007899556309
+        },
+        {
+          "layer": 41,
+          "head": 8,
+          "score": 0.4866106972098351,
+          "argmax_rate": 0.95,
+          "rival": "Demo2Out1",
+          "rival_score": 0.0144397301832214
+        },
+        {
+          "layer": 41,
+          "head": 15,
+          "score": 0.48277921304106713,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.3550246175378561
+        },
+        {
+          "layer": 50,
+          "head": 29,
+          "score": 0.47762053590267894,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.26754899257794024
+        },
+        {
+          "layer": 45,
+          "head": 35,
+          "score": 0.47477899193763734,
+          "argmax_rate": 1.0,
+          "rival": "WinOther",
+          "rival_score": 0.07400677169207484
+        },
+        {
+          "layer": 43,
+          "head": 37,
+          "score": 0.43581893518567083,
+          "argmax_rate": 0.95,
+          "rival": "Demo2Out1",
+          "rival_score": 0.05535621135495603
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "score": 0.42440378703176973,
+          "argmax_rate": 0.6,
+          "rival": "Demo2Out1",
+          "rival_score": 0.28029285268858073
+        },
+        {
+          "layer": 44,
+          "head": 56,
+          "score": 0.4066892027854919,
+          "argmax_rate": 0.6,
+          "rival": "Demo2Out1",
+          "rival_score": 0.2230555212125182
+        },
+        {
+          "layer": 47,
+          "head": 22,
+          "score": 0.3185743041336536,
+          "argmax_rate": 0.85,
+          "rival": "Demo2Out1",
+          "rival_score": 0.14840285889804364
+        }
+      ]
+    },
+    {
+      "name": "Final→Demo1Out1",
+      "scat": 7,
+      "dual": 15,
+      "both": 4,
+      "only_scat": 3,
+      "only_dual": 11,
+      "overlap_heads": [
+        {
+          "layer": 47,
+          "head": 17,
+          "dual_score": 0.8169735699892045
+        },
+        {
+          "layer": 41,
+          "head": 10,
+          "dual_score": 0.6294551819562912
+        },
+        {
+          "layer": 41,
+          "head": 13,
+          "dual_score": 0.46928356736898424
+        },
+        {
+          "layer": 47,
+          "head": 23,
+          "dual_score": 0.3778454940766096
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 47,
+          "head": 17,
+          "dual_score": 0.8169735699892045,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 10,
+          "dual_score": 0.6294551819562912,
+          "dual_argmax": 1.0,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 13,
+          "dual_score": 0.46928356736898424,
+          "dual_argmax": 0.9,
+          "still": true
+        },
+        {
+          "layer": 47,
+          "head": 23,
+          "dual_score": 0.3778454940766096,
+          "dual_argmax": 0.55,
+          "still": true
+        },
+        {
+          "layer": 42,
+          "head": 48,
+          "dual_score": 0.2672237865626812,
+          "dual_argmax": 0.15,
+          "still": false
+        },
+        {
+          "layer": 42,
+          "head": 55,
+          "dual_score": 0.19056947864592075,
+          "dual_argmax": 0.05,
+          "still": false
+        },
+        {
+          "layer": 28,
+          "head": 17,
+          "dual_score": 0.020960129285231232,
+          "dual_argmax": 0.0,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 47,
+          "head": 17,
+          "score": 0.8169735699892045,
+          "argmax_rate": 1.0,
+          "rival": "Demo2Out1",
+          "rival_score": 0.11297092591412365
+        },
+        {
+          "layer": 41,
+          "head": 10,
+          "score": 0.6294551819562912,
+          "argmax_rate": 1.0,
+          "rival": "Demo2Out1",
+          "rival_score": 0.08679085141047835
+        },
+        {
+          "layer": 41,
+          "head": 13,
+          "score": 0.46928356736898424,
+          "argmax_rate": 0.9,
+          "rival": "Demo2Out1",
+          "rival_score": 0.16622084192931652
+        },
+        {
+          "layer": 47,
+          "head": 54,
+          "score": 0.378211410343647,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.24108141288161278
+        },
+        {
+          "layer": 47,
+          "head": 23,
+          "score": 0.3778454940766096,
+          "argmax_rate": 0.55,
+          "rival": "Demo2Out1",
+          "rival_score": 0.3104662075638771
+        },
+        {
+          "layer": 27,
+          "head": 43,
+          "score": 0.3485711395740509,
+          "argmax_rate": 0.8,
+          "rival": "DemoOut1",
+          "rival_score": 0.0368806853890419
+        },
+        {
+          "layer": 43,
+          "head": 18,
+          "score": 0.3224323382601142,
+          "argmax_rate": 0.65,
+          "rival": "DemoOut1",
+          "rival_score": 0.23720097662881018
+        },
+        {
+          "layer": 52,
+          "head": 17,
+          "score": 0.3015795901417732,
+          "argmax_rate": 0.5,
+          "rival": "DemoOut1",
+          "rival_score": 0.24090600153431296
+        },
+        {
+          "layer": 28,
+          "head": 43,
+          "score": 0.24631795324385167,
+          "argmax_rate": 0.7,
+          "rival": "Demo2Out1",
+          "rival_score": 0.011839203094132245
+        },
+        {
+          "layer": 49,
+          "head": 53,
+          "score": 0.22018415573984385,
+          "argmax_rate": 0.4,
+          "rival": "DemoOut1",
+          "rival_score": 0.19797798413783313
+        },
+        {
+          "layer": 35,
+          "head": 58,
+          "score": 0.1983316795900464,
+          "argmax_rate": 0.4,
+          "rival": "D1Other",
+          "rival_score": 0.062534004682675
+        },
+        {
+          "layer": 45,
+          "head": 17,
+          "score": 0.17254044571891428,
+          "argmax_rate": 0.4,
+          "rival": "DemoOut1",
+          "rival_score": 0.07588403747067787
+        }
+      ]
+    },
+    {
+      "name": "Final→Demo2Out1",
+      "scat": 9,
+      "dual": 22,
+      "both": 7,
+      "only_scat": 2,
+      "only_dual": 15,
+      "overlap_heads": [
+        {
+          "layer": 47,
+          "head": 55,
+          "dual_score": 0.4661715354770422
+        },
+        {
+          "layer": 48,
+          "head": 7,
+          "dual_score": 0.4588939041830599
+        },
+        {
+          "layer": 52,
+          "head": 26,
+          "dual_score": 0.4337007127702236
+        },
+        {
+          "layer": 42,
+          "head": 35,
+          "dual_score": 0.40759308114647863
+        },
+        {
+          "layer": 48,
+          "head": 19,
+          "dual_score": 0.38293525762856007
+        },
+        {
+          "layer": 52,
+          "head": 29,
+          "dual_score": 0.21422412805259228
+        },
+        {
+          "layer": 52,
+          "head": 30,
+          "dual_score": 0.18512969594448805
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 47,
+          "head": 55,
+          "dual_score": 0.4661715354770422,
+          "dual_argmax": 0.7,
+          "still": true
+        },
+        {
+          "layer": 48,
+          "head": 7,
+          "dual_score": 0.4588939041830599,
+          "dual_argmax": 0.65,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 26,
+          "dual_score": 0.4337007127702236,
+          "dual_argmax": 0.85,
+          "still": true
+        },
+        {
+          "layer": 42,
+          "head": 35,
+          "dual_score": 0.40759308114647863,
+          "dual_argmax": 0.5,
+          "still": true
+        },
+        {
+          "layer": 48,
+          "head": 19,
+          "dual_score": 0.38293525762856007,
+          "dual_argmax": 0.65,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 29,
+          "dual_score": 0.21422412805259228,
+          "dual_argmax": 0.35,
+          "still": true
+        },
+        {
+          "layer": 52,
+          "head": 30,
+          "dual_score": 0.18512969594448805,
+          "dual_argmax": 0.3,
+          "still": true
+        },
+        {
+          "layer": 44,
+          "head": 32,
+          "dual_score": 0.08878129422664642,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 48,
+          "head": 23,
+          "dual_score": 0.054274567402899265,
+          "dual_argmax": 0.0,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 42,
+          "head": 36,
+          "score": 0.5171621397137642,
+          "argmax_rate": 1.0,
+          "rival": "DemoOut1",
+          "rival_score": 0.1798682503402233
+        },
+        {
+          "layer": 42,
+          "head": 48,
+          "score": 0.5019040405750275,
+          "argmax_rate": 0.8,
+          "rival": "Demo1Out1",
+          "rival_score": 0.2672237865626812
+        },
+        {
+          "layer": 47,
+          "head": 55,
+          "score": 0.4661715354770422,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.26314359698444606
+        },
+        {
+          "layer": 48,
+          "head": 7,
+          "score": 0.4588939041830599,
+          "argmax_rate": 0.65,
+          "rival": "DemoOut1",
+          "rival_score": 0.41389760402962567
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.453393729031086,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.26265777833759785
+        },
+        {
+          "layer": 52,
+          "head": 26,
+          "score": 0.4337007127702236,
+          "argmax_rate": 0.85,
+          "rival": "DemoOut1",
+          "rival_score": 0.15390369459055364
+        },
+        {
+          "layer": 42,
+          "head": 55,
+          "score": 0.4172710098326206,
+          "argmax_rate": 0.7,
+          "rival": "DemoOut1",
+          "rival_score": 0.3119344934821129
+        },
+        {
+          "layer": 42,
+          "head": 35,
+          "score": 0.40759308114647863,
+          "argmax_rate": 0.5,
+          "rival": "Demo1Out1",
+          "rival_score": 0.3631217204034328
+        },
+        {
+          "layer": 48,
+          "head": 19,
+          "score": 0.38293525762856007,
+          "argmax_rate": 0.65,
+          "rival": "Demo1Out1",
+          "rival_score": 0.3132312446832657
+        },
+        {
+          "layer": 44,
+          "head": 61,
+          "score": 0.38235056176781657,
+          "argmax_rate": 0.55,
+          "rival": "DemoOut1",
+          "rival_score": 0.2179981824941933
+        },
+        {
+          "layer": 45,
+          "head": 32,
+          "score": 0.36817691251635554,
+          "argmax_rate": 0.45,
+          "rival": "DemoOut1",
+          "rival_score": 0.32835817262530326
+        },
+        {
+          "layer": 44,
+          "head": 60,
+          "score": 0.30244370773434637,
+          "argmax_rate": 0.55,
+          "rival": "DemoOut1",
+          "rival_score": 0.22413727901875974
+        }
+      ]
+    },
+    {
+      "name": "Final→QLast",
+      "scat": 18,
+      "dual": 14,
+      "both": 5,
+      "only_scat": 13,
+      "only_dual": 9,
+      "overlap_heads": [
+        {
+          "layer": 41,
+          "head": 36,
+          "dual_score": 0.29334348291158674
+        },
+        {
+          "layer": 51,
+          "head": 20,
+          "dual_score": 0.21408696919679643
+        },
+        {
+          "layer": 47,
+          "head": 61,
+          "dual_score": 0.20372558515518904
+        },
+        {
+          "layer": 51,
+          "head": 16,
+          "dual_score": 0.1802578391507268
+        },
+        {
+          "layer": 51,
+          "head": 3,
+          "dual_score": 0.17914545126259326
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 41,
+          "head": 36,
+          "dual_score": 0.29334348291158674,
+          "dual_argmax": 0.95,
+          "still": true
+        },
+        {
+          "layer": 51,
+          "head": 20,
+          "dual_score": 0.21408696919679643,
+          "dual_argmax": 0.35,
+          "still": true
+        },
+        {
+          "layer": 47,
+          "head": 61,
+          "dual_score": 0.20372558515518904,
+          "dual_argmax": 0.15,
+          "still": true
+        },
+        {
+          "layer": 51,
+          "head": 16,
+          "dual_score": 0.1802578391507268,
+          "dual_argmax": 0.15,
+          "still": true
+        },
+        {
+          "layer": 51,
+          "head": 3,
+          "dual_score": 0.17914545126259326,
+          "dual_argmax": 0.3,
+          "still": true
+        },
+        {
+          "layer": 49,
+          "head": 37,
+          "dual_score": 0.14300379985943437,
+          "dual_argmax": 0.15,
+          "still": false
+        },
+        {
+          "layer": 50,
+          "head": 5,
+          "dual_score": 0.14014831222593785,
+          "dual_argmax": 0.05,
+          "still": false
+        },
+        {
+          "layer": 46,
+          "head": 4,
+          "dual_score": 0.12625293135643006,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 47,
+          "head": 43,
+          "dual_score": 0.1235092595219612,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 49,
+          "head": 38,
+          "dual_score": 0.11339860334992409,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 42,
+          "head": 23,
+          "dual_score": 0.10363520346581936,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 51,
+          "head": 22,
+          "dual_score": 0.08651030706241727,
+          "dual_argmax": 0.05,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 41,
+          "head": 36,
+          "score": 0.29334348291158674,
+          "argmax_rate": 0.95,
+          "rival": "Self",
+          "rival_score": 0.016054406156763436
+        },
+        {
+          "layer": 43,
+          "head": 50,
+          "score": 0.22987768650054932,
+          "argmax_rate": 0.55,
+          "rival": "Self",
+          "rival_score": 0.014107324578799308
+        },
+        {
+          "layer": 51,
+          "head": 20,
+          "score": 0.21408696919679643,
+          "argmax_rate": 0.35,
+          "rival": "Self",
+          "rival_score": 0.09615250825881957
+        },
+        {
+          "layer": 47,
+          "head": 61,
+          "score": 0.20372558515518904,
+          "argmax_rate": 0.15,
+          "rival": "WinOther",
+          "rival_score": 0.023900617368053646
+        },
+        {
+          "layer": 45,
+          "head": 38,
+          "score": 0.18742822278290988,
+          "argmax_rate": 0.35,
+          "rival": "DemoQLast",
+          "rival_score": 0.037974066892638804
+        },
+        {
+          "layer": 43,
+          "head": 51,
+          "score": 0.1843603577464819,
+          "argmax_rate": 0.8,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.0181820411933586
+        },
+        {
+          "layer": 32,
+          "head": 39,
+          "score": 0.18194594606757164,
+          "argmax_rate": 0.05,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.02729446687735617
+        },
+        {
+          "layer": 51,
+          "head": 16,
+          "score": 0.1802578391507268,
+          "argmax_rate": 0.15,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.01058782342588529
+        },
+        {
+          "layer": 51,
+          "head": 3,
+          "score": 0.17914545126259326,
+          "argmax_rate": 0.3,
+          "rival": "Self",
+          "rival_score": 0.03550184210762382
+        },
+        {
+          "layer": 45,
+          "head": 29,
+          "score": 0.17656102105975152,
+          "argmax_rate": 0.25,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.017983363172970713
+        },
+        {
+          "layer": 24,
+          "head": 61,
+          "score": 0.1751877089962363,
+          "argmax_rate": 0.25,
+          "rival": "Demo1QLast",
+          "rival_score": 0.009064240951556713
+        },
+        {
+          "layer": 43,
+          "head": 23,
+          "score": 0.1689425975084305,
+          "argmax_rate": 0.0,
+          "rival": "DemoQLast",
+          "rival_score": 0.012742978206370026
+        }
+      ]
+    },
+    {
+      "name": "QLast→DemoQLast",
+      "scat": 15,
+      "dual": 17,
+      "both": 6,
+      "only_scat": 9,
+      "only_dual": 11,
+      "overlap_heads": [
+        {
+          "layer": 41,
+          "head": 14,
+          "dual_score": 0.6434055455029011
+        },
+        {
+          "layer": 45,
+          "head": 33,
+          "dual_score": 0.5006917297840119
+        },
+        {
+          "layer": 60,
+          "head": 27,
+          "dual_score": 0.3535649821162224
+        },
+        {
+          "layer": 44,
+          "head": 61,
+          "dual_score": 0.3478904850780964
+        },
+        {
+          "layer": 38,
+          "head": 0,
+          "dual_score": 0.2412813562899828
+        },
+        {
+          "layer": 27,
+          "head": 43,
+          "dual_score": 0.19542490895837544
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 41,
+          "head": 14,
+          "dual_score": 0.6434055455029011,
+          "dual_argmax": 0.9,
+          "still": true
+        },
+        {
+          "layer": 45,
+          "head": 33,
+          "dual_score": 0.5006917297840119,
+          "dual_argmax": 0.7,
+          "still": true
+        },
+        {
+          "layer": 42,
+          "head": 51,
+          "dual_score": 0.3642838507890701,
+          "dual_argmax": 0.45,
+          "still": false
+        },
+        {
+          "layer": 60,
+          "head": 27,
+          "dual_score": 0.3535649821162224,
+          "dual_argmax": 0.65,
+          "still": true
+        },
+        {
+          "layer": 44,
+          "head": 61,
+          "dual_score": 0.3478904850780964,
+          "dual_argmax": 0.8,
+          "still": true
+        },
+        {
+          "layer": 38,
+          "head": 0,
+          "dual_score": 0.2412813562899828,
+          "dual_argmax": 0.85,
+          "still": true
+        },
+        {
+          "layer": 27,
+          "head": 43,
+          "dual_score": 0.19542490895837544,
+          "dual_argmax": 0.2,
+          "still": true
+        },
+        {
+          "layer": 44,
+          "head": 63,
+          "dual_score": 0.17638900820165873,
+          "dual_argmax": 0.3,
+          "still": false
+        },
+        {
+          "layer": 37,
+          "head": 4,
+          "dual_score": 0.14968729922547935,
+          "dual_argmax": 0.45,
+          "still": false
+        },
+        {
+          "layer": 28,
+          "head": 43,
+          "dual_score": 0.11204390074126422,
+          "dual_argmax": 0.15,
+          "still": false
+        },
+        {
+          "layer": 60,
+          "head": 24,
+          "dual_score": 0.11089049912989139,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 43,
+          "head": 13,
+          "dual_score": 0.099592144228518,
+          "dual_argmax": 0.1,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 41,
+          "head": 14,
+          "score": 0.6434055455029011,
+          "argmax_rate": 0.9,
+          "rival": "Demo2QLast",
+          "rival_score": 0.2406755938194692
+        },
+        {
+          "layer": 45,
+          "head": 33,
+          "score": 0.5006917297840119,
+          "argmax_rate": 0.7,
+          "rival": "Demo2QLast",
+          "rival_score": 0.3042447123676538
+        },
+        {
+          "layer": 41,
+          "head": 35,
+          "score": 0.3545338615775108,
+          "argmax_rate": 0.65,
+          "rival": "Demo2QLast",
+          "rival_score": 0.0979117973940447
+        },
+        {
+          "layer": 60,
+          "head": 27,
+          "score": 0.3535649821162224,
+          "argmax_rate": 0.65,
+          "rival": "Demo2QLast",
+          "rival_score": 0.2404636934399605
+        },
+        {
+          "layer": 39,
+          "head": 12,
+          "score": 0.34889290956780317,
+          "argmax_rate": 0.75,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.03022478272905573
+        },
+        {
+          "layer": 44,
+          "head": 61,
+          "score": 0.3478904850780964,
+          "argmax_rate": 0.8,
+          "rival": "Demo2QLast",
+          "rival_score": 0.10732682150555775
+        },
+        {
+          "layer": 43,
+          "head": 33,
+          "score": 0.2830665562301874,
+          "argmax_rate": 0.4,
+          "rival": "Demo2QLast",
+          "rival_score": 0.09332024168688804
+        },
+        {
+          "layer": 58,
+          "head": 42,
+          "score": 0.27976351166144015,
+          "argmax_rate": 0.55,
+          "rival": "QLast",
+          "rival_score": 0.2269430946558714
+        },
+        {
+          "layer": 41,
+          "head": 60,
+          "score": 0.2527438045479357,
+          "argmax_rate": 0.7,
+          "rival": "WinExceptCopy",
+          "rival_score": 0.06170105609344319
+        },
+        {
+          "layer": 38,
+          "head": 0,
+          "score": 0.2412813562899828,
+          "argmax_rate": 0.85,
+          "rival": "Demo2QLast",
+          "rival_score": 0.09232486560940742
+        },
+        {
+          "layer": 23,
+          "head": 54,
+          "score": 0.22898320911408518,
+          "argmax_rate": 0.25,
+          "rival": "Demo1QLast",
+          "rival_score": 0.14047002011757287
+        },
+        {
+          "layer": 41,
+          "head": 38,
+          "score": 0.20557724870741367,
+          "argmax_rate": 0.4,
+          "rival": "Demo2QLast",
+          "rival_score": 0.14134086323902012
+        }
+      ]
+    },
+    {
+      "name": "QLast→Demo2QLast",
+      "scat": 14,
+      "dual": 10,
+      "both": 7,
+      "only_scat": 7,
+      "only_dual": 3,
+      "overlap_heads": [
+        {
+          "layer": 48,
+          "head": 0,
+          "dual_score": 0.36336800244171175
+        },
+        {
+          "layer": 39,
+          "head": 41,
+          "dual_score": 0.35607715845108034
+        },
+        {
+          "layer": 24,
+          "head": 20,
+          "dual_score": 0.31958920918405054
+        },
+        {
+          "layer": 44,
+          "head": 32,
+          "dual_score": 0.22017346434295176
+        },
+        {
+          "layer": 42,
+          "head": 50,
+          "dual_score": 0.20505522657185793
+        },
+        {
+          "layer": 43,
+          "head": 10,
+          "dual_score": 0.1874364024028182
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "dual_score": 0.16051285839639604
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 42,
+          "head": 48,
+          "dual_score": 0.38126341737806796,
+          "dual_argmax": 0.3,
+          "still": false
+        },
+        {
+          "layer": 48,
+          "head": 0,
+          "dual_score": 0.36336800244171175,
+          "dual_argmax": 0.45,
+          "still": true
+        },
+        {
+          "layer": 39,
+          "head": 41,
+          "dual_score": 0.35607715845108034,
+          "dual_argmax": 0.6,
+          "still": true
+        },
+        {
+          "layer": 24,
+          "head": 20,
+          "dual_score": 0.31958920918405054,
+          "dual_argmax": 0.45,
+          "still": true
+        },
+        {
+          "layer": 44,
+          "head": 32,
+          "dual_score": 0.22017346434295176,
+          "dual_argmax": 0.45,
+          "still": true
+        },
+        {
+          "layer": 42,
+          "head": 50,
+          "dual_score": 0.20505522657185793,
+          "dual_argmax": 0.35,
+          "still": true
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "dual_score": 0.2045141496346332,
+          "dual_argmax": 0.15,
+          "still": false
+        },
+        {
+          "layer": 43,
+          "head": 10,
+          "dual_score": 0.1874364024028182,
+          "dual_argmax": 0.45,
+          "still": true
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "dual_score": 0.16051285839639604,
+          "dual_argmax": 0.2,
+          "still": true
+        },
+        {
+          "layer": 37,
+          "head": 1,
+          "dual_score": 0.1336574806366116,
+          "dual_argmax": 0.2,
+          "still": false
+        },
+        {
+          "layer": 52,
+          "head": 26,
+          "dual_score": 0.13246937738731504,
+          "dual_argmax": 0.15,
+          "still": false
+        },
+        {
+          "layer": 43,
+          "head": 33,
+          "dual_score": 0.09332024168688804,
+          "dual_argmax": 0.1,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 42,
+          "head": 51,
+          "score": 0.3913679108023643,
+          "argmax_rate": 0.5,
+          "rival": "DemoQLast",
+          "rival_score": 0.3642838507890701
+        },
+        {
+          "layer": 48,
+          "head": 7,
+          "score": 0.3888559166574851,
+          "argmax_rate": 0.6,
+          "rival": "DemoQLast",
+          "rival_score": 0.1300029745325446
+        },
+        {
+          "layer": 48,
+          "head": 0,
+          "score": 0.36336800244171175,
+          "argmax_rate": 0.45,
+          "rival": "DemoQLast",
+          "rival_score": 0.2780885631669662
+        },
+        {
+          "layer": 39,
+          "head": 41,
+          "score": 0.35607715845108034,
+          "argmax_rate": 0.6,
+          "rival": "Demo1QLast",
+          "rival_score": 0.18382482025772334
+        },
+        {
+          "layer": 24,
+          "head": 20,
+          "score": 0.31958920918405054,
+          "argmax_rate": 0.45,
+          "rival": "Demo1QLast",
+          "rival_score": 0.15568252220982687
+        },
+        {
+          "layer": 44,
+          "head": 32,
+          "score": 0.22017346434295176,
+          "argmax_rate": 0.45,
+          "rival": "Demo1QLast",
+          "rival_score": 0.09385664518922568
+        },
+        {
+          "layer": 42,
+          "head": 50,
+          "score": 0.20505522657185793,
+          "argmax_rate": 0.35,
+          "rival": "Demo1QLast",
+          "rival_score": 0.12043334008194506
+        },
+        {
+          "layer": 47,
+          "head": 23,
+          "score": 0.1960577180609107,
+          "argmax_rate": 0.35,
+          "rival": "DemoQLast",
+          "rival_score": 0.12345991372130811
+        },
+        {
+          "layer": 43,
+          "head": 10,
+          "score": 0.1874364024028182,
+          "argmax_rate": 0.45,
+          "rival": "Demo1QLast",
+          "rival_score": 0.1378942359238863
+        },
+        {
+          "layer": 49,
+          "head": 9,
+          "score": 0.16051285839639604,
+          "argmax_rate": 0.2,
+          "rival": "DemoQLast",
+          "rival_score": 0.09395509511232376
+        }
+      ]
+    },
+    {
+      "name": "QLast→Demo1QLast",
+      "scat": 7,
+      "dual": 9,
+      "both": 2,
+      "only_scat": 5,
+      "only_dual": 7,
+      "overlap_heads": [
+        {
+          "layer": 21,
+          "head": 36,
+          "dual_score": 0.2810179892927408
+        },
+        {
+          "layer": 26,
+          "head": 27,
+          "dual_score": 0.15858703646808864
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 21,
+          "head": 36,
+          "dual_score": 0.2810179892927408,
+          "dual_argmax": 0.55,
+          "still": true
+        },
+        {
+          "layer": 26,
+          "head": 27,
+          "dual_score": 0.15858703646808864,
+          "dual_argmax": 0.1,
+          "still": true
+        },
+        {
+          "layer": 23,
+          "head": 54,
+          "dual_score": 0.14047002011757287,
+          "dual_argmax": 0.15,
+          "still": false
+        },
+        {
+          "layer": 22,
+          "head": 29,
+          "dual_score": 0.13192569720558822,
+          "dual_argmax": 0.2,
+          "still": false
+        },
+        {
+          "layer": 37,
+          "head": 5,
+          "dual_score": 0.082803770666942,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 41,
+          "head": 11,
+          "dual_score": 0.03243176972027868,
+          "dual_argmax": 0.0,
+          "still": false
+        },
+        {
+          "layer": 36,
+          "head": 8,
+          "dual_score": 0.020078741735778748,
+          "dual_argmax": 0.0,
+          "still": false
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 42,
+          "head": 48,
+          "score": 0.5083866067230701,
+          "argmax_rate": 0.7,
+          "rival": "Demo2QLast",
+          "rival_score": 0.38126341737806796
+        },
+        {
+          "layer": 41,
+          "head": 32,
+          "score": 0.4792105585336685,
+          "argmax_rate": 0.55,
+          "rival": "DemoQLast",
+          "rival_score": 0.26692520631477235
+        },
+        {
+          "layer": 21,
+          "head": 36,
+          "score": 0.2810179892927408,
+          "argmax_rate": 0.55,
+          "rival": "Demo2QLast",
+          "rival_score": 0.10353844045603182
+        },
+        {
+          "layer": 44,
+          "head": 63,
+          "score": 0.22482963521033525,
+          "argmax_rate": 0.3,
+          "rival": "DemoQLast",
+          "rival_score": 0.17638900820165873
+        },
+        {
+          "layer": 39,
+          "head": 9,
+          "score": 0.1833433773368597,
+          "argmax_rate": 0.7,
+          "rival": "Demo2QLast",
+          "rival_score": 0.09207569099962712
+        },
+        {
+          "layer": 41,
+          "head": 57,
+          "score": 0.17821298916824163,
+          "argmax_rate": 0.25,
+          "rival": "Demo2QLast",
+          "rival_score": 0.07799511664779857
+        },
+        {
+          "layer": 21,
+          "head": 4,
+          "score": 0.16973588839173318,
+          "argmax_rate": 0.2,
+          "rival": "Demo2QLast",
+          "rival_score": 0.023913824174087495
+        },
+        {
+          "layer": 18,
+          "head": 51,
+          "score": 0.16247401266009548,
+          "argmax_rate": 0.2,
+          "rival": "DemoQLast",
+          "rival_score": 0.07878882054228598
+        },
+        {
+          "layer": 26,
+          "head": 27,
+          "score": 0.15858703646808864,
+          "argmax_rate": 0.1,
+          "rival": "DemoQLast",
+          "rival_score": 0.08932642498984933
+        }
+      ]
+    },
+    {
+      "name": "四例第K格",
+      "scat": 14,
+      "dual": 16,
+      "both": 8,
+      "only_scat": 6,
+      "only_dual": 8,
+      "overlap_heads": [
+        {
+          "layer": 45,
+          "head": 8,
+          "dual_score": 0.5499348673038185
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "dual_score": 0.4875522904098034
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "dual_score": 0.43793752510100603
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "dual_score": 0.30702240373939277
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "dual_score": 0.20795987984165548
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "dual_score": 0.1865242561325431
+        },
+        {
+          "layer": 43,
+          "head": 37,
+          "dual_score": 0.1620293123763986
+        },
+        {
+          "layer": 40,
+          "head": 59,
+          "dual_score": 0.1549650626257062
+        }
+      ],
+      "old_on_dual": [
+        {
+          "layer": 48,
+          "head": 3,
+          "dual_score": 0.6240165376104414,
+          "dual_argmax": 0.75,
+          "still": false
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "dual_score": 0.5499348673038185,
+          "dual_argmax": 0.75,
+          "still": true
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "dual_score": 0.4875522904098034,
+          "dual_argmax": 0.7,
+          "still": true
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "dual_score": 0.43793752510100603,
+          "dual_argmax": 0.6,
+          "still": true
+        },
+        {
+          "layer": 45,
+          "head": 20,
+          "dual_score": 0.31101393629796803,
+          "dual_argmax": 0.65,
+          "still": false
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "dual_score": 0.30702240373939277,
+          "dual_argmax": 0.5,
+          "still": true
+        },
+        {
+          "layer": 36,
+          "head": 23,
+          "dual_score": 0.25262501947581767,
+          "dual_argmax": 0.4,
+          "still": false
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "dual_score": 0.20795987984165548,
+          "dual_argmax": 0.45,
+          "still": true
+        },
+        {
+          "layer": 42,
+          "head": 1,
+          "dual_score": 0.1865242561325431,
+          "dual_argmax": 0.25,
+          "still": true
+        },
+        {
+          "layer": 43,
+          "head": 14,
+          "dual_score": 0.1687326743733138,
+          "dual_argmax": 0.4,
+          "still": false
+        },
+        {
+          "layer": 43,
+          "head": 37,
+          "dual_score": 0.1620293123763986,
+          "dual_argmax": 0.15,
+          "still": true
+        },
+        {
+          "layer": 40,
+          "head": 59,
+          "dual_score": 0.1549650626257062,
+          "dual_argmax": 0.15,
+          "still": true
+        }
+      ],
+      "dual_top": [
+        {
+          "layer": 45,
+          "head": 11,
+          "scores": {
+            "示例1": 0.34578014658764006,
+            "示例2": 0.5232546838000417,
+            "示例3": 0.5836186096072197,
+            "测试": 0.5775014080107213
+          },
+          "argmax": {
+            "示例1": 0.3,
+            "示例2": 0.7,
+            "示例3": 0.85,
+            "测试": 0.75
+          }
+        },
+        {
+          "layer": 45,
+          "head": 8,
+          "scores": {
+            "示例1": 0.4169814918190241,
+            "示例2": 0.5581759180873632,
+            "示例3": 0.6384189744014293,
+            "测试": 0.5499348673038185
+          },
+          "argmax": {
+            "示例1": 0.45,
+            "示例2": 0.55,
+            "示例3": 0.85,
+            "测试": 0.75
+          }
+        },
+        {
+          "layer": 45,
+          "head": 14,
+          "scores": {
+            "示例1": 0.35475805401802063,
+            "示例2": 0.50936993137002,
+            "示例3": 0.575270465016365,
+            "测试": 0.4875522904098034
+          },
+          "argmax": {
+            "示例1": 0.5,
+            "示例2": 0.65,
+            "示例3": 0.95,
+            "测试": 0.7
+          }
+        },
+        {
+          "layer": 45,
+          "head": 13,
+          "scores": {
+            "示例1": 0.29871652238070967,
+            "示例2": 0.4689717054367065,
+            "示例3": 0.46929393112659457,
+            "测试": 0.43793752510100603
+          },
+          "argmax": {
+            "示例1": 0.45,
+            "示例2": 0.65,
+            "示例3": 0.7,
+            "测试": 0.6
+          }
+        },
+        {
+          "layer": 48,
+          "head": 31,
+          "scores": {
+            "示例1": 0.18285819590091706,
+            "示例2": 0.3296792832203209,
+            "示例3": 0.4712002933258191,
+            "测试": 0.4298334255814552
+          },
+          "argmax": {
+            "示例1": 0.4,
+            "示例2": 0.5,
+            "示例3": 0.85,
+            "测试": 0.7
+          }
+        },
+        {
+          "layer": 46,
+          "head": 29,
+          "scores": {
+            "示例1": 0.23659859374165534,
+            "示例2": 0.339710025023669,
+            "示例3": 0.38116247495636346,
+            "测试": 0.30702240373939277
+          },
+          "argmax": {
+            "示例1": 0.5,
+            "示例2": 0.45,
+            "示例3": 0.7,
+            "测试": 0.5
+          }
+        },
+        {
+          "layer": 42,
+          "head": 6,
+          "scores": {
+            "示例1": 0.281908584444318,
+            "示例2": 0.3855063084512949,
+            "示例3": 0.3728726956993341,
+            "测试": 0.2918044064193964
+          },
+          "argmax": {
+            "示例1": 0.4,
+            "示例2": 0.45,
+            "示例3": 0.55,
+            "测试": 0.4
+          }
+        },
+        {
+          "layer": 46,
+          "head": 63,
+          "scores": {
+            "示例1": 0.18579946140525863,
+            "示例2": 0.2443869103677571,
+            "示例3": 0.32649707710370424,
+            "测试": 0.2911864733323455
+          },
+          "argmax": {
+            "示例1": 0.25,
+            "示例2": 0.35,
+            "示例3": 0.65,
+            "测试": 0.5
+          }
+        },
+        {
+          "layer": 42,
+          "head": 7,
+          "scores": {
+            "示例1": 0.3668660005147103,
+            "示例2": 0.27839337177574636,
+            "示例3": 0.2921748640015721,
+            "测试": 0.27475062049925325
+          },
+          "argmax": {
+            "示例1": 0.45,
+            "示例2": 0.3,
+            "示例3": 0.3,
+            "测试": 0.4
+          }
+        },
+        {
+          "layer": 39,
+          "head": 35,
+          "scores": {
+            "示例1": 0.24686140497215092,
+            "示例2": 0.29555011279881,
+            "示例3": 0.2586026189848781,
+            "测试": 0.2418521547690034
+          },
+          "argmax": {
+            "示例1": 0.3,
+            "示例2": 0.25,
+            "示例3": 0.45,
+            "测试": 0.3
+          }
+        },
+        {
+          "layer": 42,
+          "head": 4,
+          "scores": {
+            "示例1": 0.31473249782720814,
+            "示例2": 0.22245361097157001,
+            "示例3": 0.21264368765987457,
+            "测试": 0.20795987984165548
+          },
+          "argmax": {
+            "示例1": 0.35,
+            "示例2": 0.3,
+            "示例3": 0.35,
+            "测试": 0.45
+          }
+        },
+        {
+          "layer": 33,
+          "head": 2,
+          "scores": {
+            "示例1": 0.27809367012232544,
+            "示例2": 0.237911288253963,
+            "示例3": 0.17379104923456906,
+            "测试": 0.19859943985939027
+          },
+          "argmax": {
+            "示例1": 0.5,
+            "示例2": 0.35,
+            "示例3": 0.2,
+            "测试": 0.35
+          }
+        }
+      ]
+    }
+  ]
+}

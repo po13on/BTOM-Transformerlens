@@ -1,0 +1,2256 @@
+{
+  "time": "2026-10-09 17:56:58",
+  "n": 100,
+  "groups": [
+    {
+      "name": "FinalN-→CopyN 47",
+      "n_heads": 47,
+      "heads": [
+        [
+          58,
+          60
+        ],
+        [
+          52,
+          51
+        ],
+        [
+          54,
+          22
+        ],
+        [
+          52,
+          36
+        ],
+        [
+          51,
+          6
+        ],
+        [
+          55,
+          39
+        ],
+        [
+          52,
+          48
+        ],
+        [
+          57,
+          47
+        ],
+        [
+          52,
+          20
+        ],
+        [
+          53,
+          19
+        ],
+        [
+          54,
+          23
+        ],
+        [
+          58,
+          57
+        ],
+        [
+          49,
+          60
+        ],
+        [
+          55,
+          38
+        ],
+        [
+          52,
+          35
+        ],
+        [
+          52,
+          7
+        ],
+        [
+          57,
+          13
+        ],
+        [
+          57,
+          15
+        ],
+        [
+          57,
+          11
+        ],
+        [
+          58,
+          59
+        ],
+        [
+          58,
+          11
+        ],
+        [
+          52,
+          59
+        ],
+        [
+          58,
+          12
+        ],
+        [
+          54,
+          19
+        ],
+        [
+          58,
+          13
+        ],
+        [
+          50,
+          27
+        ],
+        [
+          55,
+          15
+        ],
+        [
+          53,
+          16
+        ],
+        [
+          59,
+          31
+        ],
+        [
+          58,
+          8
+        ],
+        [
+          56,
+          46
+        ],
+        [
+          58,
+          56
+        ],
+        [
+          50,
+          38
+        ],
+        [
+          58,
+          20
+        ],
+        [
+          57,
+          21
+        ],
+        [
+          59,
+          27
+        ],
+        [
+          57,
+          12
+        ],
+        [
+          62,
+          59
+        ],
+        [
+          54,
+          16
+        ],
+        [
+          56,
+          43
+        ],
+        [
+          61,
+          46
+        ],
+        [
+          52,
+          37
+        ],
+        [
+          62,
+          60
+        ],
+        [
+          62,
+          57
+        ],
+        [
+          62,
+          61
+        ],
+        [
+          58,
+          61
+        ],
+        [
+          60,
+          56
+        ]
+      ],
+      "mean_base": 29.31515625,
+      "mean_ablated": 23.125234375,
+      "mean_delta": -6.189921875,
+      "min_delta": -15.3828125,
+      "max_delta": 0.234375,
+      "base_correct": 100,
+      "ablated_correct": 60,
+      "per": [
+        {
+          "task_id": "move_to_match_0040",
+          "last_digit": 0,
+          "base": 32.5625,
+          "ablated": 29.46875,
+          "delta": -3.09375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0044",
+          "last_digit": 6,
+          "base": 28.140625,
+          "ablated": 17.03125,
+          "delta": -11.109375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0053",
+          "last_digit": 0,
+          "base": 29.796875,
+          "ablated": 21.65625,
+          "delta": -8.140625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0054",
+          "last_digit": 5,
+          "base": 26.609375,
+          "ablated": 20.046875,
+          "delta": -6.5625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0055",
+          "last_digit": 7,
+          "base": 27.078125,
+          "ablated": 15.8125,
+          "delta": -11.265625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0056",
+          "last_digit": 0,
+          "base": 28.84375,
+          "ablated": 24.390625,
+          "delta": -4.453125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0057",
+          "last_digit": 0,
+          "base": 30.640625,
+          "ablated": 30.875,
+          "delta": 0.234375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0058",
+          "last_digit": 1,
+          "base": 29.703125,
+          "ablated": 20.03125,
+          "delta": -9.671875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0059",
+          "last_digit": 9,
+          "base": 25.03125,
+          "ablated": 21.890625,
+          "delta": -3.140625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0060",
+          "last_digit": 0,
+          "base": 32.75,
+          "ablated": 32.9375,
+          "delta": 0.1875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0061",
+          "last_digit": 0,
+          "base": 30.609375,
+          "ablated": 22.421875,
+          "delta": -8.1875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0062",
+          "last_digit": 0,
+          "base": 30.15625,
+          "ablated": 29.359375,
+          "delta": -0.796875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0063",
+          "last_digit": 0,
+          "base": 31.40625,
+          "ablated": 28.96875,
+          "delta": -2.4375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0064",
+          "last_digit": 7,
+          "base": 27.421875,
+          "ablated": 15.25,
+          "delta": -12.171875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0065",
+          "last_digit": 0,
+          "base": 27.90625,
+          "ablated": 24.796875,
+          "delta": -3.109375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0066",
+          "last_digit": 5,
+          "base": 27.96875,
+          "ablated": 23.859375,
+          "delta": -4.109375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0067",
+          "last_digit": 4,
+          "base": 28.03125,
+          "ablated": 23.453125,
+          "delta": -4.578125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0068",
+          "last_digit": 0,
+          "base": 30.296875,
+          "ablated": 18.875,
+          "delta": -11.421875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0069",
+          "last_digit": 8,
+          "base": 28.15625,
+          "ablated": 20.375,
+          "delta": -7.78125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0070",
+          "last_digit": 0,
+          "base": 32.21875,
+          "ablated": 30.8125,
+          "delta": -1.40625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0071",
+          "last_digit": 8,
+          "base": 27.953125,
+          "ablated": 21.78125,
+          "delta": -6.171875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0072",
+          "last_digit": 0,
+          "base": 31.3125,
+          "ablated": 24.515625,
+          "delta": -6.796875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0073",
+          "last_digit": 0,
+          "base": 32.28125,
+          "ablated": 31.234375,
+          "delta": -1.046875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0074",
+          "last_digit": 0,
+          "base": 30.484375,
+          "ablated": 22.109375,
+          "delta": -8.375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0075",
+          "last_digit": 0,
+          "base": 31.40625,
+          "ablated": 24.15625,
+          "delta": -7.25,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0076",
+          "last_digit": 6,
+          "base": 28.65625,
+          "ablated": 14.9375,
+          "delta": -13.71875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0077",
+          "last_digit": 9,
+          "base": 27.90625,
+          "ablated": 22.1875,
+          "delta": -5.71875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0078",
+          "last_digit": 0,
+          "base": 31.296875,
+          "ablated": 25.984375,
+          "delta": -5.3125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0079",
+          "last_digit": 0,
+          "base": 29.46875,
+          "ablated": 22.0,
+          "delta": -7.46875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0080",
+          "last_digit": 9,
+          "base": 27.78125,
+          "ablated": 22.078125,
+          "delta": -5.703125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0081",
+          "last_digit": 6,
+          "base": 29.265625,
+          "ablated": 18.921875,
+          "delta": -10.34375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0082",
+          "last_digit": 2,
+          "base": 29.3125,
+          "ablated": 21.21875,
+          "delta": -8.09375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0083",
+          "last_digit": 2,
+          "base": 27.171875,
+          "ablated": 18.5,
+          "delta": -8.671875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0084",
+          "last_digit": 0,
+          "base": 28.609375,
+          "ablated": 21.09375,
+          "delta": -7.515625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0085",
+          "last_digit": 0,
+          "base": 29.515625,
+          "ablated": 22.15625,
+          "delta": -7.359375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0086",
+          "last_digit": 9,
+          "base": 28.921875,
+          "ablated": 22.453125,
+          "delta": -6.46875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0087",
+          "last_digit": 0,
+          "base": 25.296875,
+          "ablated": 22.40625,
+          "delta": -2.890625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0088",
+          "last_digit": 1,
+          "base": 28.78125,
+          "ablated": 20.9375,
+          "delta": -7.84375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0089",
+          "last_digit": 0,
+          "base": 31.28125,
+          "ablated": 27.796875,
+          "delta": -3.484375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0090",
+          "last_digit": 7,
+          "base": 27.5,
+          "ablated": 15.9921875,
+          "delta": -11.5078125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0091",
+          "last_digit": 0,
+          "base": 32.78125,
+          "ablated": 32.09375,
+          "delta": -0.6875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0092",
+          "last_digit": 3,
+          "base": 29.09375,
+          "ablated": 23.53125,
+          "delta": -5.5625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0093",
+          "last_digit": 0,
+          "base": 29.734375,
+          "ablated": 29.03125,
+          "delta": -0.703125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0094",
+          "last_digit": 6,
+          "base": 29.53125,
+          "ablated": 14.1484375,
+          "delta": -15.3828125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0095",
+          "last_digit": 1,
+          "base": 30.5625,
+          "ablated": 21.859375,
+          "delta": -8.703125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0096",
+          "last_digit": 9,
+          "base": 28.0625,
+          "ablated": 21.359375,
+          "delta": -6.703125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0097",
+          "last_digit": 0,
+          "base": 30.40625,
+          "ablated": 24.6875,
+          "delta": -5.71875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0098",
+          "last_digit": 0,
+          "base": 31.1875,
+          "ablated": 30.125,
+          "delta": -1.0625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0099",
+          "last_digit": 6,
+          "base": 25.96875,
+          "ablated": 18.75,
+          "delta": -7.21875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0107",
+          "last_digit": 5,
+          "base": 28.453125,
+          "ablated": 23.828125,
+          "delta": -4.625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0166",
+          "last_digit": 0,
+          "base": 31.890625,
+          "ablated": 31.484375,
+          "delta": -0.40625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0168",
+          "last_digit": 7,
+          "base": 26.734375,
+          "ablated": 13.953125,
+          "delta": -12.78125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0169",
+          "last_digit": 1,
+          "base": 29.53125,
+          "ablated": 24.796875,
+          "delta": -4.734375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0171",
+          "last_digit": 6,
+          "base": 28.75,
+          "ablated": 15.6796875,
+          "delta": -13.0703125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0175",
+          "last_digit": 0,
+          "base": 30.796875,
+          "ablated": 24.359375,
+          "delta": -6.4375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0203",
+          "last_digit": 0,
+          "base": 30.828125,
+          "ablated": 22.59375,
+          "delta": -8.234375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0208",
+          "last_digit": 3,
+          "base": 27.421875,
+          "ablated": 20.78125,
+          "delta": -6.640625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0209",
+          "last_digit": 7,
+          "base": 26.703125,
+          "ablated": 14.90625,
+          "delta": -11.796875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0210",
+          "last_digit": 4,
+          "base": 26.921875,
+          "ablated": 18.171875,
+          "delta": -8.75,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0211",
+          "last_digit": 1,
+          "base": 29.859375,
+          "ablated": 22.03125,
+          "delta": -7.828125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0212",
+          "last_digit": 9,
+          "base": 28.390625,
+          "ablated": 19.59375,
+          "delta": -8.796875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0213",
+          "last_digit": 0,
+          "base": 32.4375,
+          "ablated": 30.34375,
+          "delta": -2.09375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0214",
+          "last_digit": 0,
+          "base": 31.34375,
+          "ablated": 30.25,
+          "delta": -1.09375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0215",
+          "last_digit": 0,
+          "base": 30.65625,
+          "ablated": 22.46875,
+          "delta": -8.1875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0216",
+          "last_digit": 0,
+          "base": 30.953125,
+          "ablated": 30.0625,
+          "delta": -0.890625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0217",
+          "last_digit": 8,
+          "base": 28.578125,
+          "ablated": 20.0625,
+          "delta": -8.515625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0218",
+          "last_digit": 0,
+          "base": 32.40625,
+          "ablated": 31.21875,
+          "delta": -1.1875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0219",
+          "last_digit": 8,
+          "base": 27.25,
+          "ablated": 22.96875,
+          "delta": -4.28125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0220",
+          "last_digit": 0,
+          "base": 31.046875,
+          "ablated": 29.703125,
+          "delta": -1.34375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0221",
+          "last_digit": 3,
+          "base": 28.75,
+          "ablated": 21.859375,
+          "delta": -6.890625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0222",
+          "last_digit": 7,
+          "base": 24.453125,
+          "ablated": 17.953125,
+          "delta": -6.5,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0223",
+          "last_digit": 0,
+          "base": 30.90625,
+          "ablated": 30.625,
+          "delta": -0.28125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0224",
+          "last_digit": 9,
+          "base": 27.453125,
+          "ablated": 23.640625,
+          "delta": -3.8125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0225",
+          "last_digit": 8,
+          "base": 28.8125,
+          "ablated": 22.9375,
+          "delta": -5.875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0226",
+          "last_digit": 2,
+          "base": 28.1875,
+          "ablated": 21.078125,
+          "delta": -7.109375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0227",
+          "last_digit": 5,
+          "base": 28.421875,
+          "ablated": 24.203125,
+          "delta": -4.21875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0228",
+          "last_digit": 0,
+          "base": 30.421875,
+          "ablated": 23.5,
+          "delta": -6.921875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0229",
+          "last_digit": 7,
+          "base": 27.078125,
+          "ablated": 15.703125,
+          "delta": -11.375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0230",
+          "last_digit": 3,
+          "base": 29.734375,
+          "ablated": 19.234375,
+          "delta": -10.5,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0231",
+          "last_digit": 1,
+          "base": 31.25,
+          "ablated": 22.671875,
+          "delta": -8.578125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0232",
+          "last_digit": 7,
+          "base": 27.28125,
+          "ablated": 17.375,
+          "delta": -9.90625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0233",
+          "last_digit": 0,
+          "base": 31.359375,
+          "ablated": 29.46875,
+          "delta": -1.890625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0234",
+          "last_digit": 8,
+          "base": 27.703125,
+          "ablated": 19.75,
+          "delta": -7.953125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0235",
+          "last_digit": 2,
+          "base": 27.84375,
+          "ablated": 16.5625,
+          "delta": -11.28125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0236",
+          "last_digit": 0,
+          "base": 31.234375,
+          "ablated": 28.96875,
+          "delta": -2.265625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0237",
+          "last_digit": 9,
+          "base": 26.671875,
+          "ablated": 22.28125,
+          "delta": -4.390625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0238",
+          "last_digit": 8,
+          "base": 28.546875,
+          "ablated": 19.453125,
+          "delta": -9.09375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0239",
+          "last_digit": 0,
+          "base": 31.90625,
+          "ablated": 30.546875,
+          "delta": -1.359375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0240",
+          "last_digit": 0,
+          "base": 30.515625,
+          "ablated": 25.8125,
+          "delta": -4.703125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0241",
+          "last_digit": 0,
+          "base": 30.265625,
+          "ablated": 23.578125,
+          "delta": -6.6875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0242",
+          "last_digit": 9,
+          "base": 27.359375,
+          "ablated": 19.453125,
+          "delta": -7.90625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0243",
+          "last_digit": 0,
+          "base": 30.0,
+          "ablated": 24.5,
+          "delta": -5.5,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0244",
+          "last_digit": 0,
+          "base": 31.046875,
+          "ablated": 24.0,
+          "delta": -7.046875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0245",
+          "last_digit": 0,
+          "base": 31.8125,
+          "ablated": 29.078125,
+          "delta": -2.734375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0246",
+          "last_digit": 4,
+          "base": 29.59375,
+          "ablated": 23.859375,
+          "delta": -5.734375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0247",
+          "last_digit": 9,
+          "base": 27.640625,
+          "ablated": 22.34375,
+          "delta": -5.296875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0248",
+          "last_digit": 0,
+          "base": 30.609375,
+          "ablated": 22.921875,
+          "delta": -7.6875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0249",
+          "last_digit": 5,
+          "base": 27.578125,
+          "ablated": 21.859375,
+          "delta": -5.71875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0250",
+          "last_digit": 0,
+          "base": 30.359375,
+          "ablated": 25.515625,
+          "delta": -4.84375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0251",
+          "last_digit": 5,
+          "base": 28.90625,
+          "ablated": 22.171875,
+          "delta": -6.734375,
+          "base_ok": true,
+          "ab_ok": false
+        }
+      ]
+    },
+    {
+      "name": "Final→Copy 全部 58",
+      "n_heads": 58,
+      "heads": [
+        [
+          58,
+          60
+        ],
+        [
+          52,
+          51
+        ],
+        [
+          54,
+          22
+        ],
+        [
+          52,
+          36
+        ],
+        [
+          51,
+          6
+        ],
+        [
+          55,
+          39
+        ],
+        [
+          52,
+          48
+        ],
+        [
+          57,
+          47
+        ],
+        [
+          52,
+          20
+        ],
+        [
+          53,
+          19
+        ],
+        [
+          54,
+          23
+        ],
+        [
+          58,
+          57
+        ],
+        [
+          49,
+          60
+        ],
+        [
+          55,
+          38
+        ],
+        [
+          52,
+          35
+        ],
+        [
+          52,
+          7
+        ],
+        [
+          57,
+          13
+        ],
+        [
+          57,
+          15
+        ],
+        [
+          57,
+          11
+        ],
+        [
+          58,
+          59
+        ],
+        [
+          58,
+          11
+        ],
+        [
+          52,
+          59
+        ],
+        [
+          58,
+          12
+        ],
+        [
+          54,
+          19
+        ],
+        [
+          58,
+          13
+        ],
+        [
+          50,
+          27
+        ],
+        [
+          55,
+          15
+        ],
+        [
+          53,
+          16
+        ],
+        [
+          59,
+          31
+        ],
+        [
+          58,
+          8
+        ],
+        [
+          56,
+          46
+        ],
+        [
+          58,
+          56
+        ],
+        [
+          50,
+          38
+        ],
+        [
+          58,
+          20
+        ],
+        [
+          57,
+          21
+        ],
+        [
+          59,
+          27
+        ],
+        [
+          57,
+          12
+        ],
+        [
+          62,
+          59
+        ],
+        [
+          54,
+          16
+        ],
+        [
+          56,
+          43
+        ],
+        [
+          61,
+          46
+        ],
+        [
+          52,
+          37
+        ],
+        [
+          62,
+          60
+        ],
+        [
+          62,
+          57
+        ],
+        [
+          62,
+          61
+        ],
+        [
+          58,
+          61
+        ],
+        [
+          60,
+          56
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          61,
+          45
+        ],
+        [
+          58,
+          9
+        ],
+        [
+          53,
+          6
+        ],
+        [
+          51,
+          54
+        ],
+        [
+          53,
+          55
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          53,
+          51
+        ],
+        [
+          54,
+          20
+        ],
+        [
+          53,
+          33
+        ],
+        [
+          60,
+          40
+        ]
+      ],
+      "mean_base": 29.31515625,
+      "mean_ablated": 23.318359375,
+      "mean_delta": -5.996796875,
+      "min_delta": -14.859375,
+      "max_delta": 0.125,
+      "base_correct": 100,
+      "ablated_correct": 58,
+      "per": [
+        {
+          "task_id": "move_to_match_0040",
+          "last_digit": 0,
+          "base": 32.5625,
+          "ablated": 29.015625,
+          "delta": -3.546875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0044",
+          "last_digit": 6,
+          "base": 28.140625,
+          "ablated": 17.640625,
+          "delta": -10.5,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0053",
+          "last_digit": 0,
+          "base": 29.796875,
+          "ablated": 21.9375,
+          "delta": -7.859375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0054",
+          "last_digit": 5,
+          "base": 26.609375,
+          "ablated": 19.234375,
+          "delta": -7.375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0055",
+          "last_digit": 7,
+          "base": 27.078125,
+          "ablated": 16.484375,
+          "delta": -10.59375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0056",
+          "last_digit": 0,
+          "base": 28.84375,
+          "ablated": 24.671875,
+          "delta": -4.171875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0057",
+          "last_digit": 0,
+          "base": 30.640625,
+          "ablated": 30.171875,
+          "delta": -0.46875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0058",
+          "last_digit": 1,
+          "base": 29.703125,
+          "ablated": 19.984375,
+          "delta": -9.71875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0059",
+          "last_digit": 9,
+          "base": 25.03125,
+          "ablated": 22.34375,
+          "delta": -2.6875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0060",
+          "last_digit": 0,
+          "base": 32.75,
+          "ablated": 32.875,
+          "delta": 0.125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0061",
+          "last_digit": 0,
+          "base": 30.609375,
+          "ablated": 23.359375,
+          "delta": -7.25,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0062",
+          "last_digit": 0,
+          "base": 30.15625,
+          "ablated": 29.328125,
+          "delta": -0.828125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0063",
+          "last_digit": 0,
+          "base": 31.40625,
+          "ablated": 28.921875,
+          "delta": -2.484375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0064",
+          "last_digit": 7,
+          "base": 27.421875,
+          "ablated": 15.515625,
+          "delta": -11.90625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0065",
+          "last_digit": 0,
+          "base": 27.90625,
+          "ablated": 24.640625,
+          "delta": -3.265625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0066",
+          "last_digit": 5,
+          "base": 27.96875,
+          "ablated": 22.96875,
+          "delta": -5.0,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0067",
+          "last_digit": 4,
+          "base": 28.03125,
+          "ablated": 23.125,
+          "delta": -4.90625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0068",
+          "last_digit": 0,
+          "base": 30.296875,
+          "ablated": 19.6875,
+          "delta": -10.609375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0069",
+          "last_digit": 8,
+          "base": 28.15625,
+          "ablated": 20.71875,
+          "delta": -7.4375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0070",
+          "last_digit": 0,
+          "base": 32.21875,
+          "ablated": 30.96875,
+          "delta": -1.25,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0071",
+          "last_digit": 8,
+          "base": 27.953125,
+          "ablated": 22.078125,
+          "delta": -5.875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0072",
+          "last_digit": 0,
+          "base": 31.3125,
+          "ablated": 25.109375,
+          "delta": -6.203125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0073",
+          "last_digit": 0,
+          "base": 32.28125,
+          "ablated": 31.203125,
+          "delta": -1.078125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0074",
+          "last_digit": 0,
+          "base": 30.484375,
+          "ablated": 22.390625,
+          "delta": -8.09375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0075",
+          "last_digit": 0,
+          "base": 31.40625,
+          "ablated": 24.96875,
+          "delta": -6.4375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0076",
+          "last_digit": 6,
+          "base": 28.65625,
+          "ablated": 15.046875,
+          "delta": -13.609375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0077",
+          "last_digit": 9,
+          "base": 27.90625,
+          "ablated": 22.5,
+          "delta": -5.40625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0078",
+          "last_digit": 0,
+          "base": 31.296875,
+          "ablated": 26.328125,
+          "delta": -4.96875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0079",
+          "last_digit": 0,
+          "base": 29.46875,
+          "ablated": 22.09375,
+          "delta": -7.375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0080",
+          "last_digit": 9,
+          "base": 27.78125,
+          "ablated": 22.03125,
+          "delta": -5.75,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0081",
+          "last_digit": 6,
+          "base": 29.265625,
+          "ablated": 19.65625,
+          "delta": -9.609375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0082",
+          "last_digit": 2,
+          "base": 29.3125,
+          "ablated": 21.671875,
+          "delta": -7.640625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0083",
+          "last_digit": 2,
+          "base": 27.171875,
+          "ablated": 18.453125,
+          "delta": -8.71875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0084",
+          "last_digit": 0,
+          "base": 28.609375,
+          "ablated": 21.390625,
+          "delta": -7.21875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0085",
+          "last_digit": 0,
+          "base": 29.515625,
+          "ablated": 22.65625,
+          "delta": -6.859375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0086",
+          "last_digit": 9,
+          "base": 28.921875,
+          "ablated": 22.28125,
+          "delta": -6.640625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0087",
+          "last_digit": 0,
+          "base": 25.296875,
+          "ablated": 22.671875,
+          "delta": -2.625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0088",
+          "last_digit": 1,
+          "base": 28.78125,
+          "ablated": 21.890625,
+          "delta": -6.890625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0089",
+          "last_digit": 0,
+          "base": 31.28125,
+          "ablated": 28.046875,
+          "delta": -3.234375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0090",
+          "last_digit": 7,
+          "base": 27.5,
+          "ablated": 16.59375,
+          "delta": -10.90625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0091",
+          "last_digit": 0,
+          "base": 32.78125,
+          "ablated": 31.78125,
+          "delta": -1.0,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0092",
+          "last_digit": 3,
+          "base": 29.09375,
+          "ablated": 23.890625,
+          "delta": -5.203125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0093",
+          "last_digit": 0,
+          "base": 29.734375,
+          "ablated": 28.75,
+          "delta": -0.984375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0094",
+          "last_digit": 6,
+          "base": 29.53125,
+          "ablated": 14.671875,
+          "delta": -14.859375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0095",
+          "last_digit": 1,
+          "base": 30.5625,
+          "ablated": 22.875,
+          "delta": -7.6875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0096",
+          "last_digit": 9,
+          "base": 28.0625,
+          "ablated": 22.078125,
+          "delta": -5.984375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0097",
+          "last_digit": 0,
+          "base": 30.40625,
+          "ablated": 25.140625,
+          "delta": -5.265625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0098",
+          "last_digit": 0,
+          "base": 31.1875,
+          "ablated": 29.984375,
+          "delta": -1.203125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0099",
+          "last_digit": 6,
+          "base": 25.96875,
+          "ablated": 18.640625,
+          "delta": -7.328125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0107",
+          "last_digit": 5,
+          "base": 28.453125,
+          "ablated": 23.53125,
+          "delta": -4.921875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0166",
+          "last_digit": 0,
+          "base": 31.890625,
+          "ablated": 31.3125,
+          "delta": -0.578125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0168",
+          "last_digit": 7,
+          "base": 26.734375,
+          "ablated": 14.140625,
+          "delta": -12.59375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0169",
+          "last_digit": 1,
+          "base": 29.53125,
+          "ablated": 25.265625,
+          "delta": -4.265625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0171",
+          "last_digit": 6,
+          "base": 28.75,
+          "ablated": 15.96875,
+          "delta": -12.78125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0175",
+          "last_digit": 0,
+          "base": 30.796875,
+          "ablated": 24.6875,
+          "delta": -6.109375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0203",
+          "last_digit": 0,
+          "base": 30.828125,
+          "ablated": 23.203125,
+          "delta": -7.625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0208",
+          "last_digit": 3,
+          "base": 27.421875,
+          "ablated": 21.375,
+          "delta": -6.046875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0209",
+          "last_digit": 7,
+          "base": 26.703125,
+          "ablated": 16.03125,
+          "delta": -10.671875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0210",
+          "last_digit": 4,
+          "base": 26.921875,
+          "ablated": 18.671875,
+          "delta": -8.25,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0211",
+          "last_digit": 1,
+          "base": 29.859375,
+          "ablated": 22.5625,
+          "delta": -7.296875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0212",
+          "last_digit": 9,
+          "base": 28.390625,
+          "ablated": 20.21875,
+          "delta": -8.171875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0213",
+          "last_digit": 0,
+          "base": 32.4375,
+          "ablated": 30.03125,
+          "delta": -2.40625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0214",
+          "last_digit": 0,
+          "base": 31.34375,
+          "ablated": 30.140625,
+          "delta": -1.203125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0215",
+          "last_digit": 0,
+          "base": 30.65625,
+          "ablated": 23.140625,
+          "delta": -7.515625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0216",
+          "last_digit": 0,
+          "base": 30.953125,
+          "ablated": 29.796875,
+          "delta": -1.15625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0217",
+          "last_digit": 8,
+          "base": 28.578125,
+          "ablated": 19.546875,
+          "delta": -9.03125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0218",
+          "last_digit": 0,
+          "base": 32.40625,
+          "ablated": 30.8125,
+          "delta": -1.59375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0219",
+          "last_digit": 8,
+          "base": 27.25,
+          "ablated": 23.09375,
+          "delta": -4.15625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0220",
+          "last_digit": 0,
+          "base": 31.046875,
+          "ablated": 29.65625,
+          "delta": -1.390625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0221",
+          "last_digit": 3,
+          "base": 28.75,
+          "ablated": 21.71875,
+          "delta": -7.03125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0222",
+          "last_digit": 7,
+          "base": 24.453125,
+          "ablated": 18.171875,
+          "delta": -6.28125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0223",
+          "last_digit": 0,
+          "base": 30.90625,
+          "ablated": 30.1875,
+          "delta": -0.71875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0224",
+          "last_digit": 9,
+          "base": 27.453125,
+          "ablated": 23.359375,
+          "delta": -4.09375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0225",
+          "last_digit": 8,
+          "base": 28.8125,
+          "ablated": 22.578125,
+          "delta": -6.234375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0226",
+          "last_digit": 2,
+          "base": 28.1875,
+          "ablated": 21.640625,
+          "delta": -6.546875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0227",
+          "last_digit": 5,
+          "base": 28.421875,
+          "ablated": 24.046875,
+          "delta": -4.375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0228",
+          "last_digit": 0,
+          "base": 30.421875,
+          "ablated": 24.5625,
+          "delta": -5.859375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0229",
+          "last_digit": 7,
+          "base": 27.078125,
+          "ablated": 15.8984375,
+          "delta": -11.1796875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0230",
+          "last_digit": 3,
+          "base": 29.734375,
+          "ablated": 19.5625,
+          "delta": -10.171875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0231",
+          "last_digit": 1,
+          "base": 31.25,
+          "ablated": 22.78125,
+          "delta": -8.46875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0232",
+          "last_digit": 7,
+          "base": 27.28125,
+          "ablated": 17.265625,
+          "delta": -10.015625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0233",
+          "last_digit": 0,
+          "base": 31.359375,
+          "ablated": 29.03125,
+          "delta": -2.328125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0234",
+          "last_digit": 8,
+          "base": 27.703125,
+          "ablated": 20.421875,
+          "delta": -7.28125,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0235",
+          "last_digit": 2,
+          "base": 27.84375,
+          "ablated": 16.921875,
+          "delta": -10.921875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0236",
+          "last_digit": 0,
+          "base": 31.234375,
+          "ablated": 28.921875,
+          "delta": -2.3125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0237",
+          "last_digit": 9,
+          "base": 26.671875,
+          "ablated": 23.1875,
+          "delta": -3.484375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0238",
+          "last_digit": 8,
+          "base": 28.546875,
+          "ablated": 19.796875,
+          "delta": -8.75,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0239",
+          "last_digit": 0,
+          "base": 31.90625,
+          "ablated": 30.265625,
+          "delta": -1.640625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0240",
+          "last_digit": 0,
+          "base": 30.515625,
+          "ablated": 26.390625,
+          "delta": -4.125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0241",
+          "last_digit": 0,
+          "base": 30.265625,
+          "ablated": 23.78125,
+          "delta": -6.484375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0242",
+          "last_digit": 9,
+          "base": 27.359375,
+          "ablated": 20.25,
+          "delta": -7.109375,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0243",
+          "last_digit": 0,
+          "base": 30.0,
+          "ablated": 25.015625,
+          "delta": -4.984375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0244",
+          "last_digit": 0,
+          "base": 31.046875,
+          "ablated": 24.0,
+          "delta": -7.046875,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0245",
+          "last_digit": 0,
+          "base": 31.8125,
+          "ablated": 29.21875,
+          "delta": -2.59375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0246",
+          "last_digit": 4,
+          "base": 29.59375,
+          "ablated": 23.109375,
+          "delta": -6.484375,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0247",
+          "last_digit": 9,
+          "base": 27.640625,
+          "ablated": 22.453125,
+          "delta": -5.1875,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0248",
+          "last_digit": 0,
+          "base": 30.609375,
+          "ablated": 23.953125,
+          "delta": -6.65625,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0249",
+          "last_digit": 5,
+          "base": 27.578125,
+          "ablated": 21.671875,
+          "delta": -5.90625,
+          "base_ok": true,
+          "ab_ok": false
+        },
+        {
+          "task_id": "move_to_match_0250",
+          "last_digit": 0,
+          "base": 30.359375,
+          "ablated": 25.90625,
+          "delta": -4.453125,
+          "base_ok": true,
+          "ab_ok": true
+        },
+        {
+          "task_id": "move_to_match_0251",
+          "last_digit": 5,
+          "base": 28.90625,
+          "ablated": 22.109375,
+          "delta": -6.796875,
+          "base_ok": true,
+          "ab_ok": false
+        }
+      ]
+    }
+  ]
+}

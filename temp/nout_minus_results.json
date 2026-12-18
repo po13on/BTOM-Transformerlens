@@ -1,0 +1,1458 @@
+{
+  "task_ids": [
+    "move_to_match_0000",
+    "move_to_match_0001",
+    "move_to_match_0002",
+    "move_to_match_0003",
+    "move_to_match_0004",
+    "move_to_match_0005",
+    "move_to_match_0006",
+    "move_to_match_0007",
+    "move_to_match_0008",
+    "move_to_match_0009",
+    "move_to_match_0010",
+    "move_to_match_0011",
+    "move_to_match_0012",
+    "move_to_match_0013",
+    "move_to_match_0014",
+    "move_to_match_0015",
+    "move_to_match_0016",
+    "move_to_match_0017",
+    "move_to_match_0018",
+    "move_to_match_0019",
+    "move_to_match_0020",
+    "move_to_match_0021",
+    "move_to_match_0022",
+    "move_to_match_0023",
+    "move_to_match_0024",
+    "move_to_match_0025",
+    "move_to_match_0026",
+    "move_to_match_0027",
+    "move_to_match_0028",
+    "move_to_match_0029",
+    "move_to_match_0030",
+    "move_to_match_0031",
+    "move_to_match_0032",
+    "move_to_match_0033",
+    "move_to_match_0034",
+    "move_to_match_0035",
+    "move_to_match_0036",
+    "move_to_match_0037",
+    "move_to_match_0038",
+    "move_to_match_0039",
+    "move_to_match_0041",
+    "move_to_match_0043",
+    "move_to_match_0045",
+    "move_to_match_0046",
+    "move_to_match_0047",
+    "move_to_match_0048",
+    "move_to_match_0049",
+    "move_to_match_0050",
+    "move_to_match_0051",
+    "move_to_match_0052"
+  ],
+  "audit_ids": [
+    "move_to_match_0000",
+    "move_to_match_0001",
+    "move_to_match_0009",
+    "move_to_match_0011",
+    "move_to_match_0014",
+    "move_to_match_0018",
+    "move_to_match_0022",
+    "move_to_match_0024",
+    "move_to_match_0026",
+    "move_to_match_0027"
+  ],
+  "pre_tok": {
+    "Ġ": 47,
+    "Ċ": 3
+  },
+  "found_demo2": [
+    {
+      "layer": 42,
+      "head": 36,
+      "Demo2OutN": 0.5779490958154202,
+      "argmax_rate": 0.88,
+      "Demo1OutN": 0.2354282810539007,
+      "Demo2Out1": 0.0003730888205978733,
+      "self": 0.0002760582615792373,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 9,
+      "Demo2OutN": 0.4588719491660595,
+      "argmax_rate": 0.56,
+      "Demo1OutN": 0.13109837172669359,
+      "Demo2Out1": 4.9114321277357526e-05,
+      "self": 0.0003943042516402784,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 29,
+      "Demo2OutN": 0.42102672792971135,
+      "argmax_rate": 0.56,
+      "Demo1OutN": 0.22972307443618775,
+      "Demo2Out1": 0.003757117546887763,
+      "self": 0.019072668963344766,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 20,
+      "Demo2OutN": 0.40195806718897076,
+      "argmax_rate": 0.58,
+      "Demo1OutN": 0.309553777044639,
+      "Demo2Out1": 0.002046327617372299,
+      "self": 0.0050934473931556565,
+      "n": 50
+    },
+    {
+      "layer": 43,
+      "head": 11,
+      "Demo2OutN": 0.3915668087732047,
+      "argmax_rate": 0.66,
+      "Demo1OutN": 0.16031672129407526,
+      "Demo2Out1": 0.0009189681505523595,
+      "self": 0.007557694166025613,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 26,
+      "Demo2OutN": 0.34010233732562484,
+      "argmax_rate": 0.38,
+      "Demo1OutN": 0.28671677326929057,
+      "Demo2Out1": 0.0033891264810659073,
+      "self": 0.01246983555473662,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 35,
+      "Demo2OutN": 0.33443784874863924,
+      "argmax_rate": 0.46,
+      "Demo1OutN": 0.31521393831819294,
+      "Demo2Out1": 0.00023457752688146551,
+      "self": 6.986540535024233e-05,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 19,
+      "Demo2OutN": 0.3324773968476802,
+      "argmax_rate": 0.44,
+      "Demo1OutN": 0.30297535229474304,
+      "Demo2Out1": 0.012190096339299999,
+      "self": 0.0037441903220314997,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 17,
+      "Demo2OutN": 0.31182062189560383,
+      "argmax_rate": 0.38,
+      "Demo1OutN": 0.32893402948975564,
+      "Demo2Out1": 0.0020093220546446755,
+      "self": 0.012519064952866756,
+      "n": 50
+    },
+    {
+      "layer": 45,
+      "head": 32,
+      "Demo2OutN": 0.30439978567883375,
+      "argmax_rate": 0.48,
+      "Demo1OutN": 0.1697490125137847,
+      "Demo2Out1": 0.0024925151630644394,
+      "self": 0.002024767549064563,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 55,
+      "Demo2OutN": 0.30051818121690305,
+      "argmax_rate": 0.52,
+      "Demo1OutN": 0.09654315720545129,
+      "Demo2Out1": 0.00022398528034955233,
+      "self": 0.01580078347789822,
+      "n": 50
+    },
+    {
+      "layer": 62,
+      "head": 15,
+      "Demo2OutN": 0.2942736211232841,
+      "argmax_rate": 0.52,
+      "Demo1OutN": 0.10212377103045583,
+      "Demo2Out1": 0.006927508987264162,
+      "self": 0.020608901779633017,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 54,
+      "Demo2OutN": 0.2863592085754499,
+      "argmax_rate": 0.3,
+      "Demo1OutN": 0.28044450346380473,
+      "Demo2Out1": 0.00446217807153308,
+      "self": 0.033191660942393356,
+      "n": 50
+    },
+    {
+      "layer": 50,
+      "head": 54,
+      "Demo2OutN": 0.2709601216908777,
+      "argmax_rate": 0.44,
+      "Demo1OutN": 0.19823458578728606,
+      "Demo2Out1": 0.00939894868517058,
+      "self": 0.008270241703721695,
+      "n": 50
+    },
+    {
+      "layer": 63,
+      "head": 30,
+      "Demo2OutN": 0.267471001110971,
+      "argmax_rate": 0.4,
+      "Demo1OutN": 0.08513630663976074,
+      "Demo2Out1": 0.005507240338638333,
+      "self": 0.005788445676444098,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 16,
+      "Demo2OutN": 0.2653638273361139,
+      "argmax_rate": 0.36,
+      "Demo1OutN": 0.23684593085199596,
+      "Demo2Out1": 0.009843383283437106,
+      "self": 0.0028792368393988,
+      "n": 50
+    },
+    {
+      "layer": 49,
+      "head": 9,
+      "Demo2OutN": 0.25674764610274,
+      "argmax_rate": 0.28,
+      "Demo1OutN": 0.3706129222456366,
+      "Demo2Out1": 0.004967029363717188,
+      "self": 0.002156412185695444,
+      "n": 50
+    },
+    {
+      "layer": 62,
+      "head": 61,
+      "Demo2OutN": 0.24364120993763208,
+      "argmax_rate": 0.4,
+      "Demo1OutN": 0.13360150035470725,
+      "Demo2Out1": 0.0007969691498343376,
+      "self": 0.1438982799043879,
+      "n": 50
+    },
+    {
+      "layer": 47,
+      "head": 32,
+      "Demo2OutN": 0.24165776941925288,
+      "argmax_rate": 0.44,
+      "Demo1OutN": 0.1768222016468644,
+      "Demo2Out1": 0.007083220004133182,
+      "self": 0.005412572625791654,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 53,
+      "Demo2OutN": 0.23365748059935867,
+      "argmax_rate": 0.46,
+      "Demo1OutN": 0.0835299751535058,
+      "Demo2Out1": 0.0010365535065648146,
+      "self": 0.012214442966505885,
+      "n": 50
+    },
+    {
+      "layer": 47,
+      "head": 20,
+      "Demo2OutN": 0.22718598349019886,
+      "argmax_rate": 0.3,
+      "Demo1OutN": 0.056809630563948305,
+      "Demo2Out1": 0.0038721560891141846,
+      "self": 0.012822688517626375,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 30,
+      "Demo2OutN": 0.22046577018595598,
+      "argmax_rate": 0.28,
+      "Demo1OutN": 0.2384146298278938,
+      "Demo2Out1": 0.007409667284848638,
+      "self": 0.004418975711214444,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 48,
+      "Demo2OutN": 0.21867281714454292,
+      "argmax_rate": 0.3,
+      "Demo1OutN": 0.19851864121854304,
+      "Demo2Out1": 0.002069536010756252,
+      "self": 0.00992394457804039,
+      "n": 50
+    },
+    {
+      "layer": 47,
+      "head": 23,
+      "Demo2OutN": 0.21474135455049692,
+      "argmax_rate": 0.2,
+      "Demo1OutN": 0.4424599087284878,
+      "Demo2Out1": 0.0003411794738596541,
+      "self": 0.004680599046332645,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 11,
+      "Demo2OutN": 0.2126871709898114,
+      "argmax_rate": 0.26,
+      "Demo1OutN": 0.15625655164010824,
+      "Demo2Out1": 0.0017503093535492908,
+      "self": 0.005275010582845425,
+      "n": 50
+    },
+    {
+      "layer": 44,
+      "head": 32,
+      "Demo2OutN": 0.2123050856217742,
+      "argmax_rate": 0.34,
+      "Demo1OutN": 0.17405593873932956,
+      "Demo2Out1": 0.004892535798353493,
+      "self": 0.004161141292424873,
+      "n": 50
+    },
+    {
+      "layer": 47,
+      "head": 55,
+      "Demo2OutN": 0.20463567753933604,
+      "argmax_rate": 0.34,
+      "Demo1OutN": 0.15882337152259424,
+      "Demo2Out1": 0.001498224619440407,
+      "self": 0.019022628248203544,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 52,
+      "Demo2OutN": 0.2035352742485702,
+      "argmax_rate": 0.22,
+      "Demo1OutN": 0.18462553733028472,
+      "Demo2Out1": 0.003988396166937532,
+      "self": 0.011827003728831187,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 15,
+      "Demo2OutN": 0.1965148065035464,
+      "argmax_rate": 0.22,
+      "Demo1OutN": 0.07550155811230069,
+      "Demo2Out1": 3.798204553250369e-05,
+      "self": 0.000816811699412483,
+      "n": 50
+    },
+    {
+      "layer": 44,
+      "head": 61,
+      "Demo2OutN": 0.1956117254224955,
+      "argmax_rate": 0.26,
+      "Demo1OutN": 0.2043866108189104,
+      "Demo2Out1": 0.006854125607043357,
+      "self": 0.008865286488144193,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 7,
+      "Demo2OutN": 0.18319156001409284,
+      "argmax_rate": 0.24,
+      "Demo1OutN": 0.3533786189812236,
+      "Demo2Out1": 0.0012473470828460265,
+      "self": 0.019082710901275276,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 13,
+      "Demo2OutN": 0.17418245112115982,
+      "argmax_rate": 0.34,
+      "Demo1OutN": 0.18997633067891,
+      "Demo2Out1": 0.01271079861198814,
+      "self": 0.021564840734936298,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 51,
+      "Demo2OutN": 0.16515373485162854,
+      "argmax_rate": 0.54,
+      "Demo1OutN": 0.055059711253270506,
+      "Demo2Out1": 0.020077173395111458,
+      "self": 0.016811297107487917,
+      "n": 50
+    },
+    {
+      "layer": 60,
+      "head": 29,
+      "Demo2OutN": 0.16458115174435078,
+      "argmax_rate": 0.1,
+      "Demo1OutN": 0.25032764921721534,
+      "Demo2Out1": 0.003438965676010071,
+      "self": 0.012719548981403933,
+      "n": 50
+    }
+  ],
+  "found_demo1": [
+    {
+      "layer": 47,
+      "head": 23,
+      "Demo1OutN": 0.4424599087284878,
+      "argmax_rate": 0.68,
+      "n": 50
+    },
+    {
+      "layer": 49,
+      "head": 9,
+      "Demo1OutN": 0.3706129222456366,
+      "argmax_rate": 0.5,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 7,
+      "Demo1OutN": 0.3533786189812236,
+      "argmax_rate": 0.58,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 17,
+      "Demo1OutN": 0.32893402948975564,
+      "argmax_rate": 0.56,
+      "n": 50
+    },
+    {
+      "layer": 60,
+      "head": 29,
+      "Demo1OutN": 0.25032764921721534,
+      "argmax_rate": 0.34,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 10,
+      "Demo1OutN": 0.2391679423302412,
+      "argmax_rate": 0.7,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 30,
+      "Demo1OutN": 0.2384146298278938,
+      "argmax_rate": 0.3,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 10,
+      "Demo1OutN": 0.21356447457219474,
+      "argmax_rate": 0.22,
+      "n": 50
+    },
+    {
+      "layer": 44,
+      "head": 61,
+      "Demo1OutN": 0.2043866108189104,
+      "argmax_rate": 0.32,
+      "n": 50
+    },
+    {
+      "layer": 50,
+      "head": 37,
+      "Demo1OutN": 0.19481254000216722,
+      "argmax_rate": 0.38,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 13,
+      "Demo1OutN": 0.18997633067891,
+      "argmax_rate": 0.32,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 0,
+      "Demo1OutN": 0.18901327499595935,
+      "argmax_rate": 0.4,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 23,
+      "Demo1OutN": 0.15805622942920308,
+      "argmax_rate": 0.26,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 24,
+      "Demo1OutN": 0.15533225310835405,
+      "argmax_rate": 0.16,
+      "n": 50
+    }
+  ],
+  "top_minus_demo2": [
+    {
+      "layer": 42,
+      "head": 36,
+      "score": 0.5779490958154202,
+      "argmax_rate": 0.88,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 9,
+      "score": 0.4588719491660595,
+      "argmax_rate": 0.56,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 29,
+      "score": 0.42102672792971135,
+      "argmax_rate": 0.56,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 20,
+      "score": 0.40195806718897076,
+      "argmax_rate": 0.58,
+      "n": 50
+    },
+    {
+      "layer": 43,
+      "head": 11,
+      "score": 0.3915668087732047,
+      "argmax_rate": 0.66,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 26,
+      "score": 0.34010233732562484,
+      "argmax_rate": 0.38,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 35,
+      "score": 0.33443784874863924,
+      "argmax_rate": 0.46,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 19,
+      "score": 0.3324773968476802,
+      "argmax_rate": 0.44,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 17,
+      "score": 0.31182062189560383,
+      "argmax_rate": 0.38,
+      "n": 50
+    },
+    {
+      "layer": 45,
+      "head": 32,
+      "score": 0.30439978567883375,
+      "argmax_rate": 0.48,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 55,
+      "score": 0.30051818121690305,
+      "argmax_rate": 0.52,
+      "n": 50
+    },
+    {
+      "layer": 62,
+      "head": 15,
+      "score": 0.2942736211232841,
+      "argmax_rate": 0.52,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 54,
+      "score": 0.2863592085754499,
+      "argmax_rate": 0.3,
+      "n": 50
+    },
+    {
+      "layer": 50,
+      "head": 54,
+      "score": 0.2709601216908777,
+      "argmax_rate": 0.44,
+      "n": 50
+    },
+    {
+      "layer": 63,
+      "head": 30,
+      "score": 0.267471001110971,
+      "argmax_rate": 0.4,
+      "n": 50
+    }
+  ],
+  "top_minus_demo1": [
+    {
+      "layer": 47,
+      "head": 23,
+      "score": 0.4424599087284878,
+      "argmax_rate": 0.68,
+      "n": 50
+    },
+    {
+      "layer": 49,
+      "head": 9,
+      "score": 0.3706129222456366,
+      "argmax_rate": 0.5,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 7,
+      "score": 0.3533786189812236,
+      "argmax_rate": 0.58,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 17,
+      "score": 0.32893402948975564,
+      "argmax_rate": 0.56,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 35,
+      "score": 0.31521393831819294,
+      "argmax_rate": 0.38,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 20,
+      "score": 0.309553777044639,
+      "argmax_rate": 0.28,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 19,
+      "score": 0.30297535229474304,
+      "argmax_rate": 0.34,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 26,
+      "score": 0.28671677326929057,
+      "argmax_rate": 0.44,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 54,
+      "score": 0.28044450346380473,
+      "argmax_rate": 0.42,
+      "n": 50
+    },
+    {
+      "layer": 60,
+      "head": 29,
+      "score": 0.25032764921721534,
+      "argmax_rate": 0.34,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 10,
+      "score": 0.2391679423302412,
+      "argmax_rate": 0.7,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 30,
+      "score": 0.2384146298278938,
+      "argmax_rate": 0.3,
+      "n": 50
+    },
+    {
+      "layer": 48,
+      "head": 16,
+      "score": 0.23684593085199596,
+      "argmax_rate": 0.28,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 36,
+      "score": 0.2354282810539007,
+      "argmax_rate": 0.12,
+      "n": 50
+    },
+    {
+      "layer": 52,
+      "head": 29,
+      "score": 0.22972307443618775,
+      "argmax_rate": 0.24,
+      "n": 50
+    }
+  ],
+  "top_digit_demo2": [
+    {
+      "layer": 42,
+      "head": 51,
+      "score": 0.49559405222535136,
+      "argmax_rate": 0.9,
+      "n": 50
+    },
+    {
+      "layer": 42,
+      "head": 48,
+      "score": 0.47090869860723616,
+      "argmax_rate": 0.66,
+      "n": 50
+    },
+    {
+      "layer": 45,
+      "head": 33,
+      "score": 0.4617941302061081,
+      "argmax_rate": 0.64,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 14,
+      "score": 0.37060983447358015,
+      "argmax_rate": 0.46,
+      "n": 50
+    },
+    {
+      "layer": 49,
+      "head": 9,
+      "score": 0.3208502102084458,
+      "argmax_rate": 0.4,
+      "n": 50
+    },
+    {
+      "layer": 43,
+      "head": 33,
+      "score": 0.3015058969147503,
+      "argmax_rate": 0.5,
+      "n": 50
+    },
+    {
+      "layer": 41,
+      "head": 32,
+      "score": 0.2813142645359039,
+      "argmax_rate": 0.58,
+      "n": 50
+    },
+    {
+      "layer": 44,
+      "head": 61,
+      "score": 0.2529073954746127,
+      "argmax_rate": 0.38,
+      "n": 50
+    }
+  ],
+  "audit": [
+    {
+      "layer": 53,
+      "head": 19,
+      "query": "Final",
+      "key": "Copy",
+      "definition": "Final 读 Test 里要抄的那一格",
+      "n": 10,
+      "mean": 0.6043145880103111,
+      "argmax_rate": 1.0,
+      "controls": {
+        "DemoOut1": 0.00043891078003071015,
+        "DemoOutN": 1.9009618919124671e-06,
+        "QLast": 0.00017334702822608962
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "7",
+        "6",
+        "2",
+        "5",
+        "0",
+        "2",
+        "4",
+        "1",
+        "1",
+        "5"
+      ]
+    },
+    {
+      "layer": 58,
+      "head": 59,
+      "query": "Final",
+      "key": "Copy",
+      "definition": "Final 读 Test 里要抄的那一格",
+      "n": 10,
+      "mean": 0.5312352418899536,
+      "argmax_rate": 1.0,
+      "controls": {
+        "DemoOut1": 0.0018967607655213214,
+        "DemoOutN": 0.0005411878446915708,
+        "QLast": 0.00023031188028426185
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "7",
+        "6",
+        "2",
+        "5",
+        "0",
+        "2",
+        "4",
+        "1",
+        "1",
+        "5"
+      ]
+    },
+    {
+      "layer": 41,
+      "head": 11,
+      "query": "Final",
+      "key": "DemoOut1",
+      "definition": "Final 读末例 Output 首位",
+      "n": 10,
+      "mean": 0.5658007681369781,
+      "argmax_rate": 1.0,
+      "controls": {
+        "Copy": 0.00016117852435613145,
+        "Demo1Out1": 0.12941672150045633,
+        "Demo2Out1": 0.05053319046273828,
+        "DemoOutN": 0.00046071149147337566
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "0",
+        "8",
+        "8",
+        "4",
+        "0",
+        "8",
+        "6",
+        "6",
+        "0"
+      ]
+    },
+    {
+      "layer": 42,
+      "head": 54,
+      "query": "Final",
+      "key": "DemoOutN",
+      "definition": "Final 读末例 Output 末位",
+      "n": 10,
+      "mean": 0.08245653603225947,
+      "argmax_rate": 0.1,
+      "controls": {
+        "Demo1OutN": 0.031319252692628655,
+        "Demo2OutN": 0.019949916715268044,
+        "DemoOut1": 0.08300948990508913
+      },
+      "verdict": "不符合",
+      "argmax_tokens": [
+        "9",
+        "1",
+        "1",
+        "8",
+        "0",
+        "6",
+        "8",
+        "7",
+        "<|im_start|>",
+        "2"
+      ]
+    },
+    {
+      "layer": 41,
+      "head": 10,
+      "query": "Final",
+      "key": "Demo1Out1",
+      "definition": "Final 读示例1 Output 首位",
+      "n": 10,
+      "mean": 0.5938531219959259,
+      "argmax_rate": 0.9,
+      "controls": {
+        "Demo1OutN": 0.00038341635342149517,
+        "Demo2Out1": 0.0983736900612712,
+        "DemoOut1": 0.020621486473828554
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "<|im_start|>",
+        "3",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "layer": 28,
+      "head": 17,
+      "query": "Final",
+      "key": "Demo1Out1",
+      "definition": "Final 读示例1 Output 首位",
+      "n": 10,
+      "mean": 0.47896670252084733,
+      "argmax_rate": 0.9,
+      "controls": {
+        "Demo1OutN": 0.0006550412882461387,
+        "Demo2Out1": 0.059788111317902806,
+        "DemoOut1": 0.005554927652701736
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "3",
+        "7",
+        "4",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "layer": 52,
+      "head": 26,
+      "query": "Final",
+      "key": "Demo2Out1",
+      "definition": "Final 读示例2 Output 首位",
+      "n": 10,
+      "mean": 0.4509478807449341,
+      "argmax_rate": 0.9,
+      "controls": {
+        "Demo1Out1": 0.10437060659751296,
+        "Demo2OutN": 0.013216582361565088,
+        "DemoOut1": 0.15243525858968496
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "6",
+        "0",
+        "5",
+        "0",
+        "3",
+        "0",
+        "0",
+        "2",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "layer": 38,
+      "head": 38,
+      "query": "Final",
+      "key": "Demo1Out1-",
+      "definition": "Final 读示例1 写首位之前",
+      "n": 10,
+      "mean": 0.7928175091743469,
+      "argmax_rate": 1.0,
+      "controls": {
+        "Demo1Out1": 1.932659311023599e-05,
+        "Demo2Out1-": 0.02457911791279912,
+        "DemoOut1-": 0.0037548499181866645
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n"
+      ]
+    },
+    {
+      "layer": 36,
+      "head": 42,
+      "query": "Final",
+      "key": "Demo2Out1-",
+      "definition": "Final 读示例2 写首位之前",
+      "n": 10,
+      "mean": 0.8356016010046006,
+      "argmax_rate": 0.9,
+      "controls": {
+        "Demo1Out1-": 0.0380371980369091,
+        "Demo2Out1": 0.00034452210093149915,
+        "DemoOut1-": 0.11351744187995791
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n",
+        ":\\n"
+      ]
+    },
+    {
+      "layer": 45,
+      "head": 33,
+      "query": "DemoOutN",
+      "key": "Demo2OutN",
+      "definition": "末例末格看示例2末格",
+      "n": 10,
+      "mean": 0.5976118519902229,
+      "argmax_rate": 0.9,
+      "controls": {
+        "Demo1OutN": 0.0617998406291008,
+        "Demo2Out1": 0.0025648549952222766,
+        "DemoOut1": 0.001736708081740268
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "7",
+        "0",
+        "3",
+        "6",
+        "5",
+        "0",
+        "9",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "layer": 45,
+      "head": 33,
+      "query": "DemoOut1",
+      "key": "Demo2Out1",
+      "definition": "末例首格看示例2首格",
+      "n": 10,
+      "mean": 0.6269621089100837,
+      "argmax_rate": 0.9,
+      "controls": {
+        "Demo1Out1": 0.14151999996975065,
+        "Demo2OutN": 0.007183447420981881
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "6",
+        "3",
+        "5",
+        "0",
+        "3",
+        "<|im_start|>",
+        "0",
+        "2",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "layer": 41,
+      "head": 14,
+      "query": "DemoOutN",
+      "key": "Demo2OutN",
+      "definition": "末例末格看示例2末格",
+      "n": 10,
+      "mean": 0.5536431856453419,
+      "argmax_rate": 0.7,
+      "controls": {
+        "Demo1OutN": 0.1594128674827516,
+        "Demo2Out1": 0.0009291066125797443
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "0",
+        "0",
+        "3",
+        "0",
+        "6",
+        "0",
+        "9",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "layer": 41,
+      "head": 14,
+      "query": "DemoOut1",
+      "key": "Demo2Out1",
+      "definition": "末例首格看示例2首格",
+      "n": 10,
+      "mean": 0.49818836003541944,
+      "argmax_rate": 0.6,
+      "controls": {
+        "Demo1Out1": 0.4669546723365784,
+        "Demo2OutN": 0.00021732352019583346
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "6",
+        "3",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "layer": 42,
+      "head": 51,
+      "query": "DemoOutN",
+      "key": "Demo2OutN",
+      "definition": "末例末格看示例2末格",
+      "n": 10,
+      "mean": 0.4931356400251389,
+      "argmax_rate": 1.0,
+      "controls": {
+        "Demo1OutN": 0.06638904176652431,
+        "Demo2Out1": 0.008864332706434653
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "5",
+        "0",
+        "3",
+        "6",
+        "5",
+        "0",
+        "9",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "layer": 42,
+      "head": 51,
+      "query": "DemoOut1",
+      "key": "Demo2Out1",
+      "definition": "末例首格看示例2首格",
+      "n": 10,
+      "mean": 0.3793545261025429,
+      "argmax_rate": 0.4,
+      "controls": {
+        "Demo1Out1": 0.4052343785762787,
+        "Demo2OutN": 0.004845550215395633
+      },
+      "verdict": "不符合",
+      "argmax_tokens": [
+        "3",
+        "3",
+        "5",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "layer": 37,
+      "head": 1,
+      "query": "DemoOut1",
+      "key": "Demo2Out1",
+      "definition": "末例首格看示例2首格",
+      "n": 10,
+      "mean": 0.30918888226151464,
+      "argmax_rate": 0.7,
+      "controls": {
+        "Demo1Out1": 0.3652153484523296,
+        "Demo2OutN": 0.0016333536455931607
+      },
+      "verdict": "部分符合",
+      "argmax_tokens": [
+        "6",
+        "3",
+        "4",
+        "0",
+        "3",
+        "0",
+        "0",
+        "2",
+        "9",
+        "0"
+      ]
+    },
+    {
+      "layer": 42,
+      "head": 48,
+      "query": "QLast",
+      "key": "DemoQLast",
+      "definition": "Test Query 末位看末例 Query 末位",
+      "n": 10,
+      "mean": 0.28192264772951603,
+      "argmax_rate": 0.4,
+      "controls": {
+        "DemoOutN": 4.6013707288850014e-07,
+        "QLast": 0.01296604931121692
+      },
+      "verdict": "部分符合",
+      "argmax_tokens": [
+        "3",
+        "5",
+        "1",
+        "1",
+        "8",
+        "9",
+        "2",
+        "1",
+        "6",
+        "3"
+      ]
+    },
+    {
+      "layer": 52,
+      "head": 36,
+      "query": "QLast",
+      "key": "WinDigit",
+      "definition": "Test Query 末位看赢家里的同数字格",
+      "n": 10,
+      "mean": 0.1571705241687596,
+      "argmax_rate": 0.2,
+      "controls": {
+        "Copy": 0.08698451411328278,
+        "DemoOut1": 5.2233624728614814e-05,
+        "QLast": 0.003065428052286734
+      },
+      "verdict": "部分符合",
+      "argmax_tokens": [
+        "<|im_start|>",
+        "0",
+        "7",
+        "3",
+        "0",
+        "6",
+        "4",
+        "2",
+        "3",
+        "<|im_start|>"
+      ]
+    },
+    {
+      "layer": 54,
+      "head": 59,
+      "query": "Final",
+      "key": "QLast",
+      "definition": "Final 读 Test Query 末位",
+      "n": 10,
+      "mean": 0.04988012835383415,
+      "argmax_rate": 0.0,
+      "controls": {
+        "Copy": 0.0007670731414691545,
+        "DemoOut1": 0.0001268759981940093,
+        "DemoOutN": 0.0002502547144104028
+      },
+      "verdict": "不符合",
+      "argmax_tokens": [
+        "<|im_start|>",
+        "\\n\\n",
+        "\\n\\n",
+        "<|im_start|>",
+        "\\n\\n",
+        "<|im_start|>",
+        "<|im_start|>",
+        "<|im_start|>",
+        "\\n\\n",
+        "\\n\\n"
+      ]
+    },
+    {
+      "layer": 41,
+      "head": 9,
+      "query": "DemoOutN-",
+      "key": "Demo2OutN",
+      "definition": "末格前一 token 看示例2末格",
+      "n": 10,
+      "mean": 0.5529911627992987,
+      "argmax_rate": 0.7,
+      "controls": {
+        "Demo1OutN": 0.2346206374466419,
+        "Demo2Out1": 3.259721496996701e-05,
+        "DemoOut1": 5.135079704470815e-05,
+        "DemoOutN-": 0.0006313709563983139
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "4",
+        "0",
+        "3",
+        "6",
+        "6",
+        "<|im_start|>",
+        "9",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "layer": 42,
+      "head": 36,
+      "query": "DemoOutN-",
+      "key": "Demo2OutN",
+      "definition": "末格前一 token 看示例2末格",
+      "n": 10,
+      "mean": 0.6755796641111373,
+      "argmax_rate": 1.0,
+      "controls": {
+        "Demo1OutN": 0.1562930665910244,
+        "Demo2Out1": 0.0008091529060180846,
+        "DemoOut1": 0.0005419451817402887,
+        "DemoOutN-": 0.00018681928340811283
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "5",
+        "0",
+        "3",
+        "6",
+        "5",
+        "0",
+        "9",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "layer": 43,
+      "head": 11,
+      "query": "DemoOutN-",
+      "key": "Demo2OutN",
+      "definition": "末格前一 token 看示例2末格",
+      "n": 10,
+      "mean": 0.4698376938700676,
+      "argmax_rate": 0.8,
+      "controls": {
+        "Demo1OutN": 0.1896782607771456,
+        "Demo2Out1": 0.0016178878719983914,
+        "DemoOut1": 0.0005609754505314868,
+        "DemoOutN-": 0.011612437090661842
+      },
+      "verdict": "符合",
+      "argmax_tokens": [
+        "0",
+        "7",
+        "0",
+        "3",
+        "6",
+        "5",
+        "\\n",
+        "9",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "layer": 48,
+      "head": 20,
+      "query": "DemoOutN-",
+      "key": "Demo2OutN",
+      "definition": "末格前一 token 看示例2末格",
+      "n": 10,
+      "mean": 0.28036398366093634,
+      "argmax_rate": 0.2,
+      "controls": {
+        "Demo1OutN": 0.42149617671966555,
+        "Demo2Out1": 0.0026722793764292875,
+        "DemoOut1": 0.0024739727109590604,
+        "DemoOutN-": 0.010486413867329247
+      },
+      "verdict": "不符合",
+      "argmax_tokens": [
+        "0",
+        "7",
+        "0",
+        "0",
+        "0",
+        "6",
+        "\\n\\n",
+        "8",
+        "\\n\\n",
+        "0"
+      ]
+    },
+    {
+      "layer": 52,
+      "head": 29,
+      "query": "DemoOutN-",
+      "key": "Demo2OutN",
+      "definition": "末格前一 token 看示例2末格",
+      "n": 10,
+      "mean": 0.302107872441411,
+      "argmax_rate": 0.4,
+      "controls": {
+        "Demo1OutN": 0.1711251050233841,
+        "Demo2Out1": 0.0026078830880578606,
+        "DemoOut1": 0.01164593242283445,
+        "DemoOutN-": 0.043977832596283406
+      },
+      "verdict": "部分符合",
+      "argmax_tokens": [
+        "<|im_start|>",
+        "7",
+        "0",
+        "8",
+        "6",
+        "5",
+        "\\n",
+        "8",
+        "3",
+        "5"
+      ]
+    }
+  ],
+  "n_figures": 240
+}

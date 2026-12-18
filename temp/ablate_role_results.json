@@ -1,0 +1,198 @@
+{
+  "n": 20,
+  "task_ids": [
+    "move_to_match_0000",
+    "move_to_match_0001",
+    "move_to_match_0002",
+    "move_to_match_0003",
+    "move_to_match_0004",
+    "move_to_match_0005",
+    "move_to_match_0006",
+    "move_to_match_0007",
+    "move_to_match_0008",
+    "move_to_match_0009",
+    "move_to_match_0010",
+    "move_to_match_0011",
+    "move_to_match_0012",
+    "move_to_match_0013",
+    "move_to_match_0014",
+    "move_to_match_0015",
+    "move_to_match_0016",
+    "move_to_match_0017",
+    "move_to_match_0018",
+    "move_to_match_0019"
+  ],
+  "baseline_logit": {
+    "Final": 29.02890625,
+    "DemoOutN-": 29.8359375,
+    "DemoOut1": 31.278125
+  },
+  "control_delta": {
+    "Final": -0.01171875,
+    "DemoOutN-": -0.013281249999998579,
+    "DemoOut1": -0.01953125
+  },
+  "rows": [
+    {
+      "name": "copy_(53,19)",
+      "heads": [
+        [
+          53,
+          19
+        ]
+      ],
+      "claim": "Final",
+      "delta": {
+        "Final": -0.030468749999997158,
+        "DemoOutN-": -0.02890624999999858,
+        "DemoOut1": 0.04765624999999929
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "copy_(58,59)",
+      "heads": [
+        [
+          58,
+          59
+        ]
+      ],
+      "claim": "Final",
+      "delta": {
+        "Final": 0.04140625000000142,
+        "DemoOutN-": 0.006250000000001421,
+        "DemoOut1": -0.01953125
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "write1_(41,11)",
+      "heads": [
+        [
+          41,
+          11
+        ]
+      ],
+      "claim": "Final",
+      "delta": {
+        "Final": 0.06484375000000142,
+        "DemoOutN-": -0.00859374999999929,
+        "DemoOut1": 0.02656250000000071
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "prewrite_(38,38)",
+      "heads": [
+        [
+          38,
+          38
+        ]
+      ],
+      "claim": "Final",
+      "delta": {
+        "Final": 0.013281250000002132,
+        "DemoOutN-": -0.010156250000001421,
+        "DemoOut1": -0.014062499999997868
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "weak_outn_(42,54)",
+      "heads": [
+        [
+          42,
+          54
+        ]
+      ],
+      "claim": "Final",
+      "delta": {
+        "Final": -0.00390625,
+        "DemoOutN-": 0.02265625000000071,
+        "DemoOut1": 0.02734375
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "weak_qlast_(54,59)",
+      "heads": [
+        [
+          54,
+          59
+        ]
+      ],
+      "claim": "Final",
+      "delta": {
+        "Final": 0.0031250000000007105,
+        "DemoOutN-": -0.00390625,
+        "DemoOut1": 0.0078125
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "nminus_(42,36)",
+      "heads": [
+        [
+          42,
+          36
+        ]
+      ],
+      "claim": "DemoOutN-",
+      "delta": {
+        "Final": 0.028125000000002842,
+        "DemoOutN-": -0.02968750000000142,
+        "DemoOut1": -0.00390625
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "nminus_(41,9)",
+      "heads": [
+        [
+          41,
+          9
+        ]
+      ],
+      "claim": "DemoOutN-",
+      "delta": {
+        "Final": 0.03515625,
+        "DemoOutN-": -0.0703125,
+        "DemoOut1": -0.03437500000000071
+      },
+      "verdict": "符合"
+    },
+    {
+      "name": "induct_(45,33)",
+      "heads": [
+        [
+          45,
+          33
+        ]
+      ],
+      "claim": "DemoOut",
+      "delta": {
+        "Final": 0.08906250000000071,
+        "DemoOutN-": 0.01484375000000071,
+        "DemoOut1": 0.046875
+      },
+      "verdict": "无分辨"
+    },
+    {
+      "name": "induct_(41,14)",
+      "heads": [
+        [
+          41,
+          14
+        ]
+      ],
+      "claim": "DemoOut",
+      "delta": {
+        "Final": 0.07343750000000071,
+        "DemoOutN-": -0.09921874999999858,
+        "DemoOut1": 0.06171875000000071
+      },
+      "verdict": "符合"
+    }
+  ],
+  "time": "2026-10-08 14:48:46"
+}
